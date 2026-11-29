@@ -1,5 +1,20 @@
 {
- "open": [],
+ "open": [
+  {
+   "ticker": "NEAR",
+   "side": "LONG",
+   "entry": 2.9333,
+   "stop": 2.3564,
+   "shares": 52.00208008320331,
+   "notional": 152.53770150806028,
+   "cost": 0.15253770150806029,
+   "date": "2026-11-29",
+   "days": 0,
+   "viable": false,
+   "atr_pct": 9.83,
+   "setup": "gap, mean reversion"
+  }
+ ],
  "closed": [
   {
    "ticker": "NEAR",

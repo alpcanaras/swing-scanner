@@ -1,4 +1,4 @@
-# Trade sheet — 2026-11-28
+# Trade sheet — 2026-11-29
 
 ## Sell
 
@@ -6,7 +6,9 @@ Nothing to sell.
 
 ## Buy
 
-Nothing to buy — slots full or no setups.
+| ticker | setup | signal px | stop $ | stop % | trail | size |
+|---|---|---|---|---|---|---|
+| NEAR | gap, mean reversion | 2.93 | 2.36 | -19.7% | 2xATR = $0.58 | $153 = 52 sh |
 
 ## Holding — updated stops
 
