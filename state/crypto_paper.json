@@ -4,15 +4,30 @@
    "ticker": "NEAR",
    "side": "LONG",
    "entry": 2.9333,
-   "stop": 2.3564,
+   "stop": 2.4382,
    "shares": 52.00208008320331,
    "notional": 152.53770150806028,
    "cost": 0.15253770150806029,
    "date": "2026-11-29",
-   "days": 0,
+   "days": 1,
    "viable": false,
    "atr_pct": 9.83,
-   "setup": "gap, mean reversion"
+   "setup": "gap, mean reversion",
+   "trailed": true
+  },
+  {
+   "ticker": "INJ",
+   "side": "LONG",
+   "entry": 6.11,
+   "stop": 4.9697,
+   "shares": 26.308866087871596,
+   "notional": 160.74717179689546,
+   "cost": 0.16074717179689546,
+   "date": "2026-11-30",
+   "days": 0,
+   "viable": false,
+   "atr_pct": 9.33,
+   "setup": "gap"
   }
  ],
  "closed": [
