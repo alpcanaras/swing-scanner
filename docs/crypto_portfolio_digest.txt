@@ -1,4 +1,4 @@
-# Trade sheet — 2026-11-30
+# Trade sheet — 2026-12-01
 
 ## Sell
 
@@ -6,15 +6,14 @@ Nothing to sell.
 
 ## Buy
 
-| ticker | setup | signal px | stop $ | stop % | trail | size |
-|---|---|---|---|---|---|---|
-| INJ | gap | 6.11 | 4.97 | -18.7% | 2xATR = $1.14 | $161 = 26.31 sh |
+Nothing to buy — slots full or no setups.
 
 ## Holding — updated stops
 
 | ticker | entry | now | P&L | stop now | locked in |
 |---|---|---|---|---|---|
-| NEAR | 2.93 | 2.99 | +2.0% | 2.44 | not yet |
+| NEAR | 2.93 | 3.27 | +11.6% | 2.72 | not yet |
+| INJ | 6.11 | 6.25 | +2.3% | 5.15 | not yet |
 
 Rule: each evening raise the stop to (close − 2xATR) if that is higher than the current stop. Never lower it. Sell next day if the stop price trades.
 
