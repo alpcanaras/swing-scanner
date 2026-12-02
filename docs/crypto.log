@@ -1,35 +1,37 @@
-$GRT-USD: possibly delisted; no timezone found
-$APT-USD: possibly delisted; no timezone found
 $SUI-USD: possibly delisted; no timezone found
+$UNI-USD: possibly delisted; no timezone found
+$GRT-USD: possibly delisted; no timezone found
 $PEPE-USD: possibly delisted; no timezone found
 $IMX-USD: possibly delisted; no timezone found
-$UNI-USD: possibly delisted; no timezone found
+$APT-USD: possibly delisted; no timezone found
 
-6 Failed downloads:
-['GRT-USD', 'APT-USD', 'SUI-USD', 'PEPE-USD', 'IMX-USD', 'UNI-USD']: possibly delisted; no timezone found
+7 Failed downloads:
+['SOL-USD']: OperationalError('database is locked')
+['SUI-USD', 'UNI-USD', 'GRT-USD', 'PEPE-USD', 'IMX-USD', 'APT-USD']: possibly delisted; no timezone found
 Downloading 40 tickers (8y daily)...
-  usable: 34 tickers
-# Crypto brief — 2026-12-01
+  usable: 33 tickers
+# Crypto brief — 2026-12-02
 
 ## Regime: RISK-OFF 
 
 BTC is below its 200-day. Every major crypto bear market lived here. A trend filter would have you de-risked / in stablecoins now — you give up some bounces to avoid the deep drawdowns.
 
-- BTC $61,178 — below its 200-day (71,412); -29% from the 1-year high; -19% in 30d.
-- Breadth: 2/34 majors above their 200-day (6%).
+- BTC $59,550 — below its 200-day (71,311); -31% from the 1-year high; -19% in 30d.
+- Breadth: 2/33 majors above their 200-day (6%).
 
 
-CRYPTO SWING (experimental, underperformed holding) — 2026-12-01 (universe: 34 coins)
-ticker side  score  close        signals  RS_3m_%  ATR%  stop  min_KO_dist earnings  expected_pct
-   INJ LONG   0.13  6.253 FVG retest (L)     19.6   8.8 5.152       1.6514      n/a          0.28
+CRYPTO SWING (experimental, underperformed holding) — 2026-12-02 (universe: 33 coins)
+ticker side  score  close        signals  RS_3m_%  ATR%   stop  min_KO_dist earnings  expected_pct
+  NEAR LONG   0.13 3.1122 FVG retest (L)     -3.8  8.53 2.5815       0.7960      n/a          0.26
+   INJ LONG   0.13 6.1370 FVG retest (L)     20.7  8.63 5.0776       1.5891      n/a          0.26
 Written docs/crypto.html
 Crypto paper: 44 closed, -386.54 net
 Written docs/crypto_portfolio.html
-# Crypto risk screen — 01 Dec 2026
+# Crypto risk screen — 02 Dec 2026
 
 ## Watchlist risk read
 
-- BTC (Bitcoin, $1232.1B, +2%/7d) — risk LOWER: modest liquidity (2.9%)
-- ETH (Ethereum, $209.2B, +2%/7d) — risk LOWER: no major red flags in market data
+- BTC (Bitcoin, $1197.7B, +2%/7d) — risk LOWER: modest liquidity (2.1%)
+- ETH (Ethereum, $203.9B, +2%/7d) — risk LOWER: modest liquidity (4.2%)
 
 Written docs/crypto_screen.html and docs/crypto_screen_digest.txt

@@ -1,29 +1,29 @@
-# Crypto risk screen — 01 Dec 2026
+# Crypto risk screen — 02 Dec 2026
 
 ## Watchlist risk read
 
-- BTC (Bitcoin, $1232.1B, +2%/7d) — risk LOWER: modest liquidity (2.9%)
-- ETH (Ethereum, $209.2B, +2%/7d) — risk LOWER: no major red flags in market data
-- BNB (BNB, $74.3B, +3%/7d) — risk MEDIUM: thin liquidity (vol/mcap 1.1% — hard to exit)
-- XRP (XRP, $60.9B, +3%/7d) — risk LOWER: modest liquidity (2.3%)
-- SOL (Solana, $43.7B, +4%/7d) — risk LOWER: no major red flags in market data
-- DOGE (Dogecoin, $9.3B, +7%/7d) — risk LOWER: no major red flags in market data
+- BTC (Bitcoin, $1197.7B, +2%/7d) — risk LOWER: modest liquidity (2.1%)
+- ETH (Ethereum, $203.9B, +2%/7d) — risk LOWER: modest liquidity (4.2%)
+- BNB (BNB, $74.2B, +5%/7d) — risk MEDIUM: thin liquidity (vol/mcap 1.0% — hard to exit)
+- XRP (XRP, $59.6B, +4%/7d) — risk LOWER: modest liquidity (2.8%)
+- SOL (Solana, $42.8B, +7%/7d) — risk LOWER: no major red flags in market data
+- DOGE (Dogecoin, $9.2B, +10%/7d) — risk LOWER: modest liquidity (3.7%)
 
 ## Small-cap discovery — RESEARCH ONLY, NOT PICKS
 
 > Most of these will fail. A public feed cannot find gems before insiders. This tool cannot see rug-pulls, honeypots or fake volume. Treat every name as guilty until proven safe with real due diligence.
 
-- EVAA (EVAA Protocol, $90M, +453%/7d) — risk MEDIUM: small-cap; only 13% of supply circulating (future dilution)
-- SPACE (Spacecoin, $41M, +85%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 33% of supply circulating (future dilution)
-- KNTQ (Kinetiq, $113M, +71%/7d) — risk MEDIUM: small-cap; only 38% of supply circulating (future dilution)
-- PYBOBO (Capybobo, $78M, +54%/7d) — risk LOWER: small-cap
-- CASHCAT (Cash Cat, $57M, +51%/7d) — risk LOWER: small-cap
-- RIVER (River, $40M, +47%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- IDOL (MEET48, $52M, +42%/7d) — risk LOWER: small-cap
-- PONS (Pons, $82M, +37%/7d) — risk LOWER: small-cap
-- MARSCOIN (MarsCoin, $37M, +29%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- BAN (Comedian, $55M, +27%/7d) — risk LOWER: small-cap
-- SENT (Sentient, $184M, +27%/7d) — risk MEDIUM: small-cap; only 21% of supply circulating (future dilution)
-- TAG (TAGGER, $60M, +24%/7d) — risk MEDIUM: small-cap; only 27% of supply circulating (future dilution)
+- FIGHT (FIGHT, $49M, +679%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 20% of supply circulating (future dilution)
+- EVAA (EVAA Protocol, $95M, +456%/7d) — risk MEDIUM: small-cap; only 13% of supply circulating (future dilution)
+- MEME (Memecoin, $38M, +111%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- SPACE (Spacecoin, $45M, +100%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 33% of supply circulating (future dilution)
+- NES (Nesa, $95M, +86%/7d) — risk MEDIUM: small-cap; modest liquidity (3.7%); only 29% of supply circulating (future dilution)
+- STONK (STONK, $42M, +86%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- SOXLB (Semicon Bull 3X ETF (bStocks Tokenized ETF), $144M, +65%/7d) — risk LOWER: small-cap
+- KNTQ (Kinetiq, $92M, +63%/7d) — risk MEDIUM: small-cap; only 38% of supply circulating (future dilution)
+- CASHCAT (Cash Cat, $58M, +57%/7d) — risk LOWER: small-cap
+- MARSCOIN (MarsCoin, $41M, +53%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- USELESS (Useless Coin, $99M, +51%/7d) — risk LOWER: small-cap
+- UP (Unitas, $56M, +50%/7d) — risk MEDIUM: small-cap; modest liquidity (3.8%); only 22% of supply circulating (future dilution)
 
 _Objective market-data signals only — no contract audit, no holder analysis. Not financial advice; not a licensed adviser._
