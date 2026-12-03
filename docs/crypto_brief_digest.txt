@@ -1,10 +1,10 @@
-# Crypto brief — 2026-12-02
+# Crypto brief — 2026-12-03
 
 ## Regime: RISK-OFF 
 
 BTC is below its 200-day. Every major crypto bear market lived here. A trend filter would have you de-risked / in stablecoins now — you give up some bounces to avoid the deep drawdowns.
 
-- BTC $59,550 — below its 200-day (71,311); -31% from the 1-year high; -19% in 30d.
-- Breadth: 2/33 majors above their 200-day (6%).
+- BTC $53,535 — below its 200-day (71,188); -38% from the 1-year high; -28% in 30d.
+- Breadth: 3/34 majors above their 200-day (9%).
 
 _Why a regime read, not picks: in a 6-year backtest, swing-trading crypto returned far less than simply holding — but a trend filter roughly halved the drawdown. The value here is knowing when the tide is going out, not timing individual coins. Not financial advice._
