@@ -2,17 +2,20 @@
 
 ## Sell
 
-Nothing to sell.
+| ticker | in | out | P&L | why |
+|---|---|---|---|---|
+| ZS | 203.88 | 302.75 | +48.5% ($+96.79) | 20-day backstop |
 
 ## Buy
 
-Nothing to buy — slots full or no setups.
+| ticker | setup | signal px | stop $ | stop % | trail | size |
+|---|---|---|---|---|---|---|
+| VYX | mean reversion | 9.51 | 8.33 | -12.4% | 2xATR = $1.18 | $200 = 21.03 sh |
 
 ## Holding — updated stops
 
 | ticker | entry | now | P&L | stop now | locked in |
 |---|---|---|---|---|---|
-| ZS | 203.88 | 302.75 | +48.5% | 267.47 | +31.2% |
 | AMT | 183.18 | 181.78 | -0.8% | 175.10 | not yet |
 | YOU | 52.43 | 54.25 | +3.5% | 50.80 | not yet |
 | PSX | 236.95 | 251.23 | +6.0% | 236.03 | not yet |
@@ -20,5 +23,5 @@ Nothing to buy — slots full or no setups.
 
 Rule: each evening raise the stop to (close − 2xATR) if that is higher than the current stop. Never lower it. Sell next day if the stop price trades.
 
-_Record: 34 closed, 29% winners, $-84.08 net, balance $915.92._
-_All signals: 5296 closed, 32% profitable, -1.36% avg._
+_Record: 35 closed, 31% winners, $+12.71 net, balance $1,012.71._
+_All signals: 5328 closed, 33% profitable, -1.28% avg._

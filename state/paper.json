@@ -1,21 +1,6 @@
 {
  "open": [
   {
-   "ticker": "ZS",
-   "side": "LONG",
-   "entry": 203.88,
-   "stop": 267.47,
-   "shares": 0.9809691975671964,
-   "notional": 200.0,
-   "cost": 0.2,
-   "date": "2026-11-05",
-   "days": 19,
-   "viable": false,
-   "atr_pct": 6.41,
-   "setup": "mean reversion",
-   "trailed": true
-  },
-  {
    "ticker": "AMT",
    "side": "LONG",
    "entry": 183.18,
@@ -24,7 +9,7 @@
    "notional": 200.0,
    "cost": 0.2,
    "date": "2026-11-17",
-   "days": 11,
+   "days": 12,
    "viable": false,
    "atr_pct": 2.73,
    "setup": "mean reversion",
@@ -39,7 +24,7 @@
    "notional": 200.0,
    "cost": 0.2,
    "date": "2026-11-20",
-   "days": 8,
+   "days": 9,
    "viable": false,
    "atr_pct": 5.22,
    "setup": "mean reversion",
@@ -54,7 +39,7 @@
    "notional": 200.0,
    "cost": 0.2,
    "date": "2026-11-24",
-   "days": 6,
+   "days": 7,
    "viable": false,
    "atr_pct": 3.98,
    "setup": "failed breakout, mean reversion",
@@ -69,11 +54,25 @@
    "notional": 200.0,
    "cost": 0.2,
    "date": "2026-11-27",
-   "days": 3,
+   "days": 4,
    "viable": false,
    "atr_pct": 3.15,
    "setup": "mean reversion",
    "trailed": true
+  },
+  {
+   "ticker": "VYX",
+   "side": "LONG",
+   "entry": 9.51,
+   "stop": 8.33,
+   "shares": 21.03049421661409,
+   "notional": 200.0,
+   "cost": 0.2,
+   "date": "2026-12-03",
+   "days": 0,
+   "viable": false,
+   "atr_pct": 6.21,
+   "setup": "mean reversion"
   }
  ],
  "closed": [
@@ -783,6 +782,27 @@
    "gross": 11.28990012085354,
    "net": 11.08990012085354,
    "pct": 5.64495006042677,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "ZS",
+   "side": "LONG",
+   "entry": 203.88,
+   "stop": 267.47,
+   "shares": 0.9809691975671964,
+   "notional": 200.0,
+   "cost": 0.2,
+   "date": "2026-11-05",
+   "days": 20,
+   "viable": false,
+   "atr_pct": 6.41,
+   "setup": "mean reversion",
+   "trailed": true,
+   "exit": 302.75,
+   "exit_date": "2026-12-03",
+   "gross": 96.98842456346871,
+   "net": 96.78842456346871,
+   "pct": 48.494212281734356,
    "reason": "20-day backstop"
   }
  ],
