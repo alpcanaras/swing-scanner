@@ -1,39 +1,5 @@
 {
- "open": [
-  {
-   "ticker": "NEAR",
-   "side": "LONG",
-   "entry": 2.9333,
-   "stop": 2.8616,
-   "shares": 34.09129649200559,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-29",
-   "days": 5,
-   "families": [
-    "gap",
-    "mean reversion"
-   ],
-   "n_signals": 2,
-   "trailed": true
-  },
-  {
-   "ticker": "INJ",
-   "side": "LONG",
-   "entry": 6.11,
-   "stop": 5.1964,
-   "shares": 16.366612111292962,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-30",
-   "days": 4,
-   "families": [
-    "gap"
-   ],
-   "n_signals": 1,
-   "trailed": true
-  }
- ],
+ "open": [],
  "closed": [
   {
    "ticker": "NEAR",
@@ -2003,6 +1969,51 @@
    "gross": -14.595648305537063,
    "net": -14.695648305537063,
    "pct": -14.595648305537063,
+   "reason": "gapped through the stop"
+  },
+  {
+   "ticker": "NEAR",
+   "side": "LONG",
+   "entry": 2.9333,
+   "stop": 2.8616,
+   "shares": 34.09129649200559,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-29",
+   "days": 6,
+   "families": [
+    "gap",
+    "mean reversion"
+   ],
+   "n_signals": 2,
+   "trailed": true,
+   "exit": 2.8616,
+   "exit_date": "2026-12-05",
+   "gross": -2.4443459584767964,
+   "net": -2.5443459584767965,
+   "pct": -2.4443459584767964,
+   "reason": "trailing stop"
+  },
+  {
+   "ticker": "INJ",
+   "side": "LONG",
+   "entry": 6.11,
+   "stop": 5.1964,
+   "shares": 16.366612111292962,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-30",
+   "days": 5,
+   "families": [
+    "gap"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 5.121259323120118,
+   "exit_date": "2026-12-05",
+   "gross": -16.18233513715029,
+   "net": -16.28233513715029,
+   "pct": -16.18233513715029,
    "reason": "gapped through the stop"
   }
  ],

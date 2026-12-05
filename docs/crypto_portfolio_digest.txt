@@ -1,8 +1,11 @@
-# Trade sheet — 2026-12-04
+# Trade sheet — 2026-12-05
 
 ## Sell
 
-Nothing to sell.
+| ticker | in | out | P&L | why |
+|---|---|---|---|---|
+| NEAR | 2.93 | 2.86 | -2.4% ($-3.88) | trailing stop |
+| INJ | 6.11 | 5.12 | -16.2% ($-26.17) | gapped through the stop |
 
 ## Buy
 
@@ -10,12 +13,7 @@ Nothing to buy — slots full or no setups.
 
 ## Holding — updated stops
 
-| ticker | entry | now | P&L | stop now | locked in |
-|---|---|---|---|---|---|
-| NEAR | 2.93 | 3.28 | +11.9% | 2.86 | not yet |
-| INJ | 6.11 | 6.10 | -0.2% | 5.20 | not yet |
+No open positions carried over.
 
-Rule: each evening raise the stop to (close − 2xATR) if that is higher than the current stop. Never lower it. Sell next day if the stop price trades.
-
-_Record: 44 closed, 20% winners, $-386.54 net, balance $613.46._
-_All signals: 90 closed, 18% profitable, -3.23% avg._
+_Record: 46 closed, 20% winners, $-416.59 net, balance $583.41._
+_All signals: 92 closed, 17% profitable, -3.36% avg._

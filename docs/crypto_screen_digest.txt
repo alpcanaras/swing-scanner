@@ -1,29 +1,29 @@
-# Crypto risk screen — 04 Dec 2026
+# Crypto risk screen — 05 Dec 2026
 
 ## Watchlist risk read
 
-- BTC (Bitcoin, $1030.6B, -17%/7d) — risk LOWER: no major red flags in market data
-- ETH (Ethereum, $191.6B, -9%/7d) — risk LOWER: no major red flags in market data
-- BNB (BNB, $65.6B, -11%/7d) — risk LOWER: modest liquidity (2.6%)
-- XRP (XRP, $52.0B, -17%/7d) — risk LOWER: no major red flags in market data
-- SOL (Solana, $39.8B, -9%/7d) — risk LOWER: no major red flags in market data
-- DOGE (Dogecoin, $8.7B, -5%/7d) — risk LOWER: no major red flags in market data
+- BTC (Bitcoin, $886.8B, -27%/7d) — risk LOWER: no major red flags in market data
+- ETH (Ethereum, $169.7B, -17%/7d) — risk LOWER: no major red flags in market data
+- BNB (BNB, $56.4B, -23%/7d) — risk LOWER: modest liquidity (3.6%)
+- XRP (XRP, $45.7B, -24%/7d) — risk LOWER: no major red flags in market data
+- SOL (Solana, $33.3B, -22%/7d) — risk LOWER: no major red flags in market data
+- DOGE (Dogecoin, $7.1B, -22%/7d) — risk LOWER: no major red flags in market data
 
 ## Small-cap discovery — RESEARCH ONLY, NOT PICKS
 
 > Most of these will fail. A public feed cannot find gems before insiders. This tool cannot see rug-pulls, honeypots or fake volume. Treat every name as guilty until proven safe with real due diligence.
 
-- FIGHT (FIGHT, $45M, +576%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 20% of supply circulating (future dilution)
-- RITUAL (Ritual, $232M, +380%/7d) — risk MEDIUM: small-cap; only 18% of supply circulating (future dilution)
-- RIVER (River, $38M, +58%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- STONK (STONK, $41M, +56%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- IDOL (MEET48, $55M, +53%/7d) — risk LOWER: small-cap
-- SPACE (Spacecoin, $42M, +49%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 33% of supply circulating (future dilution)
-- TAG (TAGGER, $66M, +34%/7d) — risk MEDIUM: small-cap; modest liquidity (4.2%); only 27% of supply circulating (future dilution)
-- MARSCOIN (MarsCoin, $37M, +21%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- ESP (Espresso, $60M, +20%/7d) — risk MEDIUM: small-cap; modest liquidity (4.0%); only 20% of supply circulating (future dilution)
-- NBISB (Nebius (bStocks Tokenized Stock), $44M, +18%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- BAN (Comedian, $51M, +17%/7d) — risk LOWER: small-cap
-- MUB (Micron Technology (bStocks Tokenized Stock), $59M, +15%/7d) — risk LOWER: small-cap
+- FIGHT (FIGHT, $39M, +511%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 20% of supply circulating (future dilution)
+- RITUAL (Ritual, $133M, +179%/7d) — risk MEDIUM: small-cap; only 18% of supply circulating (future dilution)
+- STONK (STONK, $33M, +34%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- SPACE (Spacecoin, $35M, +24%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 33% of supply circulating (future dilution)
+- CKB (Nervos Network, $51M, +22%/7d) — risk LOWER: small-cap
+- UP (Unitas, $48M, +14%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 22% of supply circulating (future dilution)
+- O (o1.exchange, $121M, +14%/7d) — risk MEDIUM: small-cap; only 16% of supply circulating (future dilution)
+- MUB (Micron Technology (bStocks Tokenized Stock), $56M, +13%/7d) — risk LOWER: small-cap
+- NBISB (Nebius (bStocks Tokenized Stock), $41M, +12%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- ESP (Espresso, $55M, +10%/7d) — risk MEDIUM: small-cap; modest liquidity (3.9%); only 20% of supply circulating (future dilution)
+- IDOL (MEET48, $41M, +7%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- SOXLB (Semicon Bull 3X ETF (bStocks Tokenized ETF), $101M, +5%/7d) — risk LOWER: small-cap
 
 _Objective market-data signals only — no contract audit, no holder analysis. Not financial advice; not a licensed adviser._
