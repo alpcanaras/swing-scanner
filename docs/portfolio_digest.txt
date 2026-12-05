@@ -1,27 +1,24 @@
-# Trade sheet — 2026-12-03
+# Trade sheet — 2026-12-04
 
 ## Sell
 
-| ticker | in | out | P&L | why |
-|---|---|---|---|---|
-| ZS | 203.88 | 302.75 | +48.5% ($+96.79) | 20-day backstop |
+Nothing to sell.
 
 ## Buy
 
-| ticker | setup | signal px | stop $ | stop % | trail | size |
-|---|---|---|---|---|---|---|
-| VYX | mean reversion | 9.51 | 8.33 | -12.4% | 2xATR = $1.18 | $200 = 21.03 sh |
+Nothing to buy — slots full or no setups.
 
 ## Holding — updated stops
 
 | ticker | entry | now | P&L | stop now | locked in |
 |---|---|---|---|---|---|
-| AMT | 183.18 | 181.78 | -0.8% | 175.10 | not yet |
-| YOU | 52.43 | 54.25 | +3.5% | 50.80 | not yet |
-| PSX | 236.95 | 251.23 | +6.0% | 236.03 | not yet |
-| SJM | 126.86 | 132.58 | +4.5% | 124.51 | not yet |
+| AMT | 183.18 | 187.78 | +2.5% | 178.62 | not yet |
+| YOU | 52.43 | 56.48 | +7.7% | 50.80 | not yet |
+| PSX | 236.95 | 251.83 | +6.3% | 236.03 | not yet |
+| SJM | 126.86 | 136.16 | +7.3% | 127.80 | +0.7% |
+| VYX | 9.51 | 9.77 | +2.7% | 8.59 | not yet |
 
 Rule: each evening raise the stop to (close − 2xATR) if that is higher than the current stop. Never lower it. Sell next day if the stop price trades.
 
 _Record: 35 closed, 31% winners, $+12.71 net, balance $1,012.71._
-_All signals: 5328 closed, 33% profitable, -1.28% avg._
+_All signals: 5362 closed, 33% profitable, -1.27% avg._
