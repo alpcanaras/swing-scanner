@@ -1,11 +1,8 @@
-# Trade sheet — 2026-12-05
+# Trade sheet — 2026-12-06
 
 ## Sell
 
-| ticker | in | out | P&L | why |
-|---|---|---|---|---|
-| NEAR | 2.93 | 2.86 | -2.4% ($-3.88) | trailing stop |
-| INJ | 6.11 | 5.12 | -16.2% ($-26.17) | gapped through the stop |
+Nothing to sell.
 
 ## Buy
 
