@@ -1,29 +1,29 @@
-# Crypto risk screen — 06 Dec 2026
+# Crypto risk screen — 07 Dec 2026
 
 ## Watchlist risk read
 
-- BTC (Bitcoin, $892.6B, -26%/7d) — risk LOWER: no major red flags in market data
-- ETH (Ethereum, $171.3B, -17%/7d) — risk LOWER: no major red flags in market data
-- BNB (BNB, $58.1B, -21%/7d) — risk LOWER: modest liquidity (2.6%)
-- XRP (XRP, $47.4B, -21%/7d) — risk LOWER: no major red flags in market data
-- SOL (Solana, $35.4B, -16%/7d) — risk LOWER: no major red flags in market data
-- DOGE (Dogecoin, $7.2B, -20%/7d) — risk LOWER: no major red flags in market data
+- BTC (Bitcoin, $948.3B, -21%/7d) — risk LOWER: modest liquidity (4.8%)
+- ETH (Ethereum, $179.5B, -11%/7d) — risk LOWER: no major red flags in market data
+- BNB (BNB, $60.5B, -16%/7d) — risk MEDIUM: thin liquidity (vol/mcap 1.3% — hard to exit)
+- XRP (XRP, $49.4B, -16%/7d) — risk LOWER: modest liquidity (4.2%)
+- SOL (Solana, $36.5B, -13%/7d) — risk LOWER: no major red flags in market data
+- DOGE (Dogecoin, $7.8B, -13%/7d) — risk LOWER: no major red flags in market data
 
 ## Small-cap discovery — RESEARCH ONLY, NOT PICKS
 
 > Most of these will fail. A public feed cannot find gems before insiders. This tool cannot see rug-pulls, honeypots or fake volume. Treat every name as guilty until proven safe with real due diligence.
 
-- FIGHT (FIGHT, $42M, +596%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 20% of supply circulating (future dilution)
-- RITUAL (Ritual, $99M, +145%/7d) — risk MEDIUM: small-cap; only 18% of supply circulating (future dilution)
-- CKB (Nervos Network, $92M, +138%/7d) — risk LOWER: small-cap
-- QANX (QANplatform, $30M, +102%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); modest liquidity (3.7%)
-- STONK (STONK, $38M, +55%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- IDOL (MEET48, $57M, +22%/7d) — risk LOWER: small-cap
-- MUB (Micron Technology (bStocks Tokenized Stock), $55M, +13%/7d) — risk LOWER: small-cap
-- NBISB (Nebius (bStocks Tokenized Stock), $41M, +11%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- ZK (ZKsync, $72M, +10%/7d) — risk LOWER: small-cap
-- ARX (Arcium, $38M, +10%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 21% of supply circulating (future dilution)
-- MERL (Merlin Chain, $42M, +9%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- USELESS (Useless Coin, $75M, +8%/7d) — risk LOWER: small-cap
+- POWER (Power Protocol, $34M, +225%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 21% of supply circulating (future dilution)
+- WOJAK (wojak, $31M, +168%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); modest liquidity (4.4%)
+- RITUAL (Ritual, $118M, +166%/7d) — risk MEDIUM: small-cap; only 18% of supply circulating (future dilution)
+- QANX (QANplatform, $34M, +124%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); modest liquidity (3.7%)
+- CKB (Nervos Network, $77M, +105%/7d) — risk LOWER: small-cap
+- FIGHT (FIGHT, $42M, +53%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 20% of supply circulating (future dilution)
+- STONK (STONK, $36M, +51%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- O (o1.exchange, $137M, +44%/7d) — risk MEDIUM: small-cap; only 16% of supply circulating (future dilution)
+- ESP (Espresso, $80M, +44%/7d) — risk MEDIUM: small-cap; only 20% of supply circulating (future dilution)
+- ZETA (ZetaChain, $63M, +23%/7d) — risk LOWER: small-cap
+- BEAM (Beam, $198M, +13%/7d) — risk MEDIUM: small-cap; modest liquidity (4.4%)
+- JELLYJELLY (Jelly-My-Jelly, $43M, +12%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
 
 _Objective market-data signals only — no contract audit, no holder analysis. Not financial advice; not a licensed adviser._
