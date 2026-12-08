@@ -1,31 +1,31 @@
-# Long-term ideas (FA) — week of 01 Dec 2026
+# Long-term ideas (FA) — week of 08 Dec 2026
 
 Ranked 513 large caps on value, quality, growth and momentum, max 3 per sector. Relative ranks, not absolute value. Research these — they are not buy signals, and this is a months-to-years view, separate from the swing sheet.
 
 ## Quality at a reasonable price, and in an uptrend
 
-- APA (APA Corporation, $16B) — score 87 [V92/Q69/G90/M97]. strong value & quality & growth & momentum; in an uptrend. P/E 8, ROE 33%, net margin 23%, rev growth 32%, debt/equity 0.4
-- VLO (Valero Energy Corporation, $95B) — score 86 [V94/Q58/G95/M98]. strong value & growth & momentum; in an uptrend. P/E 8, ROE 47%, net margin 9%, rev growth 46%, debt/equity 0.4
-- EOG (EOG Resources, Inc., $79B) — score 86 [V83/Q80/G89/M92]. strong value & quality & growth & momentum; in an uptrend. P/E 10, ROE 26%, net margin 28%, rev growth 43%, debt/equity 0.2
-- CF (CF Industries Holdings, Inc., $17B) — score 81 [V87/Q82/G62/M92]. strong value & quality & momentum; in an uptrend. P/E 8, ROE 31%, net margin 27%, rev growth 12%, debt/equity 0.4
-- PFG (Principal Financial Group Inc, $23B) — score 75 [V78/Q53/G88/M81]. strong value & growth & momentum; in an uptrend. P/E 12, ROE 16%, net margin 12%, rev growth 25%, debt/equity 0.4
-- NUE (Nucor Corporation, $58B) — score 75 [V61/Q55/G88/M94]. strong growth & momentum; in an uptrend. P/E 16, ROE 18%, net margin 9%, rev growth 32%, debt/equity 0.3
-- STT (State Street Corporation, $45B) — score 73 [V74/Q66/G65/M87]. strong value & momentum; in an uptrend. P/E 13, ROE 13%, net margin 24%, rev growth 13%
-- NTAP (NetApp, Inc., $33B) — score 72 [V51/Q60/G83/M95]. strong growth & momentum; in an uptrend. P/E 23, ROE 115%, net margin 19%, rev growth 30%, debt/equity 1.7
-- ANET (Arista Networks, Inc., $230B) — score 72 [V23/Q89/G89/M86]. strong quality & growth & momentum; in an uptrend. P/E 49, ROE 34%, net margin 40%, rev growth 58%
-- HAS (Hasbro, Inc., $16B) — score 72 [V65/Q60/G75/M88]. strong growth & momentum; in an uptrend. P/E 17, ROE 140%, net margin 18%, rev growth 15%, debt/equity 4.1 ⚠ high debt
-- NTRS (Northern Trust Corporation, $31B) — score 72 [V71/Q73/G68/M76]. strong value & quality & growth & momentum; in an uptrend. P/E 13, ROE 18%, net margin 26%, rev growth 12%
-- NXPI (NXP Semiconductors N.V., $65B) — score 71 [V62/Q71/G73/M80]. strong quality & growth & momentum; in an uptrend. P/E 20, ROE 29%, net margin 23%, rev growth 19%, debt/equity 0.9
+- APA (APA Corporation, $15B) — score 87 [V93/Q69/G90/M97]. strong value & quality & growth & momentum; in an uptrend. P/E 7, ROE 33%, net margin 23%, rev growth 32%, debt/equity 0.4
+- VLO (Valero Energy Corporation, $98B) — score 86 [V94/Q58/G95/M99]. strong value & growth & momentum; in an uptrend. P/E 8, ROE 47%, net margin 9%, rev growth 46%, debt/equity 0.4
+- MPC (Marathon Petroleum Corporation, $101B) — score 85 [V97/Q47/G96/M99]. strong value & growth & momentum; in an uptrend. P/E 7, ROE 60%, net margin 8%, rev growth 61%, debt/equity 1.2
+- CF (CF Industries Holdings, Inc., $17B) — score 81 [V87/Q82/G62/M94]. strong value & quality & momentum; in an uptrend. P/E 8, ROE 31%, net margin 27%, rev growth 12%, debt/equity 0.4
+- NEM (Newmont Corporation, $117B) — score 79 [V74/Q87/G70/M83]. strong value & quality & growth & momentum; in an uptrend. P/E 13, ROE 27%, net margin 35%, rev growth 15%, debt/equity 0.2
+- HPE (Hewlett Packard Enterprise Comp, $58B) — score 77 [V74/Q39/G96/M98]. strong value & growth & momentum; in an uptrend. P/E 14, ROE 17%, net margin 9%, rev growth 50%, debt/equity 0.7
+- PFG (Principal Financial Group Inc, $23B) — score 76 [V79/Q53/G88/M84]. strong value & growth & momentum; in an uptrend. P/E 12, ROE 16%, net margin 12%, rev growth 25%, debt/equity 0.4
+- NUE (Nucor Corporation, $60B) — score 74 [V60/Q55/G88/M94]. strong growth & momentum; in an uptrend. P/E 17, ROE 18%, net margin 9%, rev growth 32%, debt/equity 0.3
+- NTRS (Northern Trust Corporation, $30B) — score 73 [V71/Q73/G68/M81]. strong value & quality & growth & momentum; in an uptrend. P/E 13, ROE 18%, net margin 26%, rev growth 12%
+- STT (State Street Corporation, $44B) — score 73 [V75/Q66/G65/M87]. strong value & momentum; in an uptrend. P/E 13, ROE 13%, net margin 24%, rev growth 13%
+- HAS (Hasbro, Inc., $16B) — score 73 [V64/Q59/G75/M93]. strong growth & momentum; in an uptrend. P/E 17, ROE 140%, net margin 18%, rev growth 15%, debt/equity 4.1 ⚠ high debt
+- NTAP (NetApp, Inc., $34B) — score 73 [V54/Q61/G82/M93]. strong growth & momentum; in an uptrend. P/E 22, ROE 119%, net margin 20%, rev growth 35%, debt/equity 1.5
 
 ## Strong businesses currently out of favour (watch, don't chase)
 
-- SNDK (Sandisk Corporation, $102B) — score 95 [V84/Q96/G100/M100]. strong value & quality & growth & momentum; below its 200-day (out of favour). P/E 6, ROE 141%, net margin 67%, rev growth 378%, debt/equity 1.1
-- MU (Micron Technology, Inc., $784B) — score 92 [V74/Q96/G99/M100]. strong value & quality & growth & momentum; below its 200-day (out of favour). P/E 9, ROE 88%, net margin 64%, rev growth 379%, debt/equity 3.7
-- OXY (Occidental Petroleum Corporatio, $55B) — score 82 [V84/Q69/G83/M92]. strong value & quality & growth & momentum; below its 200-day (out of favour). P/E 12, ROE 13%, net margin 33%, rev growth 19%, debt/equity 0.3
-- GEV (GE Vernova Inc., $205B) — score 74 [V59/Q58/G88/M90]. strong growth & momentum; below its 200-day (out of favour). P/E 20, ROE 93%, net margin 24%, rev growth 27%, debt/equity 0.3
-- NEM (Newmont Corporation, $110B) — score 73 [V77/Q87/G70/M59]. strong value & quality & growth; below its 200-day (out of favour). P/E 12, ROE 27%, net margin 35%, rev growth 15%, debt/equity 0.2
-- STLD (Steel Dynamics, Inc., $31B) — score 73 [V59/Q55/G87/M90]. strong growth & momentum; below its 200-day (out of favour). P/E 16, ROE 21%, net margin 9%, rev growth 35%, debt/equity 0.5
-- VRT (Vertiv Holdings, LLC, $72B) — score 72 [V47/Q63/G90/M86]. strong growth & momentum; below its 200-day (out of favour). P/E 35, ROE 47%, net margin 16%, rev growth 61%, debt/equity 0.6
-- HAL (Halliburton Company, $27B) — score 69 [V84/Q49/G59/M84]. strong value & momentum; below its 200-day (out of favour). P/E 13, ROE 19%, net margin 9%, rev growth 2%, debt/equity 0.7
+- SNDK (Sandisk Corporation, $103B) — score 95 [V84/Q96/G100/M100]. strong value & quality & growth & momentum; below its 200-day (out of favour). P/E 6, ROE 141%, net margin 67%, rev growth 378%, debt/equity 1.1
+- MU (Micron Technology, Inc., $770B) — score 92 [V74/Q96/G99/M100]. strong value & quality & growth & momentum; below its 200-day (out of favour). P/E 9, ROE 88%, net margin 64%, rev growth 379%, debt/equity 3.7
+- OXY (Occidental Petroleum Corporatio, $55B) — score 80 [V84/Q69/G83/M84]. strong value & quality & growth & momentum; below its 200-day (out of favour). P/E 12, ROE 13%, net margin 33%, rev growth 19%, debt/equity 0.3
+- GEV (GE Vernova Inc., $194B) — score 69 [V61/Q58/G88/M70]. strong growth & momentum; below its 200-day (out of favour). P/E 19, ROE 93%, net margin 24%, rev growth 27%, debt/equity 0.3
+- DVA (DaVita Inc., $10B) — score 69 [V84/Q43/G53/M96]. strong value & momentum; below its 200-day (out of favour). P/E 12, ROE 97%, net margin 6%, rev growth 5%, debt/equity 11.9 ⚠ high debt
+- LYB (LyondellBasell Industries NV, $17B) — score 68 [V91/Q34/G53/M92]. strong value & momentum; below its 200-day (out of favour). P/E 13, ROE 12%, net margin 4%, rev growth 10%, debt/equity 1.2
+- BE (Bloom Energy Corporation, $58B) — score 68 [V25/Q56/G99/M90]. strong growth & momentum; below its 200-day (out of favour). P/E 118, ROE 40%, net margin 14%, rev growth 138%, debt/equity 1.4 ⚠ very expensive
+- DOW (Dow Inc., $21B) — score 67 [V71/Q24/G82/M91]. strong value & growth & momentum; below its 200-day (out of favour). ROE -3%, net margin -2%, rev growth 13%, debt/equity 1.1 ⚠ loss-making
 
 _Scores are relative to the scanned universe. Free fundamental data is imperfect. Not financial advice; not a licensed adviser._
