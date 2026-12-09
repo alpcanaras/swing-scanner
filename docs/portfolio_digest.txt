@@ -1,4 +1,4 @@
-# Trade sheet — 2026-12-07
+# Trade sheet — 2026-12-08
 
 ## Sell
 
@@ -12,13 +12,13 @@ Nothing to buy — slots full or no setups.
 
 | ticker | entry | now | P&L | stop now | locked in |
 |---|---|---|---|---|---|
-| AMT | 183.18 | 188.84 | +3.1% | 179.69 | not yet |
-| YOU | 52.43 | 56.68 | +8.1% | 50.80 | not yet |
-| PSX | 236.95 | 250.15 | +5.6% | 236.03 | not yet |
-| SJM | 126.86 | 135.16 | +6.5% | 127.80 | +0.7% |
-| VYX | 9.51 | 9.72 | +2.2% | 8.59 | not yet |
+| AMT | 183.18 | 186.76 | +2.0% | 179.69 | not yet |
+| YOU | 52.43 | 53.48 | +2.0% | 50.80 | not yet |
+| PSX | 236.95 | 247.11 | +4.3% | 236.03 | not yet |
+| SJM | 126.86 | 135.36 | +6.7% | 127.80 | +0.7% |
+| VYX | 9.51 | 9.52 | +0.1% | 8.59 | not yet |
 
 Rule: each evening raise the stop to (close − 2xATR) if that is higher than the current stop. Never lower it. Sell next day if the stop price trades.
 
 _Record: 35 closed, 31% winners, $+12.71 net, balance $1,012.71._
-_All signals: 5395 closed, 33% profitable, -1.24% avg._
+_All signals: 5436 closed, 33% profitable, -1.23% avg._
