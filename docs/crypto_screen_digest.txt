@@ -1,29 +1,29 @@
-# Crypto risk screen — 09 Dec 2026
+# Crypto risk screen — 10 Dec 2026
 
 ## Watchlist risk read
 
-- BTC (Bitcoin, $971.1B, -20%/7d) — risk LOWER: modest liquidity (3.1%)
-- ETH (Ethereum, $175.9B, -15%/7d) — risk LOWER: no major red flags in market data
-- BNB (BNB, $59.3B, -21%/7d) — risk MEDIUM: thin liquidity (vol/mcap 1.0% — hard to exit)
-- XRP (XRP, $50.9B, -17%/7d) — risk LOWER: modest liquidity (2.5%)
-- SOL (Solana, $35.9B, -18%/7d) — risk LOWER: no major red flags in market data
-- DOGE (Dogecoin, $7.7B, -19%/7d) — risk LOWER: modest liquidity (5.0%)
+- BTC (Bitcoin, $962.7B, -14%/7d) — risk LOWER: modest liquidity (4.4%)
+- ETH (Ethereum, $179.3B, -7%/7d) — risk LOWER: no major red flags in market data
+- BNB (BNB, $58.5B, -17%/7d) — risk MEDIUM: thin liquidity (vol/mcap 1.4% — hard to exit)
+- XRP (XRP, $50.9B, -11%/7d) — risk LOWER: modest liquidity (3.8%)
+- SOL (Solana, $35.5B, -11%/7d) — risk LOWER: no major red flags in market data
+- DOGE (Dogecoin, $7.6B, -14%/7d) — risk LOWER: no major red flags in market data
 
 ## Small-cap discovery — RESEARCH ONLY, NOT PICKS
 
 > Most of these will fail. A public feed cannot find gems before insiders. This tool cannot see rug-pulls, honeypots or fake volume. Treat every name as guilty until proven safe with real due diligence.
 
-- PDA (PlayDapp, $33M, +152265%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- EDEN (OpenEden, $38M, +128%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- ZETA (ZetaChain, $116M, +124%/7d) — risk LOWER: small-cap
-- CKB (Nervos Network, $67M, +68%/7d) — risk LOWER: small-cap
-- STONK (STONK, $43M, +21%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- ESP (Espresso, $68M, +14%/7d) — risk MEDIUM: small-cap; only 20% of supply circulating (future dilution)
-- SKYAI (SkyAI, $39M, +11%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- JELLYJELLY (Jelly-My-Jelly, $43M, +8%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- Q (Quack AI, $133M, +8%/7d) — risk LOWER: small-cap
-- RIF (Rootstock Infrastructure Framework, $37M, +8%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- NMR (Numeraire, $56M, +6%/7d) — risk LOWER: small-cap
-- SYRUP (Maple Finance, $92M, +2%/7d) — risk LOWER: small-cap
+- EDEN (OpenEden, $54M, +251%/7d) — risk LOWER: small-cap
+- IOTX (IoTeX, $41M, +91%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- CKB (Nervos Network, $67M, +54%/7d) — risk LOWER: small-cap
+- INIT (Initia, $32M, +52%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 22% of supply circulating (future dilution)
+- SKYAI (SkyAI, $39M, +37%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- O (o1.exchange, $110M, +34%/7d) — risk MEDIUM: small-cap; modest liquidity (3.3%); only 16% of supply circulating (future dilution)
+- PONS (Pons, $89M, +30%/7d) — risk LOWER: small-cap
+- JELLYJELLY (Jelly-My-Jelly, $46M, +30%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- XTEN (Extended, $48M, +28%/7d) — risk HIGH: micro-cap (fragile, easily manipulated); only 30% of supply circulating (future dilution); near all-time high (-0% from ATH — chasing risk)
+- ESP (Espresso, $71M, +19%/7d) — risk MEDIUM: small-cap; modest liquidity (4.9%); only 20% of supply circulating (future dilution)
+- RIF (Rootstock Infrastructure Framework, $37M, +17%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- ELSA (HeyElsa, $32M, +16%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 31% of supply circulating (future dilution)
 
 _Objective market-data signals only — no contract audit, no holder analysis. Not financial advice; not a licensed adviser._
