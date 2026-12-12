@@ -1,24 +1,29 @@
-# Trade sheet — 2026-12-10
+# Trade sheet — 2026-12-11
 
 ## Sell
 
-Nothing to sell.
+| ticker | in | out | P&L | why |
+|---|---|---|---|---|
+| YOU | 52.43 | 50.80 | -3.1% ($-6.42) | trailing stop |
+| PSX | 236.95 | 236.03 | -0.4% ($-0.98) | trailing stop |
+| VYX | 9.51 | 8.59 | -9.7% ($-19.53) | trailing stop |
 
 ## Buy
 
-Nothing to buy — slots full or no setups.
+| ticker | setup | signal px | stop $ | stop % | trail | size |
+|---|---|---|---|---|---|---|
+| WRB | mean reversion | 73.28 | 70.12 | -4.3% | 2xATR = $3.17 | $200 = 2.729 sh |
+| AAPL | mean reversion | 338.65 | 323.96 | -4.3% | 2xATR = $14.70 | $200 = 0.5906 sh |
+| WMT | mean reversion | 124.17 | 118.82 | -4.3% | 2xATR = $5.34 | $200 = 1.611 sh |
 
 ## Holding — updated stops
 
 | ticker | entry | now | P&L | stop now | locked in |
 |---|---|---|---|---|---|
-| AMT | 183.18 | 188.02 | +2.6% | 181.48 | not yet |
-| YOU | 52.43 | 54.98 | +4.9% | 50.80 | not yet |
-| PSX | 236.95 | 246.03 | +3.8% | 236.03 | not yet |
-| SJM | 126.86 | 132.15 | +4.2% | 127.80 | +0.7% |
-| VYX | 9.51 | 8.76 | -7.9% | 8.59 | not yet |
+| AMT | 183.18 | 189.20 | +3.3% | 181.48 | not yet |
+| SJM | 126.86 | 130.23 | +2.7% | 127.80 | +0.7% |
 
 Rule: each evening raise the stop to (close − 2xATR) if that is higher than the current stop. Never lower it. Sell next day if the stop price trades.
 
-_Record: 35 closed, 31% winners, $+12.71 net, balance $1,012.71._
-_All signals: 5610 closed, 33% profitable, -1.19% avg._
+_Record: 38 closed, 29% winners, $-14.22 net, balance $985.78._
+_All signals: 5698 closed, 33% profitable, -1.20% avg._

@@ -1,57 +1,57 @@
 Loading data...
 
 ========================================================================
-NDX  |  2026-12-10  |  close 25,980.1  |  trend DOWN  |  3m mom -11.5%
+NDX  |  2026-12-11  |  close 26,312.8  |  trend DOWN  |  3m mom -9.7%
 ========================================================================
-BIAS: FLAT  (score -0.09)
-  fired: FVG retest -> SHORT
-Risk: ATR(14) = 729.7 (2.81%) | stop ~1,459 pts | KO barrier >= 2,189 pts away
-Regime: VIX 25.6 (92th pctile 1y) | size multiplier x0.5
+BIAS: FLAT  (score +0.00)
+  no signals fired today
+Risk: ATR(14) = 716.8 (2.72%) | stop ~1,434 pts | KO barrier >= 2,151 pts away
+Regime: VIX 23.2 (86th pctile 1y) | size multiplier x0.5
 Sizing hint: risk 1% of account / stop distance = position size, then x0.5
 
 Signal history on this index (direction-adjusted fwd returns, % — 'edge' is vs. buy-and-hold drift):
                 signal   N  win%_3d  avg_3d  edge_3d  win%_5d  avg_5d  edge_5d  win%_10d  avg_10d  edge_10d
  RSI(2) mean-reversion 295     56.9    0.29     0.07     58.6    0.40     0.04      58.2     0.43     -0.30
-    IBS mean-reversion 571     55.6    0.32     0.10     58.6    0.56     0.19      59.7     0.69     -0.04
+    IBS mean-reversion 571     55.6    0.32     0.10     58.6    0.56     0.20      59.8     0.69     -0.04
 7-day extreme pullback 550     57.6    0.33     0.11     60.9    0.54     0.18      58.9     0.62     -0.11
  Donchian 20d breakout 743     57.3    0.12    -0.09     57.6    0.18    -0.18      64.7     0.44     -0.28
- Sweep & reclaim (10d) 191     57.1    0.31     0.09     57.6    0.35    -0.01      60.2     0.53     -0.19
-            FVG retest 885     56.7    0.15    -0.07     58.3    0.22    -0.15      57.2     0.31     -0.42
+ Sweep & reclaim (10d) 191     57.1    0.31     0.10     57.6    0.35    -0.01      60.2     0.53     -0.19
+            FVG retest 885     56.8    0.15    -0.07     58.3    0.22    -0.15      57.2     0.31     -0.42
 
 ========================================================================
-SPX  |  2026-12-10  |  close 7,046.6  |  trend DOWN  |  3m mom -8.0%
-========================================================================
-BIAS: FLAT  (score +0.00)
-  fired: FVG retest -> SHORT
-Risk: ATR(14) = 131.5 (1.87%) | stop ~263 pts | KO barrier >= 395 pts away
-Regime: VIX 25.6 (92th pctile 1y) | size multiplier x0.5
-Sizing hint: risk 1% of account / stop distance = position size, then x0.5
-
-Signal history on this index (direction-adjusted fwd returns, % — 'edge' is vs. buy-and-hold drift):
-                signal   N  win%_3d  avg_3d  edge_3d  win%_5d  avg_5d  edge_5d  win%_10d  avg_10d  edge_10d
- RSI(2) mean-reversion 279     56.3    0.22     0.06     62.0    0.39     0.13      52.7     0.15     -0.37
-    IBS mean-reversion 549     53.0    0.10    -0.06     57.6    0.27     0.01      55.5     0.30     -0.22
-7-day extreme pullback 531     57.3    0.21     0.06     60.3    0.33     0.07      55.8     0.34     -0.18
- Donchian 20d breakout 732     57.0    0.07    -0.08     56.4    0.09    -0.17      65.0     0.22     -0.30
- Sweep & reclaim (10d) 173     58.4    0.18     0.02     55.5    0.26    -0.00      54.9     0.40     -0.12
-            FVG retest 945     56.1    0.04    -0.12     56.6    0.04    -0.22      59.6     0.16     -0.35
-
-========================================================================
-RUT  |  2026-12-10  |  close 2,653.0  |  trend DOWN  |  3m mom -8.6%
+SPX  |  2026-12-11  |  close 7,066.2  |  trend DOWN  |  3m mom -7.3%
 ========================================================================
 BIAS: FLAT  (score +0.00)
   no signals fired today
-Risk: ATR(14) = 48.3 (1.82%) | stop ~97 pts | KO barrier >= 145 pts away
-Regime: VIX 25.6 (92th pctile 1y) | size multiplier x0.5
+Risk: ATR(14) = 129.0 (1.82%) | stop ~258 pts | KO barrier >= 387 pts away
+Regime: VIX 23.2 (86th pctile 1y) | size multiplier x0.5
 Sizing hint: risk 1% of account / stop distance = position size, then x0.5
 
 Signal history on this index (direction-adjusted fwd returns, % — 'edge' is vs. buy-and-hold drift):
                 signal   N  win%_3d  avg_3d  edge_3d  win%_5d  avg_5d  edge_5d  win%_10d  avg_10d  edge_10d
- RSI(2) mean-reversion 306     57.2    0.40     0.27     59.8    0.64     0.42      51.0     0.53      0.09
-    IBS mean-reversion 704     52.4    0.23     0.09     54.1    0.38     0.16      50.9     0.28     -0.15
-7-day extreme pullback 607     51.6    0.13    -0.00     54.5    0.35     0.13      49.6     0.28     -0.15
+ RSI(2) mean-reversion 279     56.3    0.22     0.06     62.0    0.39     0.14      52.7     0.15     -0.37
+    IBS mean-reversion 549     53.0    0.10    -0.06     57.6    0.27     0.01      55.6     0.30     -0.22
+7-day extreme pullback 531     57.3    0.21     0.06     60.3    0.33     0.07      55.8     0.34     -0.18
+ Donchian 20d breakout 732     57.0    0.07    -0.08     56.4    0.09    -0.17      65.0     0.22     -0.30
+ Sweep & reclaim (10d) 173     58.4    0.18     0.02     55.5    0.26    -0.00      54.9     0.40     -0.12
+            FVG retest 945     56.1    0.04    -0.11     56.6    0.04    -0.22      59.6     0.16     -0.35
+
+========================================================================
+RUT  |  2026-12-11  |  close 2,646.2  |  trend DOWN  |  3m mom -8.5%
+========================================================================
+BIAS: FLAT  (score +0.00)
+  no signals fired today
+Risk: ATR(14) = 47.5 (1.79%) | stop ~95 pts | KO barrier >= 142 pts away
+Regime: VIX 23.2 (86th pctile 1y) | size multiplier x0.5
+Sizing hint: risk 1% of account / stop distance = position size, then x0.5
+
+Signal history on this index (direction-adjusted fwd returns, % — 'edge' is vs. buy-and-hold drift):
+                signal   N  win%_3d  avg_3d  edge_3d  win%_5d  avg_5d  edge_5d  win%_10d  avg_10d  edge_10d
+ RSI(2) mean-reversion 306     57.2    0.40     0.27     59.8    0.64     0.42      51.2     0.54      0.11
+    IBS mean-reversion 704     52.4    0.23     0.10     54.1    0.38     0.16      50.9     0.29     -0.15
+7-day extreme pullback 607     51.6    0.13    -0.00     54.5    0.35     0.13      49.7     0.29     -0.15
  Donchian 20d breakout 533     51.8   -0.01    -0.14     51.4   -0.11    -0.33      50.3    -0.20     -0.63
- Sweep & reclaim (10d) 208     50.0   -0.02    -0.15     52.2    0.21    -0.01      49.5     0.16     -0.28
+ Sweep & reclaim (10d) 208     50.0   -0.02    -0.15     52.4    0.23     0.01      49.5     0.16     -0.27
             FVG retest 856     48.2   -0.09    -0.22     47.0   -0.17    -0.39      47.3    -0.20     -0.63
 
 HTML report written to docs/index.html
@@ -67,45 +67,45 @@ Downloading 1116 tickers (10y daily)...
   800/1116 done
   1000/1116 done
   1116/1116 done
-  usable: 1095 tickers
+  usable: 1094 tickers
 Checking earnings dates for candidates...
 
 ========================================================================
-STOCK CANDIDATES — 2026-12-10  (universe: 1095 names)
+STOCK CANDIDATES — 2026-12-11  (universe: 1094 names)
 ========================================================================
-ticker  side  score   close                                                                                       signals  RS_3m_%  ATR%    stop  min_KO_dist  expected_pct earnings
-  ZBRA  LONG   1.00  305.84                 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)     -9.4  4.19  280.18        38.49         0.203   in 60d
-     A  LONG   1.00  176.63 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L), FVG retest (L)     23.7  2.80  166.74        14.84         0.165   in 75d
-  AAMI  LONG   1.00   85.24                 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)     -3.0  4.29   77.93        10.97         0.203   in 55d
-   ZBH  LONG   1.00  104.57                 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)     15.5  2.89   98.52         9.08         0.203   in 61d
-   TMO  LONG   1.00  673.88                 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)     13.9  2.87  635.26        57.93         0.203   in 48d
-   TRV  LONG   1.00  390.80                 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)      7.8  2.09  374.44        24.53         0.203   in 40d
-   TDC  LONG   1.00   33.19                 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)     22.5  4.63   30.12         4.61         0.203   in 60d
-   TGT  LONG   1.00  164.99                 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)      9.9  3.22  154.38        15.92         0.203   in 82d
-   STE  LONG   1.00  249.15                 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)     21.8  2.27  237.84        16.97         0.203   in 54d
-   SWK  LONG   1.00  100.16                 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)     16.4  3.94   92.26        11.85         0.203   in 54d
-  KRMN SHORT   0.67   35.34                                         RSI(2) mean-reversion (S), 7-day extreme pullback (S)      3.5  8.00   40.99         8.48         0.205  in 104d
-   DEI SHORT   0.67    9.59                                         RSI(2) mean-reversion (S), 7-day extreme pullback (S)     -5.5  3.63   10.29         1.04         0.205   in 60d
-  SKYD SHORT   0.67    6.93                                         RSI(2) mean-reversion (S), 7-day extreme pullback (S)    -31.0  5.37    7.67         1.12         0.205   in 75d
-  CASY SHORT   0.67  741.32              RSI(2) mean-reversion (S), 7-day extreme pullback (S), Sweep & reclaim (10d) (S)     23.9  3.13  787.66        69.51         0.143   in 87d
-   GPI SHORT   0.54  251.56                                            IBS mean-reversion (S), 7-day extreme pullback (S)     -6.1  4.36  273.48        32.89         0.175   in 48d
-   ARR SHORT   0.54   12.00                                            IBS mean-reversion (S), 7-day extreme pullback (S)    -16.6  3.32   12.80         1.19         0.175   in 68d
-    BG SHORT   0.33   90.21                                                                        IBS mean-reversion (S)    -22.5  3.34   96.24         9.04         0.200   in 54d
-   CAG SHORT   0.33   13.81                                             IBS mean-reversion (S), Donchian 20d breakout (S)     -1.0  4.08   14.94         1.69         0.160   in 26d
-     T SHORT   0.33   22.47                                                                        IBS mean-reversion (S)     -9.5  2.75   23.71         1.86         0.200   in 47d
-   AZO SHORT   0.33 3162.05                                                                        IBS mean-reversion (S)     13.2  3.18 3363.01       301.45         0.200   in 81d
+ticker  side  score  close                                                                          signals  RS_3m_%  ATR%   stop  min_KO_dist  expected_pct earnings
+   WRB  LONG   1.00  73.28    RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)      7.3  2.16  70.12         4.74         0.203   in 44d
+  AAPL  LONG   1.00 338.65    RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)      5.5  2.17 323.96        22.04         0.203   in 47d
+   WMT  LONG   1.00 124.17    RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)     17.8  2.15 118.82         8.03         0.203   in 68d
+   SJM  LONG   1.00 130.23    RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)     12.0  3.17 121.96        12.40         0.203   in 75d
+  SBUX  LONG   1.00 102.76    RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)      8.0  2.67  97.27         8.23         0.203   in 46d
+   TDC  LONG   1.00  32.16    RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)     13.2  4.73  29.12         4.56         0.203   in 59d
+  PLMR  LONG   1.00 163.18    RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)     22.7  2.82 153.98        13.80         0.203   in 61d
+   ROP  LONG   1.00 467.47    RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)     22.5  2.59 443.21        36.39         0.203   in 45d
+   RDN  LONG   1.00  35.83    RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)      4.3  2.14  34.29         2.30         0.203   in 67d
+  SOLV  LONG   1.00  83.65    RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)     -3.2  2.79  78.99         6.99         0.203   in 75d
+  AVGO SHORT   1.00 350.80    RSI(2) mean-reversion (S), IBS mean-reversion (S), 7-day extreme pullback (S)      5.7  5.50 389.37        57.85         0.203   in 81d
+   KMT SHORT   1.00  24.48    RSI(2) mean-reversion (S), IBS mean-reversion (S), 7-day extreme pullback (S)    -12.4  4.20  26.54         3.09         0.203   in 53d
+  SKYD SHORT   0.67   7.06 RSI(2) mean-reversion (S), 7-day extreme pullback (S), Sweep & reclaim (10d) (S)    -31.0  5.18   7.79         1.10         0.143   in 74d
+  NFLX SHORT   0.67  61.89 RSI(2) mean-reversion (S), 7-day extreme pullback (S), Sweep & reclaim (10d) (S)    -19.2  3.29  65.96         6.10         0.143   in 38d
+   GPI SHORT   0.67 258.45                            RSI(2) mean-reversion (S), 7-day extreme pullback (S)     -5.1  4.27 280.53        33.12         0.205   in 47d
+  TRIP SHORT   0.54   7.94                               IBS mean-reversion (S), 7-day extreme pullback (S)    -10.3  5.73   8.85         1.37         0.175   in 61d
+  ADEA SHORT   0.54  16.14                               IBS mean-reversion (S), 7-day extreme pullback (S)    -30.6  5.97  18.07         2.89         0.175   in 72d
+   AGX SHORT   0.33 306.24                                                           IBS mean-reversion (S)    -18.1  6.50 346.05        59.71         0.200  in 103d
+  ACLS SHORT   0.33 100.38                                                           IBS mean-reversion (S)     -1.0  6.85 114.13        20.62         0.200   in 66d
+  ADBE SHORT   0.33 207.89                                           IBS mean-reversion (S), FVG retest (S)    -18.0  4.36 226.02        27.20         0.125   in 89d
 
 Pooled signal history across universe (direction-adjusted fwd returns, %):
                 signal      N  win%_3d  avg_3d  edge_3d  win%_5d  avg_5d  edge_5d  win%_10d  avg_10d  edge_10d
- RSI(2) mean-reversion 221256     52.0    0.19    -0.02     51.9    0.26    -0.07      51.1     0.11     -0.55
-    IBS mean-reversion 368666     51.5    0.14    -0.06     51.6    0.20    -0.13      50.9     0.17     -0.49
-7-day extreme pullback 403953     51.1    0.09    -0.11     51.0    0.15    -0.19      50.4     0.02     -0.64
- Donchian 20d breakout 332275     49.4   -0.09    -0.29     49.4   -0.12    -0.46      49.6    -0.13     -0.79
- Sweep & reclaim (10d) 143006     50.2   -0.00    -0.20     50.1    0.02    -0.31      50.1    -0.02     -0.68
-            FVG retest 570592     50.1   -0.04    -0.24     50.1   -0.05    -0.39      49.9    -0.08     -0.74
+ RSI(2) mean-reversion 221190     52.0    0.18    -0.02     51.9    0.26    -0.07      51.1     0.12     -0.54
+    IBS mean-reversion 368606     51.5    0.14    -0.06     51.6    0.20    -0.13      50.9     0.17     -0.49
+7-day extreme pullback 403875     51.0    0.09    -0.11     51.0    0.15    -0.18      50.4     0.02     -0.64
+ Donchian 20d breakout 332215     49.4   -0.09    -0.29     49.4   -0.12    -0.46      49.6    -0.14     -0.79
+ Sweep & reclaim (10d) 142842     50.1   -0.00    -0.21     50.1    0.02    -0.31      50.1    -0.02     -0.68
+            FVG retest 570611     50.1   -0.04    -0.24     50.1   -0.05    -0.39      49.9    -0.08     -0.74
 
 Reminder: check index bias (scanner.py) — avoid stock longs when the index bias is SHORT, and vice versa. Flagged earnings = consider skipping.
 HTML report written to docs/stocks.html
 
-Paper portfolio: 35 closed trades, €+19.67 gross / €+12.71 net after €6.96 fees.
+Paper portfolio: 38 closed trades, €-6.66 gross / €-14.22 net after €7.56 fees.
 Portfolio page written to docs/portfolio.html
