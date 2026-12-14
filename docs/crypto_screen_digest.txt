@@ -1,29 +1,29 @@
-# Crypto risk screen — 13 Dec 2026
+# Crypto risk screen — 14 Dec 2026
 
 ## Watchlist risk read
 
-- BTC (Bitcoin, $970.5B, +10%/7d) — risk MEDIUM: thin liquidity (vol/mcap 1.7% — hard to exit)
-- ETH (Ethereum, $181.9B, +6%/7d) — risk LOWER: modest liquidity (3.0%)
-- BNB (BNB, $59.6B, +4%/7d) — risk MEDIUM: thin liquidity (vol/mcap 0.5% — hard to exit)
-- XRP (XRP, $50.2B, +6%/7d) — risk MEDIUM: thin liquidity (vol/mcap 1.3% — hard to exit)
-- SOL (Solana, $34.5B, -2%/7d) — risk LOWER: modest liquidity (4.9%)
-- DOGE (Dogecoin, $7.6B, +6%/7d) — risk LOWER: modest liquidity (3.6%)
+- BTC (Bitcoin, $942.9B, -4%/7d) — risk LOWER: modest liquidity (2.0%)
+- ETH (Ethereum, $178.1B, -3%/7d) — risk LOWER: modest liquidity (4.2%)
+- BNB (BNB, $58.5B, -5%/7d) — risk MEDIUM: thin liquidity (vol/mcap 0.7% — hard to exit)
+- XRP (XRP, $49.5B, -4%/7d) — risk MEDIUM: thin liquidity (vol/mcap 1.6% — hard to exit)
+- SOL (Solana, $34.1B, -9%/7d) — risk LOWER: no major red flags in market data
+- DOGE (Dogecoin, $7.5B, -6%/7d) — risk LOWER: modest liquidity (4.4%)
 
 ## Small-cap discovery — RESEARCH ONLY, NOT PICKS
 
 > Most of these will fail. A public feed cannot find gems before insiders. This tool cannot see rug-pulls, honeypots or fake volume. Treat every name as guilty until proven safe with real due diligence.
 
-- EDEN (OpenEden, $39M, +187%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- RIVER (River, $44M, +119%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- FIGHT (FIGHT, $74M, +73%/7d) — risk MEDIUM: small-cap; only 20% of supply circulating (future dilution); near all-time high (-6% from ATH — chasing risk)
-- PONS (Pons, $99M, +72%/7d) — risk LOWER: small-cap
-- WIN (WINkLink, $60M, +65%/7d) — risk LOWER: small-cap
-- TAG (TAGGER, $86M, +54%/7d) — risk MEDIUM: small-cap; modest liquidity (4.8%); only 27% of supply circulating (future dilution)
-- ALLO (Allora, $60M, +50%/7d) — risk LOWER: small-cap
-- ICNT (Impossible Cloud Network Token, $78M, +49%/7d) — risk MEDIUM: small-cap; only 36% of supply circulating (future dilution)
-- BARD (Lombard, $33M, +48%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- SKYAI (SkyAI, $39M, +48%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- CAP (Cap, $198M, +47%/7d) — risk HIGH: small-cap; modest liquidity (3.9%); only 16% of supply circulating (future dilution); near all-time high (-13% from ATH — chasing risk)
-- JELLYJELLY (Jelly-My-Jelly, $54M, +45%/7d) — risk LOWER: small-cap
+- EDEN (OpenEden, $53M, +241%/7d) — risk LOWER: small-cap
+- FIGHT (FIGHT, $77M, +98%/7d) — risk MEDIUM: small-cap; only 20% of supply circulating (future dilution); near all-time high (-4% from ATH — chasing risk)
+- RIVER (River, $35M, +59%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- ALLO (Allora, $63M, +46%/7d) — risk LOWER: small-cap
+- WIN (WINkLink, $56M, +46%/7d) — risk LOWER: small-cap
+- PONS (Pons, $94M, +39%/7d) — risk LOWER: small-cap
+- INIT (Initia, $33M, +37%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 22% of supply circulating (future dilution)
+- JELLYJELLY (Jelly-My-Jelly, $52M, +35%/7d) — risk LOWER: small-cap
+- SKYAI (SkyAI, $51M, +33%/7d) — risk LOWER: small-cap
+- APE (ApeCoin, $49M, +33%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- TAG (TAGGER, $81M, +31%/7d) — risk MEDIUM: small-cap; modest liquidity (3.1%); only 27% of supply circulating (future dilution)
+- BANANAS31 (Banana For Scale, $54M, +26%/7d) — risk MEDIUM: small-cap; modest liquidity (4.1%)
 
 _Objective market-data signals only — no contract audit, no holder analysis. Not financial advice; not a licensed adviser._
