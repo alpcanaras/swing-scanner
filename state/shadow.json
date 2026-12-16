@@ -242,136 +242,6 @@
    "trailed": true
   },
   {
-   "ticker": "CCI",
-   "side": "LONG",
-   "entry": 84.16,
-   "stop": 82.1795,
-   "shares": 1.188212927756654,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-17",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 3,
-   "trailed": true
-  },
-  {
-   "ticker": "IQV",
-   "side": "LONG",
-   "entry": 257.6,
-   "stop": 248.0685,
-   "shares": 0.3881987577639751,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-17",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 3,
-   "trailed": true
-  },
-  {
-   "ticker": "ECPG",
-   "side": "LONG",
-   "entry": 104.75,
-   "stop": 95.4288,
-   "shares": 0.954653937947494,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-17",
-   "days": 19,
-   "families": [
-    "gap",
-    "mean reversion"
-   ],
-   "n_signals": 3,
-   "trailed": true
-  },
-  {
-   "ticker": "VTR",
-   "side": "LONG",
-   "entry": 88.04,
-   "stop": 87.0132,
-   "shares": 1.1358473421172193,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-17",
-   "days": 19,
-   "families": [
-    "gap",
-    "mean reversion"
-   ],
-   "n_signals": 3,
-   "trailed": true
-  },
-  {
-   "ticker": "LH",
-   "side": "LONG",
-   "entry": 368.24,
-   "stop": 371.1721,
-   "shares": 0.27156202476645663,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-17",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 2,
-   "trailed": true
-  },
-  {
-   "ticker": "CLX",
-   "side": "LONG",
-   "entry": 106.7,
-   "stop": 109.0213,
-   "shares": 0.9372071227741331,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-17",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
-   "trailed": true
-  },
-  {
-   "ticker": "EW",
-   "side": "LONG",
-   "entry": 105.43,
-   "stop": 102.4744,
-   "shares": 0.9484966328369534,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-17",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
-   "trailed": true
-  },
-  {
-   "ticker": "ALHC",
-   "side": "SHORT",
-   "entry": 7.62,
-   "stop": 7.2524,
-   "shares": 13.123359580052494,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-17",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
-   "trailed": true
-  },
-  {
    "ticker": "HUM",
    "side": "LONG",
    "entry": 385.78,
@@ -380,7 +250,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-18",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -396,7 +266,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-18",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -412,7 +282,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-18",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -428,7 +298,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-18",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -444,7 +314,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-18",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -460,7 +330,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-18",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -476,57 +346,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-18",
-   "days": 18,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
-   "trailed": true
-  },
-  {
-   "ticker": "ADNT",
-   "side": "SHORT",
-   "entry": 15.44,
-   "stop": 14.7228,
-   "shares": 6.476683937823834,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-18",
-   "days": 18,
-   "families": [
-    "gap",
-    "mean reversion"
-   ],
-   "n_signals": 2,
-   "trailed": true
-  },
-  {
-   "ticker": "BNL",
-   "side": "SHORT",
-   "entry": 18.08,
-   "stop": 18.5404,
-   "shares": 5.5309734513274345,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-18",
-   "days": 18,
-   "families": [
-    "failed breakout",
-    "mean reversion"
-   ],
-   "n_signals": 2,
-   "trailed": true
-  },
-  {
-   "ticker": "PLMR",
-   "side": "LONG",
-   "entry": 157.44,
-   "stop": 162.2693,
-   "shares": 0.6351626016260162,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-18",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -542,7 +362,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-18",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -558,7 +378,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-18",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -574,7 +394,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-18",
-   "days": 18,
+   "days": 19,
    "families": [
     "gap",
     "mean reversion"
@@ -586,12 +406,12 @@
    "ticker": "VMRK",
    "side": "LONG",
    "entry": 63.52,
-   "stop": 63.8657,
+   "stop": 63.9501,
    "shares": 1.5743073047858942,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-18",
-   "days": 18,
+   "days": 19,
    "families": [
     "gap",
     "mean reversion"
@@ -608,7 +428,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-18",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -624,7 +444,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-19",
-   "days": 17,
+   "days": 18,
    "families": [
     "mean reversion"
    ],
@@ -640,7 +460,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-19",
-   "days": 17,
+   "days": 18,
    "families": [
     "mean reversion"
    ],
@@ -656,7 +476,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-19",
-   "days": 17,
+   "days": 18,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -673,7 +493,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-19",
-   "days": 17,
+   "days": 18,
    "families": [
     "mean reversion"
    ],
@@ -689,7 +509,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-19",
-   "days": 17,
+   "days": 18,
    "families": [
     "mean reversion"
    ],
@@ -705,7 +525,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-19",
-   "days": 17,
+   "days": 18,
    "families": [
     "mean reversion"
    ],
@@ -732,12 +552,12 @@
    "ticker": "CALX",
    "side": "SHORT",
    "entry": 33.45,
-   "stop": 32.7941,
+   "stop": 32.7906,
    "shares": 2.9895366218236172,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-19",
-   "days": 17,
+   "days": 18,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -754,7 +574,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-19",
-   "days": 17,
+   "days": 18,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -766,12 +586,12 @@
    "ticker": "VRSK",
    "side": "LONG",
    "entry": 200.52,
-   "stop": 197.4361,
+   "stop": 198.4372,
    "shares": 0.4987033712347895,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-19",
-   "days": 17,
+   "days": 18,
    "families": [
     "mean reversion"
    ],
@@ -787,7 +607,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-20",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -803,7 +623,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-20",
-   "days": 16,
+   "days": 17,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -820,7 +640,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-20",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -836,7 +656,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-20",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -852,7 +672,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-20",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -868,7 +688,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-20",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -884,7 +704,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-20",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -900,7 +720,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-20",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -916,7 +736,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-20",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -932,7 +752,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-20",
-   "days": 16,
+   "days": 17,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -949,7 +769,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-20",
-   "days": 16,
+   "days": 17,
    "families": [
     "gap",
     "mean reversion"
@@ -966,23 +786,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-20",
-   "days": 16,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 2,
-   "trailed": true
-  },
-  {
-   "ticker": "OSW",
-   "side": "LONG",
-   "entry": 30.15,
-   "stop": 30.9713,
-   "shares": 3.316749585406302,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-20",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -998,7 +802,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-20",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -1014,7 +818,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-20",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -1030,7 +834,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-20",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -1045,7 +849,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-20",
-   "days": 16,
+   "days": 17,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -1062,7 +866,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1078,7 +882,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1094,23 +898,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-23",
-   "days": 15,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
-   "trailed": true
-  },
-  {
-   "ticker": "UE",
-   "side": "SHORT",
-   "entry": 20.65,
-   "stop": 20.4869,
-   "shares": 4.842615012106537,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1126,7 +914,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1142,7 +930,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "families": [
     "gap",
     "mean reversion"
@@ -1159,7 +947,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1175,7 +963,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1191,7 +979,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1207,7 +995,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1223,7 +1011,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1234,12 +1022,12 @@
    "ticker": "BCC",
    "side": "SHORT",
    "entry": 65.41,
-   "stop": 63.3135,
+   "stop": 62.9315,
    "shares": 1.5288182235132244,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1255,7 +1043,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1271,7 +1059,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "families": [
     "gap",
     "mean reversion"
@@ -1288,7 +1076,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1304,7 +1092,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1320,7 +1108,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1336,7 +1124,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1352,7 +1140,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1368,7 +1156,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1384,7 +1172,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1400,7 +1188,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -1417,7 +1205,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1433,7 +1221,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1449,7 +1237,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1465,7 +1253,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1481,7 +1269,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1497,7 +1285,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1513,7 +1301,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1529,7 +1317,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1545,7 +1333,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1561,7 +1349,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1577,7 +1365,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1593,7 +1381,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1604,12 +1392,12 @@
    "ticker": "APO",
    "side": "SHORT",
    "entry": 119.84,
-   "stop": 115.8292,
+   "stop": 115.4976,
    "shares": 0.8344459279038718,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1625,7 +1413,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "gap",
     "mean reversion"
@@ -1642,7 +1430,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1658,7 +1446,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1674,7 +1462,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1690,7 +1478,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1706,7 +1494,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "gap",
     "mean reversion"
@@ -1723,7 +1511,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "gap",
     "mean reversion"
@@ -1740,7 +1528,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1756,7 +1544,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "gap",
     "mean reversion"
@@ -1773,7 +1561,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "gap",
     "mean reversion"
@@ -1790,7 +1578,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1806,7 +1594,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1822,7 +1610,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1838,7 +1626,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1854,7 +1642,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1870,7 +1658,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1886,7 +1674,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1902,7 +1690,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1918,7 +1706,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1934,7 +1722,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1950,7 +1738,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1966,7 +1754,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "gap",
     "mean reversion"
@@ -1978,12 +1766,12 @@
    "ticker": "SRPT",
    "side": "SHORT",
    "entry": 15.09,
-   "stop": 14.7825,
+   "stop": 14.622,
    "shares": 6.626905235255136,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -1999,7 +1787,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -2010,12 +1798,12 @@
    "ticker": "MGM",
    "side": "SHORT",
    "entry": 34.32,
-   "stop": 34.8111,
+   "stop": 34.7838,
    "shares": 2.913752913752914,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -2031,7 +1819,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2047,7 +1835,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2058,28 +1846,12 @@
    "ticker": "MRP",
    "side": "SHORT",
    "entry": 26.08,
-   "stop": 25.4276,
+   "stop": 25.3824,
    "shares": 3.834355828220859,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 3,
-   "trailed": true
-  },
-  {
-   "ticker": "BSX",
-   "side": "SHORT",
-   "entry": 45.12,
-   "stop": 45.6339,
-   "shares": 2.2163120567375887,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2095,7 +1867,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2111,7 +1883,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2127,7 +1899,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2143,7 +1915,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2159,7 +1931,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2175,7 +1947,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2191,7 +1963,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2207,7 +1979,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2223,7 +1995,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2239,7 +2011,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2255,7 +2027,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2271,7 +2043,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "failed breakout",
     "gap",
@@ -2289,7 +2061,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2305,7 +2077,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2321,7 +2093,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2337,7 +2109,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -2354,7 +2126,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2386,7 +2158,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "gap",
     "mean reversion"
@@ -2403,7 +2175,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2419,7 +2191,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "gap",
     "mean reversion"
@@ -2436,7 +2208,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2452,7 +2224,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2463,12 +2235,12 @@
    "ticker": "PLAB",
    "side": "SHORT",
    "entry": 25.03,
-   "stop": 22.521,
+   "stop": 22.0763,
    "shares": 3.9952057530962843,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2484,7 +2256,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "gap",
     "mean reversion"
@@ -2501,7 +2273,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2517,7 +2289,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2533,7 +2305,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2549,23 +2321,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
-   "trailed": true
-  },
-  {
-   "ticker": "UAA",
-   "side": "SHORT",
-   "entry": 4.84,
-   "stop": 4.4275,
-   "shares": 20.66115702479339,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2581,7 +2337,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2597,7 +2353,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2608,12 +2364,12 @@
    "ticker": "PENG",
    "side": "SHORT",
    "entry": 37.03,
-   "stop": 44.1908,
+   "stop": 43.5932,
    "shares": 2.7005130974885225,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2629,7 +2385,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "gap",
     "mean reversion"
@@ -2646,7 +2402,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2662,7 +2418,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "gap",
     "mean reversion"
@@ -2674,12 +2430,12 @@
    "ticker": "CLSK",
    "side": "SHORT",
    "entry": 5.18,
-   "stop": 5.5932,
+   "stop": 5.5688,
    "shares": 19.305019305019307,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2695,7 +2451,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2711,7 +2467,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "gap",
     "mean reversion"
@@ -2728,7 +2484,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2744,7 +2500,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2760,7 +2516,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2776,7 +2532,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2792,7 +2548,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2808,7 +2564,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2824,7 +2580,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2840,7 +2596,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2856,7 +2612,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2872,7 +2628,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2883,12 +2639,12 @@
    "ticker": "HPE",
    "side": "SHORT",
    "entry": 40.82,
-   "stop": 48.8938,
+   "stop": 48.1172,
    "shares": 2.449779519843214,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2904,7 +2660,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2920,7 +2676,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2936,7 +2692,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2947,12 +2703,12 @@
    "ticker": "ETR",
    "side": "SHORT",
    "entry": 107.32,
-   "stop": 105.2218,
+   "stop": 105.0416,
    "shares": 0.9317927692881104,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2968,7 +2724,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2984,7 +2740,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -3000,7 +2756,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "gap",
     "mean reversion"
@@ -3017,7 +2773,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -3033,7 +2789,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -3049,7 +2805,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -3066,7 +2822,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -3082,7 +2838,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -3098,7 +2854,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -3114,7 +2870,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -3130,7 +2886,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "gap",
     "mean reversion"
@@ -3147,7 +2903,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "families": [
     "gap",
     "mean reversion"
@@ -3164,7 +2920,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 12,
+   "days": 13,
    "families": [
     "mean reversion"
    ],
@@ -3180,7 +2936,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 12,
+   "days": 13,
    "families": [
     "mean reversion"
    ],
@@ -3196,7 +2952,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 12,
+   "days": 13,
    "families": [
     "mean reversion"
    ],
@@ -3207,12 +2963,12 @@
    "ticker": "BA",
    "side": "SHORT",
    "entry": 167.24,
-   "stop": 162.2402,
+   "stop": 162.1118,
    "shares": 0.5979430758191819,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3228,7 +2984,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 11,
+   "days": 12,
    "families": [
     "gap",
     "mean reversion"
@@ -3240,12 +2996,12 @@
    "ticker": "HAL",
    "side": "SHORT",
    "entry": 32.39,
-   "stop": 29.0315,
+   "stop": 28.9885,
    "shares": 3.0873726458783572,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3261,7 +3017,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3277,23 +3033,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 11,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 2,
-   "trailed": true
-  },
-  {
-   "ticker": "TRN",
-   "side": "SHORT",
-   "entry": 30.62,
-   "stop": 29.2458,
-   "shares": 3.265839320705421,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-27",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3309,7 +3049,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3325,7 +3065,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3341,7 +3081,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 11,
+   "days": 12,
    "families": [
     "gap",
     "mean reversion"
@@ -3358,23 +3098,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 11,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 2,
-   "trailed": true
-  },
-  {
-   "ticker": "EXPE",
-   "side": "SHORT",
-   "entry": 246.62,
-   "stop": 256.1985,
-   "shares": 0.40548211823858565,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-27",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3390,7 +3114,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3401,12 +3125,12 @@
    "ticker": "GNRC",
    "side": "SHORT",
    "entry": 219.17,
-   "stop": 227.9412,
+   "stop": 227.3179,
    "shares": 0.456266824839166,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3422,7 +3146,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 11,
+   "days": 12,
    "families": [
     "gap",
     "mean reversion"
@@ -3455,7 +3179,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3471,7 +3195,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3486,7 +3210,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 11,
+   "days": 12,
    "families": [
     "gap",
     "mean reversion"
@@ -3503,7 +3227,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3519,7 +3243,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3535,7 +3259,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 11,
+   "days": 12,
    "families": [
     "gap",
     "mean reversion"
@@ -3552,7 +3276,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3568,7 +3292,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3584,7 +3308,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3600,7 +3324,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 11,
+   "days": 12,
    "families": [
     "gap",
     "mean reversion"
@@ -3617,7 +3341,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3633,7 +3357,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3649,7 +3373,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3665,7 +3389,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3681,7 +3405,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3697,7 +3421,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3713,7 +3437,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "gap",
     "mean reversion"
@@ -3730,7 +3454,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "gap",
     "mean reversion"
@@ -3747,28 +3471,12 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "failed breakout",
     "mean reversion"
    ],
    "n_signals": 3,
-   "trailed": true
-  },
-  {
-   "ticker": "DCH",
-   "side": "SHORT",
-   "entry": 4.47,
-   "stop": 4.1828,
-   "shares": 22.371364653243848,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-30",
-   "days": 10,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 2,
    "trailed": true
   },
   {
@@ -3780,7 +3488,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -3797,7 +3505,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -3814,7 +3522,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "gap",
     "mean reversion"
@@ -3831,7 +3539,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "gap",
     "mean reversion"
@@ -3848,7 +3556,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3864,7 +3572,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3880,7 +3588,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3896,7 +3604,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3912,7 +3620,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3928,7 +3636,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3944,7 +3652,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3960,7 +3668,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3976,7 +3684,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "gap",
     "mean reversion"
@@ -3993,7 +3701,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "gap",
     "mean reversion"
@@ -4010,7 +3718,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -4025,7 +3733,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -4041,7 +3749,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -4052,12 +3760,12 @@
    "ticker": "MCD",
    "side": "LONG",
    "entry": 278.42,
-   "stop": 274.3483,
+   "stop": 277.0732,
    "shares": 0.3591695998850657,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "gap",
     "mean reversion"
@@ -4074,7 +3782,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -4085,12 +3793,12 @@
    "ticker": "WSC",
    "side": "SHORT",
    "entry": 18.45,
-   "stop": 18.9146,
+   "stop": 18.9019,
    "shares": 5.420054200542006,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -4106,7 +3814,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -4122,7 +3830,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -4138,7 +3846,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -4149,12 +3857,12 @@
    "ticker": "ON",
    "side": "SHORT",
    "entry": 68.29,
-   "stop": 69.0298,
+   "stop": 68.9467,
    "shares": 1.4643432420559377,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -4170,7 +3878,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -4186,7 +3894,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -4202,7 +3910,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -4213,12 +3921,12 @@
    "ticker": "CNK",
    "side": "LONG",
    "entry": 38.62,
-   "stop": 37.6801,
+   "stop": 38.0715,
    "shares": 2.589331952356292,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -4235,7 +3943,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -4251,7 +3959,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -4267,7 +3975,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4278,12 +3986,12 @@
    "ticker": "AESI",
    "side": "SHORT",
    "entry": 6.59,
-   "stop": 6.103,
+   "stop": 6.0948,
    "shares": 15.174506828528074,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4299,7 +4007,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4315,7 +4023,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -4332,7 +4040,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -4349,7 +4057,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4365,7 +4073,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4381,7 +4089,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4397,7 +4105,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -4409,12 +4117,12 @@
    "ticker": "PRIM",
    "side": "SHORT",
    "entry": 69.78,
-   "stop": 72.9135,
+   "stop": 72.4807,
    "shares": 1.4330753797649756,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4430,7 +4138,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4445,7 +4153,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4456,12 +4164,12 @@
    "ticker": "EQIX",
    "side": "SHORT",
    "entry": 1021.34,
-   "stop": 1040.7016,
+   "stop": 1038.7874,
    "shares": 0.09791058805099183,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4477,7 +4185,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4493,7 +4201,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4509,7 +4217,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4525,7 +4233,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4541,7 +4249,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4557,7 +4265,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -4574,7 +4282,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4590,7 +4298,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4606,7 +4314,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4622,7 +4330,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4638,23 +4346,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 2,
-   "trailed": true
-  },
-  {
-   "ticker": "RDNT",
-   "side": "LONG",
-   "entry": 67.1,
-   "stop": 66.0007,
-   "shares": 1.4903129657228018,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4670,7 +4362,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -4687,7 +4379,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4703,7 +4395,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -4720,7 +4412,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4736,7 +4428,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4752,7 +4444,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4768,7 +4460,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -4785,7 +4477,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4801,7 +4493,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4812,12 +4504,12 @@
    "ticker": "BE",
    "side": "SHORT",
    "entry": 224.69,
-   "stop": 214.5177,
+   "stop": 214.1692,
    "shares": 0.4450576349637278,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4833,7 +4525,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4849,7 +4541,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4865,7 +4557,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4880,7 +4572,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4896,7 +4588,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "gap",
     "mean reversion"
@@ -4913,7 +4605,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "gap",
     "mean reversion"
@@ -4925,12 +4617,12 @@
    "ticker": "DLR",
    "side": "SHORT",
    "entry": 170.5,
-   "stop": 172.9163,
+   "stop": 171.7314,
    "shares": 0.5865102639296188,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4946,7 +4638,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4962,7 +4654,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -4978,23 +4670,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 9,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
-   "trailed": true
-  },
-  {
-   "ticker": "MU",
-   "side": "SHORT",
-   "entry": 733.84,
-   "stop": 788.1378,
-   "shares": 0.13626948653657472,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-12-02",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -5010,7 +4686,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5026,7 +4702,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5042,7 +4718,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5058,7 +4734,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5074,7 +4750,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -5086,12 +4762,12 @@
    "ticker": "COHU",
    "side": "SHORT",
    "entry": 46.88,
-   "stop": 45.3536,
+   "stop": 45.2792,
    "shares": 2.1331058020477816,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion",
     "momentum"
@@ -5108,7 +4784,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5124,23 +4800,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 2,
-   "trailed": true
-  },
-  {
-   "ticker": "EYE",
-   "side": "SHORT",
-   "entry": 18.4,
-   "stop": 19.736,
-   "shares": 5.434782608695652,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5156,7 +4816,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -5173,7 +4833,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5184,12 +4844,12 @@
    "ticker": "HUBB",
    "side": "SHORT",
    "entry": 454.92,
-   "stop": 447.5864,
+   "stop": 441.1092,
    "shares": 0.21981886925173655,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5205,7 +4865,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion",
     "momentum"
@@ -5222,7 +4882,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5238,7 +4898,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -5255,7 +4915,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5271,7 +4931,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5287,7 +4947,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion",
     "momentum"
@@ -5304,7 +4964,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5320,7 +4980,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5331,12 +4991,12 @@
    "ticker": "VRT",
    "side": "SHORT",
    "entry": 205.54,
-   "stop": 199.6948,
+   "stop": 198.7697,
    "shares": 0.48652330446628395,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -5353,7 +5013,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -5370,7 +5030,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -5387,7 +5047,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -5404,7 +5064,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5420,7 +5080,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5436,7 +5096,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5452,7 +5112,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5463,12 +5123,12 @@
    "ticker": "LII",
    "side": "SHORT",
    "entry": 363.15,
-   "stop": 382.0766,
+   "stop": 382.0505,
    "shares": 0.2753683051080821,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5479,12 +5139,12 @@
    "ticker": "MCHP",
    "side": "SHORT",
    "entry": 66.83,
-   "stop": 64.2301,
+   "stop": 63.9833,
    "shares": 1.4963339817447254,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5495,12 +5155,12 @@
    "ticker": "CC",
    "side": "SHORT",
    "entry": 12.37,
-   "stop": 12.0292,
+   "stop": 11.9253,
    "shares": 8.084074373484237,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -5517,7 +5177,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -5534,7 +5194,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5550,7 +5210,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion",
     "momentum"
@@ -5567,7 +5227,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5583,7 +5243,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5599,7 +5259,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5615,7 +5275,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5631,7 +5291,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5647,7 +5307,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5663,7 +5323,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "gap",
     "mean reversion"
@@ -5680,7 +5340,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5696,7 +5356,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "gap",
     "mean reversion"
@@ -5713,7 +5373,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5729,7 +5389,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5745,7 +5405,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "gap",
     "mean reversion"
@@ -5762,7 +5422,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5778,7 +5438,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5794,7 +5454,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5810,7 +5470,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5826,7 +5486,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5842,7 +5502,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "gap",
     "mean reversion"
@@ -5854,12 +5514,12 @@
    "ticker": "ARM",
    "side": "SHORT",
    "entry": 179.63,
-   "stop": 180.5804,
+   "stop": 179.2797,
    "shares": 0.5566998830930245,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5875,7 +5535,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "gap",
     "mean reversion"
@@ -5892,7 +5552,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5908,7 +5568,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5924,7 +5584,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5940,7 +5600,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5956,7 +5616,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5967,12 +5627,12 @@
    "ticker": "GFS",
    "side": "SHORT",
    "entry": 41.12,
-   "stop": 40.3543,
+   "stop": 40.2353,
    "shares": 2.4319066147859925,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -5988,7 +5648,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -6004,7 +5664,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -6021,7 +5681,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -6037,7 +5697,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -6053,7 +5713,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -6065,12 +5725,12 @@
    "ticker": "CMI",
    "side": "SHORT",
    "entry": 456.51,
-   "stop": 454.4488,
+   "stop": 453.8184,
    "shares": 0.21905325184552366,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -6081,12 +5741,12 @@
    "ticker": "RSI",
    "side": "SHORT",
    "entry": 12.91,
-   "stop": 14.2217,
+   "stop": 14.1275,
    "shares": 7.745933384972889,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -6097,12 +5757,12 @@
    "ticker": "SIG",
    "side": "LONG",
    "entry": 101.53,
-   "stop": 93.7707,
+   "stop": 94.0224,
    "shares": 0.9849305623953512,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -6118,7 +5778,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -6134,7 +5794,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -6150,7 +5810,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -6166,7 +5826,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 8,
+   "days": 9,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -6183,7 +5843,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -6199,7 +5859,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 7,
+   "days": 8,
    "families": [
     "gap",
     "mean reversion"
@@ -6216,7 +5876,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -6227,12 +5887,12 @@
    "ticker": "LRN",
    "side": "SHORT",
    "entry": 83.58,
-   "stop": 85.4498,
+   "stop": 84.7484,
    "shares": 1.1964584828906437,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -6248,7 +5908,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -6264,7 +5924,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -6280,7 +5940,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -6296,7 +5956,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -6312,7 +5972,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -6328,7 +5988,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -6344,7 +6004,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -6359,7 +6019,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "gap",
     "mean reversion"
@@ -6376,7 +6036,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -6392,28 +6052,13 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "gap",
     "mean reversion"
    ],
    "n_signals": 2,
    "trailed": true
-  },
-  {
-   "ticker": "DXCM",
-   "side": "SHORT",
-   "entry": 72.52,
-   "stop": 79.83,
-   "shares": 1.378929950358522,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-12-04",
-   "days": 6,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1
   },
   {
    "ticker": "CVI",
@@ -6424,7 +6069,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "gap",
     "mean reversion"
@@ -6441,7 +6086,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -6457,27 +6102,12 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
    "n_signals": 1,
    "trailed": true
-  },
-  {
-   "ticker": "RHI",
-   "side": "LONG",
-   "entry": 37.27,
-   "stop": 33.65,
-   "shares": 2.6831231553528303,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-12-04",
-   "days": 6,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1
   },
   {
    "ticker": "NXPI",
@@ -6488,7 +6118,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -6503,7 +6133,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "gap",
     "mean reversion"
@@ -6520,7 +6150,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "gap",
     "mean reversion"
@@ -6537,7 +6167,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion",
     "momentum"
@@ -6554,7 +6184,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -6570,7 +6200,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -6585,7 +6215,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -6601,7 +6231,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -6617,7 +6247,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -6628,12 +6258,12 @@
    "ticker": "PSMT",
    "side": "LONG",
    "entry": 174.19,
-   "stop": 171.6124,
+   "stop": 172.8779,
    "shares": 0.574085768413801,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -6649,7 +6279,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -6666,7 +6296,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 6,
+   "days": 7,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -6683,7 +6313,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6699,7 +6329,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "gap",
     "mean reversion"
@@ -6716,7 +6346,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -6733,7 +6363,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6749,7 +6379,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6765,7 +6395,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "gap",
     "mean reversion"
@@ -6782,7 +6412,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "gap",
     "mean reversion"
@@ -6799,7 +6429,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6815,7 +6445,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6831,7 +6461,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6847,7 +6477,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6863,7 +6493,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "gap",
     "mean reversion"
@@ -6879,7 +6509,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6889,12 +6519,12 @@
    "ticker": "SEDG",
    "side": "SHORT",
    "entry": 21.38,
-   "stop": 22.0504,
+   "stop": 22.0243,
    "shares": 4.677268475210477,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6910,7 +6540,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6926,7 +6556,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "gap",
     "mean reversion"
@@ -6942,7 +6572,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6958,7 +6588,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6974,7 +6604,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6990,7 +6620,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "gap",
     "mean reversion"
@@ -7007,7 +6637,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7023,7 +6653,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "gap",
     "mean reversion"
@@ -7039,7 +6669,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7054,7 +6684,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "gap",
     "mean reversion"
@@ -7066,12 +6696,12 @@
    "ticker": "NOC",
    "side": "LONG",
    "entry": 575.09,
-   "stop": 547.8718,
+   "stop": 548.7525,
    "shares": 0.17388582656627657,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "gap",
     "mean reversion"
@@ -7088,7 +6718,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7104,7 +6734,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7119,7 +6749,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7134,7 +6764,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7150,7 +6780,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7165,7 +6795,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7176,12 +6806,12 @@
    "ticker": "VSTS",
    "side": "LONG",
    "entry": 16.16,
-   "stop": 15.3493,
+   "stop": 15.3993,
    "shares": 6.188118811881188,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7197,7 +6827,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "gap",
     "mean reversion"
@@ -7214,7 +6844,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7225,12 +6855,12 @@
    "ticker": "ACMR",
    "side": "SHORT",
    "entry": 39.7,
-   "stop": 43.3657,
+   "stop": 43.3361,
    "shares": 2.5188916876574305,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion",
     "momentum"
@@ -7247,7 +6877,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7258,12 +6888,12 @@
    "ticker": "SBAC",
    "side": "SHORT",
    "entry": 181.98,
-   "stop": 190.1968,
+   "stop": 188.7302,
    "shares": 0.5495109352676119,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7279,7 +6909,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7290,12 +6920,12 @@
    "ticker": "NE",
    "side": "SHORT",
    "entry": 40.73,
-   "stop": 42.4847,
+   "stop": 42.4366,
    "shares": 2.4551927326295115,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7311,23 +6941,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 2,
-   "trailed": true
-  },
-  {
-   "ticker": "BRC",
-   "side": "SHORT",
-   "entry": 78.56,
-   "stop": 79.8055,
-   "shares": 1.2729124236252545,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7343,7 +6957,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7359,7 +6973,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7374,7 +6988,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "gap",
     "mean reversion"
@@ -7391,7 +7005,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "failed breakout",
     "gap",
@@ -7409,7 +7023,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7425,7 +7039,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -7442,7 +7056,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7458,7 +7072,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7474,7 +7088,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7490,7 +7104,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7505,7 +7119,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7521,7 +7135,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7537,7 +7151,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7553,7 +7167,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7569,7 +7183,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -7585,7 +7199,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7601,7 +7215,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7616,7 +7230,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "gap",
     "mean reversion"
@@ -7633,7 +7247,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7649,7 +7263,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7665,7 +7279,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7681,28 +7295,12 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "gap",
     "mean reversion"
    ],
    "n_signals": 2,
-   "trailed": true
-  },
-  {
-   "ticker": "LZB",
-   "side": "SHORT",
-   "entry": 28.29,
-   "stop": 26.0596,
-   "shares": 3.534817956875221,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-12-08",
-   "days": 4,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
    "trailed": true
   },
   {
@@ -7714,7 +7312,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7725,12 +7323,12 @@
    "ticker": "INCY",
    "side": "LONG",
    "entry": 116.84,
-   "stop": 111.3203,
+   "stop": 115.6085,
    "shares": 0.8558712769599452,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7746,7 +7344,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7762,7 +7360,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7778,7 +7376,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7794,7 +7392,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7810,7 +7408,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -7827,7 +7425,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7843,7 +7441,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7858,7 +7456,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "gap",
     "mean reversion"
@@ -7870,12 +7468,12 @@
    "ticker": "EAT",
    "side": "LONG",
    "entry": 201.73,
-   "stop": 195.2856,
+   "stop": 197.0009,
    "shares": 0.49571209041788533,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7891,7 +7489,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7907,7 +7505,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "failed breakout",
     "gap",
@@ -7924,7 +7522,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7940,7 +7538,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -7956,7 +7554,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -7973,7 +7571,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7988,7 +7586,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7999,12 +7597,12 @@
    "ticker": "JJSF",
    "side": "LONG",
    "entry": 90.81,
-   "stop": 86.5004,
+   "stop": 86.5532,
    "shares": 1.1012003083360864,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -8021,7 +7619,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8036,7 +7634,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8051,7 +7649,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "gap",
     "mean reversion"
@@ -8067,7 +7665,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8082,7 +7680,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "gap",
     "mean reversion"
@@ -8098,7 +7696,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "gap",
     "mean reversion"
@@ -8115,7 +7713,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8131,23 +7729,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
-   "trailed": true
-  },
-  {
-   "ticker": "AAP",
-   "side": "SHORT",
-   "entry": 42.3,
-   "stop": 40.1555,
-   "shares": 2.364066193853428,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8163,7 +7745,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8179,7 +7761,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8195,7 +7777,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "gap",
     "mean reversion"
@@ -8212,7 +7794,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "gap",
     "mean reversion"
@@ -8229,7 +7811,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "gap",
     "mean reversion"
@@ -8246,7 +7828,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8262,7 +7844,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "gap",
     "mean reversion"
@@ -8279,7 +7861,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8295,7 +7877,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8328,7 +7910,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "gap",
     "mean reversion"
@@ -8345,7 +7927,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8360,7 +7942,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "gap",
     "mean reversion"
@@ -8377,7 +7959,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "gap",
     "mean reversion"
@@ -8394,7 +7976,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "gap",
     "mean reversion"
@@ -8406,12 +7988,12 @@
    "ticker": "MXL",
    "side": "SHORT",
    "entry": 44.9,
-   "stop": 53.2055,
+   "stop": 52.9572,
    "shares": 2.2271714922048997,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8422,12 +8004,12 @@
    "ticker": "VSH",
    "side": "SHORT",
    "entry": 24.77,
-   "stop": 26.4434,
+   "stop": 26.3644,
    "shares": 4.037141703673799,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8443,7 +8025,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8458,7 +8040,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8474,28 +8056,12 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "gap",
     "mean reversion"
    ],
    "n_signals": 2,
-   "trailed": true
-  },
-  {
-   "ticker": "AZO",
-   "side": "SHORT",
-   "entry": 3080.5,
-   "stop": 3192.7678,
-   "shares": 0.03246226261970459,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-12-09",
-   "days": 3,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
    "trailed": true
   },
   {
@@ -8507,7 +8073,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8523,7 +8089,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8538,7 +8104,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -8554,7 +8120,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -8571,7 +8137,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8586,7 +8152,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8597,16 +8163,17 @@
    "ticker": "TMO",
    "side": "LONG",
    "entry": 673.88,
-   "stop": 635.26,
+   "stop": 635.2941,
    "shares": 0.14839437288538018,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "TDC",
@@ -8617,7 +8184,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8632,7 +8199,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8647,7 +8214,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8663,7 +8230,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8674,12 +8241,12 @@
    "ticker": "COTY",
    "side": "LONG",
    "entry": 3.61,
-   "stop": 3.2101,
+   "stop": 3.3187,
    "shares": 27.70083102493075,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8695,7 +8262,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8710,7 +8277,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8725,7 +8292,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8741,7 +8308,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8752,16 +8319,17 @@
    "ticker": "SBUX",
    "side": "LONG",
    "entry": 104.19,
-   "stop": 98.71,
+   "stop": 99.0269,
    "shares": 0.9597850081581726,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "SEZL",
@@ -8772,7 +8340,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8788,7 +8356,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8799,12 +8367,12 @@
    "ticker": "PRGO",
    "side": "LONG",
    "entry": 14.79,
-   "stop": 13.8972,
+   "stop": 13.9574,
    "shares": 6.76132521974307,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8820,7 +8388,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8835,7 +8403,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8851,7 +8419,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8867,7 +8435,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8883,7 +8451,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8899,7 +8467,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8915,7 +8483,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion",
     "momentum"
@@ -8932,7 +8500,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8943,12 +8511,12 @@
    "ticker": "EMR",
    "side": "LONG",
    "entry": 152.84,
-   "stop": 144.0114,
+   "stop": 144.3434,
    "shares": 0.6542789845590159,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8959,12 +8527,12 @@
    "ticker": "DHR",
    "side": "LONG",
    "entry": 222.15,
-   "stop": 210.4804,
+   "stop": 212.0797,
    "shares": 0.45014629754670266,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8980,7 +8548,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8996,7 +8564,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9012,7 +8580,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9028,7 +8596,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9043,7 +8611,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9059,7 +8627,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9070,12 +8638,12 @@
    "ticker": "MDT",
    "side": "LONG",
    "entry": 89.86,
-   "stop": 87.9281,
+   "stop": 88.1294,
    "shares": 1.1128421989761852,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9091,7 +8659,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9106,7 +8674,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9122,7 +8690,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9138,7 +8706,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9154,7 +8722,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9170,7 +8738,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9186,7 +8754,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9202,7 +8770,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9218,7 +8786,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9233,7 +8801,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9249,7 +8817,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9260,12 +8828,12 @@
    "ticker": "VTRS",
    "side": "LONG",
    "entry": 19.31,
-   "stop": 18.3368,
+   "stop": 18.4835,
    "shares": 5.178663904712584,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9281,7 +8849,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9297,7 +8865,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9308,12 +8876,12 @@
    "ticker": "VLTO",
    "side": "LONG",
    "entry": 115.52,
-   "stop": 110.8599,
+   "stop": 111.7491,
    "shares": 0.8656509695290859,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9329,7 +8897,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9345,7 +8913,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9361,7 +8929,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9377,7 +8945,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9393,7 +8961,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9408,7 +8976,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9424,7 +8992,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9435,12 +9003,12 @@
    "ticker": "ADMA",
    "side": "LONG",
    "entry": 12.33,
-   "stop": 11.5068,
+   "stop": 11.6135,
    "shares": 8.110300081103,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9456,7 +9024,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9472,7 +9040,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9487,7 +9055,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -9504,7 +9072,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9520,7 +9088,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9530,12 +9098,12 @@
    "ticker": "IPAR",
    "side": "LONG",
    "entry": 134.54,
-   "stop": 129.331,
+   "stop": 129.4309,
    "shares": 0.7432733759476736,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9551,7 +9119,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9566,7 +9134,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9582,7 +9150,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9598,7 +9166,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -9614,7 +9182,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9630,7 +9198,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9645,7 +9213,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9655,12 +9223,12 @@
    "ticker": "MSI",
    "side": "LONG",
    "entry": 544.66,
-   "stop": 525.6095,
+   "stop": 531.4974,
    "shares": 0.18360077846730072,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9676,7 +9244,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9692,7 +9260,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9707,7 +9275,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9723,7 +9291,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9739,7 +9307,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9754,7 +9322,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9769,7 +9337,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9785,7 +9353,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9801,7 +9369,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9817,7 +9385,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -9833,7 +9401,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9849,7 +9417,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9865,7 +9433,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9881,7 +9449,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9897,7 +9465,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9913,7 +9481,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9923,12 +9491,12 @@
    "ticker": "RKT",
    "side": "LONG",
    "entry": 14.87,
-   "stop": 14.1444,
+   "stop": 14.3356,
    "shares": 6.724949562878279,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9944,7 +9512,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9959,7 +9527,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9974,7 +9542,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9989,7 +9557,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -10000,12 +9568,12 @@
    "ticker": "CSCO",
    "side": "LONG",
    "entry": 116.08,
-   "stop": 108.9188,
+   "stop": 109.4995,
    "shares": 0.861474844934528,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "gap",
     "mean reversion"
@@ -10022,7 +9590,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion",
     "momentum"
@@ -10039,7 +9607,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "gap",
     "mean reversion"
@@ -10055,7 +9623,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -10071,7 +9639,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "gap",
     "mean reversion"
@@ -10088,7 +9656,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -10103,7 +9671,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "gap",
     "mean reversion"
@@ -10120,7 +9688,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -10131,16 +9699,17 @@
    "ticker": "SNPS",
    "side": "LONG",
    "entry": 442.37,
-   "stop": 401.13,
+   "stop": 411.2502,
    "shares": 0.2260551122363632,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 1
+   "n_signals": 1,
+   "trailed": true
   },
   {
    "ticker": "TDG",
@@ -10151,7 +9720,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -10167,7 +9736,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -10183,7 +9752,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "gap",
     "mean reversion"
@@ -10200,7 +9769,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -10216,7 +9785,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -10232,7 +9801,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "gap",
     "mean reversion"
@@ -10249,7 +9818,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -10265,7 +9834,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -10282,7 +9851,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion",
     "momentum"
@@ -10299,7 +9868,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -10315,7 +9884,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -10332,7 +9901,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -10347,7 +9916,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10362,7 +9931,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10377,7 +9946,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10387,16 +9956,17 @@
    "ticker": "EG",
    "side": "LONG",
    "entry": 388.3,
-   "stop": 369.5,
+   "stop": 370.0024,
    "shares": 0.25753283543651817,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "CPAY",
@@ -10407,7 +9977,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10422,7 +9992,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10432,12 +10002,12 @@
    "ticker": "TRGP",
    "side": "LONG",
    "entry": 290.82,
-   "stop": 275.1633,
+   "stop": 275.8874,
    "shares": 0.3438553056873668,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10453,7 +10023,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10468,7 +10038,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10483,7 +10053,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10494,12 +10064,12 @@
    "ticker": "MO",
    "side": "LONG",
    "entry": 75.41,
-   "stop": 72.443,
+   "stop": 72.6439,
    "shares": 1.3260840737302746,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10515,7 +10085,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10530,7 +10100,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10545,7 +10115,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10560,7 +10130,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10577,7 +10147,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10587,16 +10157,17 @@
    "ticker": "AIZ",
    "side": "LONG",
    "entry": 300.1,
-   "stop": 287.45,
+   "stop": 288.2916,
    "shares": 0.3332222592469177,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "ALL",
@@ -10607,7 +10178,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10617,12 +10188,12 @@
    "ticker": "AVGO",
    "side": "SHORT",
    "entry": 350.8,
-   "stop": 388.6327,
+   "stop": 386.5198,
    "shares": 0.28506271379703535,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10633,16 +10204,17 @@
    "ticker": "ACGL",
    "side": "LONG",
    "entry": 100.17,
-   "stop": 95.61,
+   "stop": 95.9237,
    "shares": 0.9983028850953379,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "MDLZ",
@@ -10653,7 +10225,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10668,7 +10240,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10683,7 +10255,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10698,7 +10270,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10713,7 +10285,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10728,7 +10300,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10744,7 +10316,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -10761,7 +10333,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10776,7 +10348,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -10792,7 +10364,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10808,7 +10380,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10824,7 +10396,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10839,7 +10411,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10854,7 +10426,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -10870,7 +10442,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10885,7 +10457,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10901,7 +10473,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10912,12 +10484,12 @@
    "ticker": "MAN",
    "side": "LONG",
    "entry": 43.93,
-   "stop": 40.893,
+   "stop": 41.3248,
    "shares": 2.276348736626451,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10933,7 +10505,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10943,12 +10515,12 @@
    "ticker": "SUPN",
    "side": "LONG",
    "entry": 28.37,
-   "stop": 26.5335,
+   "stop": 26.773,
    "shares": 3.5248501938667607,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10959,12 +10531,12 @@
    "ticker": "ADEA",
    "side": "SHORT",
    "entry": 16.14,
-   "stop": 17.9714,
+   "stop": 17.951,
    "shares": 6.195786864931846,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10980,7 +10552,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -10997,7 +10569,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -11014,7 +10586,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -11026,12 +10598,12 @@
    "ticker": "YUM",
    "side": "LONG",
    "entry": 169.13,
-   "stop": 163.537,
+   "stop": 163.8922,
    "shares": 0.591261160054396,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -11047,7 +10619,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -11063,7 +10635,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -11074,28 +10646,29 @@
    "ticker": "DIS",
    "side": "LONG",
    "entry": 131.7,
-   "stop": 126.49,
+   "stop": 127.1731,
    "shares": 0.7593014426727411,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "DIOD",
    "side": "SHORT",
    "entry": 77.87,
-   "stop": 87.2657,
+   "stop": 86.6531,
    "shares": 1.2841916013869268,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -11106,16 +10679,17 @@
    "ticker": "GD",
    "side": "LONG",
    "entry": 372.24,
-   "stop": 358.33,
+   "stop": 359.321,
    "shares": 0.26864388566516223,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 1
+   "n_signals": 1,
+   "trailed": true
   },
   {
    "ticker": "TENB",
@@ -11126,7 +10700,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -11143,7 +10717,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -11159,7 +10733,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -11176,7 +10750,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -11193,7 +10767,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -11210,7 +10784,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -11225,7 +10799,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -11241,7 +10815,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -11256,7 +10830,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -11267,572 +10841,610 @@
    "ticker": "TGTX",
    "side": "LONG",
    "entry": 62.59,
-   "stop": 56.27,
+   "stop": 57.6471,
    "shares": 1.5976993129892954,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "RSG",
    "side": "LONG",
    "entry": 242.89,
-   "stop": 234.46,
+   "stop": 235.8669,
    "shares": 0.41170900407591915,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "CB",
    "side": "LONG",
    "entry": 349.41,
-   "stop": 336.83,
+   "stop": 342.2058,
    "shares": 0.2861967316333247,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "CBRL",
    "side": "LONG",
    "entry": 64.15,
-   "stop": 57.43,
+   "stop": 59.7852,
    "shares": 1.5588464536243178,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "PODD",
    "side": "SHORT",
    "entry": 140.48,
-   "stop": 151.31,
+   "stop": 148.3612,
    "shares": 0.7118451025056948,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "PEB",
    "side": "LONG",
    "entry": 20.59,
-   "stop": 19.36,
+   "stop": 19.4959,
    "shares": 4.856726566294317,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "PFE",
    "side": "LONG",
    "entry": 26.75,
-   "stop": 25.41,
+   "stop": 26.7185,
    "shares": 3.7383177570093458,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "NSIT",
    "side": "LONG",
    "entry": 157.09,
-   "stop": 139.64,
+   "stop": 141.4893,
    "shares": 0.6365777579731364,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "MRK",
    "side": "LONG",
    "entry": 135.52,
-   "stop": 128.16,
+   "stop": 131.6523,
    "shares": 0.7378984651711924,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "MRSH",
    "side": "LONG",
    "entry": 205.51,
-   "stop": 196.56,
+   "stop": 198.8961,
    "shares": 0.48659432631015526,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "MSCI",
    "side": "LONG",
    "entry": 627.35,
-   "stop": 598.41,
+   "stop": 602.583,
    "shares": 0.15940065354267952,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "MA",
    "side": "LONG",
    "entry": 646.52,
-   "stop": 621.48,
+   "stop": 631.2876,
    "shares": 0.15467425601682858,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "MAR",
    "side": "LONG",
    "entry": 404.67,
-   "stop": 386.64,
+   "stop": 391.4723,
    "shares": 0.24711493315541058,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "MAS",
    "side": "LONG",
    "entry": 79.08,
-   "stop": 74.16,
+   "stop": 75.3458,
    "shares": 1.2645422357106728,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "LPG",
    "side": "LONG",
    "entry": 44.72,
-   "stop": 40.72,
+   "stop": 40.7985,
    "shares": 2.23613595706619,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "DGII",
    "side": "SHORT",
    "entry": 61.7,
-   "stop": 67.6,
+   "stop": 65.9029,
    "shares": 1.6207455429497568,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion",
     "momentum"
    ],
-   "n_signals": 4
+   "n_signals": 4,
+   "trailed": true
   },
   {
    "ticker": "DORM",
    "side": "LONG",
    "entry": 127.33,
-   "stop": 118.67,
+   "stop": 122.8113,
    "shares": 0.7853608733212911,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "CTSH",
    "side": "LONG",
    "entry": 59.25,
-   "stop": 54.55,
+   "stop": 55.8441,
    "shares": 1.6877637130801688,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "COST",
    "side": "LONG",
    "entry": 1023.44,
-   "stop": 986.56,
+   "stop": 999.1977,
    "shares": 0.0977096849839756,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "CPK",
    "side": "LONG",
    "entry": 129.66,
-   "stop": 124.17,
+   "stop": 127.6804,
    "shares": 0.7712478790683326,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "KHC",
    "side": "LONG",
    "entry": 23.92,
-   "stop": 22.35,
+   "stop": 22.8129,
    "shares": 4.180602006688963,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "KIM",
    "side": "LONG",
    "entry": 24.65,
-   "stop": 23.82,
+   "stop": 24.037,
    "shares": 4.056795131845842,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "ICE",
    "side": "LONG",
    "entry": 175.5,
-   "stop": 168.57,
+   "stop": 170.3011,
    "shares": 0.5698005698005698,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "HLT",
    "side": "LONG",
    "entry": 356.79,
-   "stop": 341.87,
+   "stop": 345.9991,
    "shares": 0.2802769135906275,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "HST",
    "side": "LONG",
    "entry": 24.15,
-   "stop": 22.99,
+   "stop": 23.3201,
    "shares": 4.140786749482402,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "GFF",
    "side": "LONG",
    "entry": 95.0,
-   "stop": 87.57,
+   "stop": 88.6261,
    "shares": 1.0526315789473684,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "GPC",
    "side": "LONG",
    "entry": 117.3,
-   "stop": 109.09,
+   "stop": 109.809,
    "shares": 0.8525149190110827,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "GWW",
    "side": "LONG",
    "entry": 1402.53,
-   "stop": 1338.32,
+   "stop": 1355.6608,
    "shares": 0.07129972264407891,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "FDS",
    "side": "LONG",
    "entry": 293.69,
-   "stop": 272.3,
+   "stop": 277.9808,
    "shares": 0.3404950798460962,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "ERIE",
    "side": "LONG",
    "entry": 258.91,
-   "stop": 243.79,
+   "stop": 247.0146,
    "shares": 0.386234598895369,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "WWW",
    "side": "LONG",
    "entry": 22.08,
-   "stop": 19.91,
+   "stop": 20.2341,
    "shares": 4.528985507246377,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "WDAY",
    "side": "LONG",
    "entry": 160.48,
-   "stop": 146.29,
+   "stop": 148.4778,
    "shares": 0.6231306081754736,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "V",
    "side": "LONG",
    "entry": 421.92,
-   "stop": 405.95,
+   "stop": 412.5846,
    "shares": 0.23701175578308684,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "VCTR",
    "side": "LONG",
    "entry": 110.66,
-   "stop": 100.87,
+   "stop": 102.3861,
    "shares": 0.9036688957166095,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "TRV",
    "side": "LONG",
    "entry": 372.96,
-   "stop": 356.93,
+   "stop": 358.306,
    "shares": 0.26812526812526816,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "ULTA",
    "side": "LONG",
    "entry": 614.99,
-   "stop": 570.33,
+   "stop": 586.3515,
    "shares": 0.16260426998812988,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "ADP",
    "side": "LONG",
    "entry": 303.68,
-   "stop": 291.44,
+   "stop": 296.1786,
    "shares": 0.3292939936775553,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "AGYS",
    "side": "LONG",
    "entry": 107.3,
-   "stop": 98.67,
+   "stop": 100.4482,
    "shares": 0.9319664492078286,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "AAMI",
@@ -11843,7 +11455,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -11854,108 +11466,115 @@
    "ticker": "UTI",
    "side": "SHORT",
    "entry": 25.5,
-   "stop": 28.48,
+   "stop": 27.8426,
    "shares": 3.9215686274509802,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "GEHC",
    "side": "LONG",
    "entry": 76.17,
-   "stop": 71.99,
+   "stop": 72.2416,
    "shares": 1.312852829197847,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "GILD",
    "side": "LONG",
    "entry": 156.54,
-   "stop": 147.89,
+   "stop": 150.979,
    "shares": 0.6388143605468252,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "IBM",
    "side": "LONG",
    "entry": 263.81,
-   "stop": 244.3,
+   "stop": 251.0882,
    "shares": 0.37906068761608736,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "gap",
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "SKYD",
    "side": "SHORT",
    "entry": 7.86,
-   "stop": 8.66,
+   "stop": 8.5434,
    "shares": 12.72264631043257,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "failed breakout",
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "CME",
    "side": "LONG",
    "entry": 311.67,
-   "stop": 300.65,
+   "stop": 303.8631,
    "shares": 0.32085218339910804,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "CL",
    "side": "LONG",
    "entry": 95.65,
-   "stop": 91.59,
+   "stop": 91.6335,
    "shares": 1.0454783063251436,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "SJM",
@@ -11966,7 +11585,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -11977,61 +11596,65 @@
    "ticker": "MTD",
    "side": "LONG",
    "entry": 1621.04,
-   "stop": 1536.23,
+   "stop": 1581.259,
    "shares": 0.061688792380200363,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "MSGK",
    "side": "LONG",
    "entry": 319.93,
-   "stop": 302.89,
+   "stop": 305.5806,
    "shares": 0.3125683743318851,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "MRNA",
    "side": "LONG",
    "entry": 221.76,
-   "stop": 188.11,
+   "stop": 193.0883,
    "shares": 0.45093795093795097,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "SPGI",
    "side": "LONG",
    "entry": 442.18,
-   "stop": 420.89,
+   "stop": 424.6444,
    "shares": 0.2261522456917997,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "PGR",
@@ -12042,7 +11665,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -12057,7 +11680,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -12067,16 +11690,17 @@
    "ticker": "PSA",
    "side": "LONG",
    "entry": 320.71,
-   "stop": 308.62,
+   "stop": 312.4369,
    "shares": 0.3118081756103645,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "CHD",
@@ -12087,7 +11711,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -12097,168 +11721,179 @@
    "ticker": "IT",
    "side": "LONG",
    "entry": 171.41,
-   "stop": 156.12,
+   "stop": 160.6936,
    "shares": 0.5833965346245843,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "VYX",
    "side": "LONG",
    "entry": 8.38,
-   "stop": 7.25,
+   "stop": 7.5822,
    "shares": 11.933174224343674,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "CMG",
    "side": "LONG",
    "entry": 37.24,
-   "stop": 34.44,
+   "stop": 34.8728,
    "shares": 2.685284640171858,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "RCL",
    "side": "LONG",
    "entry": 312.49,
-   "stop": 288.76,
+   "stop": 291.8762,
    "shares": 0.3200102403276905,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "IR",
    "side": "LONG",
    "entry": 82.07,
-   "stop": 76.42,
+   "stop": 76.8708,
    "shares": 1.2184720360667725,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "CORT",
    "side": "SHORT",
    "entry": 78.04,
-   "stop": 87.0,
+   "stop": 84.7231,
    "shares": 1.2813941568426448,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion",
     "momentum"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "JNJ",
    "side": "LONG",
    "entry": 254.94,
-   "stop": 242.28,
+   "stop": 246.7068,
    "shares": 0.39224915666431315,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "TDW",
    "side": "SHORT",
    "entry": 69.07,
-   "stop": 76.98,
+   "stop": 73.5821,
    "shares": 1.4478065730418417,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 1
+   "n_signals": 1,
+   "trailed": true
   },
   {
    "ticker": "ALGT",
    "side": "LONG",
    "entry": 89.86,
-   "stop": 78.67,
+   "stop": 79.0403,
    "shares": 1.1128421989761852,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "gap",
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "RELY",
    "side": "LONG",
    "entry": 24.46,
-   "stop": 22.2,
+   "stop": 23.0393,
    "shares": 4.088307440719542,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 1
+   "n_signals": 1,
+   "trailed": true
   },
   {
    "ticker": "PRVA",
    "side": "LONG",
    "entry": 26.69,
-   "stop": 25.15,
+   "stop": 25.2656,
    "shares": 3.746721618583739,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 1
+   "n_signals": 1,
+   "trailed": true
   },
   {
    "ticker": "UAL",
@@ -12269,7 +11904,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -12279,16 +11914,17 @@
    "ticker": "FLO",
    "side": "SHORT",
    "entry": 4.04,
-   "stop": 4.65,
+   "stop": 4.6131,
    "shares": 24.752475247524753,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 1
+   "n_signals": 1,
+   "trailed": true
   },
   {
    "ticker": "ES",
@@ -12299,7 +11935,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -12309,46 +11945,49 @@
    "ticker": "ESS",
    "side": "LONG",
    "entry": 273.0,
-   "stop": 262.94,
+   "stop": 263.5214,
    "shares": 0.3663003663003663,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 1
+   "n_signals": 1,
+   "trailed": true
   },
   {
    "ticker": "PBI",
    "side": "SHORT",
    "entry": 14.39,
-   "stop": 15.19,
+   "stop": 15.1035,
    "shares": 6.949270326615705,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 1
+   "n_signals": 1,
+   "trailed": true
   },
   {
    "ticker": "PDD",
    "side": "SHORT",
    "entry": 87.68,
-   "stop": 93.88,
+   "stop": 92.4825,
    "shares": 1.1405109489051093,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 1
+   "n_signals": 1,
+   "trailed": true
   },
   {
    "ticker": "NATL",
@@ -12356,6 +11995,394 @@
    "entry": 49.58,
    "stop": 48.28,
    "shares": 2.016942315449778,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 1,
+   "families": [
+    "gap",
+    "mean reversion"
+   ],
+   "n_signals": 2
+  },
+  {
+   "ticker": "IRM",
+   "side": "SHORT",
+   "entry": 104.61,
+   "stop": 108.9042,
+   "shares": 0.9559315553006404,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 1,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true
+  },
+  {
+   "ticker": "LEU",
+   "side": "SHORT",
+   "entry": 71.06,
+   "stop": 85.23,
+   "shares": 1.4072614691809737,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 1,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1
+  },
+  {
+   "ticker": "CVNA",
+   "side": "LONG",
+   "entry": 76.97,
+   "stop": 71.1312,
+   "shares": 1.2992074834351046,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 1,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true
+  },
+  {
+   "ticker": "CPRT",
+   "side": "LONG",
+   "entry": 32.63,
+   "stop": 30.39,
+   "shares": 3.064664419246092,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 1,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1
+  },
+  {
+   "ticker": "HWM",
+   "side": "SHORT",
+   "entry": 240.03,
+   "stop": 254.2606,
+   "shares": 0.4166145898429363,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 1,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true
+  },
+  {
+   "ticker": "HAYW",
+   "side": "LONG",
+   "entry": 15.75,
+   "stop": 14.677,
+   "shares": 6.349206349206349,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 1,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true
+  },
+  {
+   "ticker": "DPZ",
+   "side": "LONG",
+   "entry": 362.74,
+   "stop": 348.662,
+   "shares": 0.2756795500909742,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 1,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true
+  },
+  {
+   "ticker": "PCG",
+   "side": "SHORT",
+   "entry": 14.73,
+   "stop": 15.2126,
+   "shares": 6.788866259334691,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 1,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true
+  },
+  {
+   "ticker": "CENTA",
+   "side": "SHORT",
+   "entry": 32.13,
+   "stop": 34.5819,
+   "shares": 3.112356053532524,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 1,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true
+  },
+  {
+   "ticker": "PLD",
+   "side": "SHORT",
+   "entry": 128.72,
+   "stop": 131.9171,
+   "shares": 0.7768800497203232,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 1,
+   "families": [
+    "failed breakout",
+    "mean reversion"
+   ],
+   "n_signals": 2,
+   "trailed": true
+  },
+  {
+   "ticker": "RHP",
+   "side": "LONG",
+   "entry": 134.64,
+   "stop": 129.2802,
+   "shares": 0.7427213309566252,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 1,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true
+  },
+  {
+   "ticker": "ZS",
+   "side": "LONG",
+   "entry": 253.71,
+   "stop": 218.88,
+   "shares": 0.39415080209688225,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 3
+  },
+  {
+   "ticker": "CNXC",
+   "side": "LONG",
+   "entry": 28.04,
+   "stop": 24.37,
+   "shares": 3.566333808844508,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 3
+  },
+  {
+   "ticker": "NDAQ",
+   "side": "LONG",
+   "entry": 109.37,
+   "stop": 103.95,
+   "shares": 0.9143275121148395,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 3
+  },
+  {
+   "ticker": "LH",
+   "side": "LONG",
+   "entry": 375.32,
+   "stop": 360.07,
+   "shares": 0.2664393051262922,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 3
+  },
+  {
+   "ticker": "VIRT",
+   "side": "LONG",
+   "entry": 55.51,
+   "stop": 50.01,
+   "shares": 1.8014772113132769,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 3
+  },
+  {
+   "ticker": "PGNY",
+   "side": "LONG",
+   "entry": 35.38,
+   "stop": 33.2,
+   "shares": 2.8264556246466928,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 0,
+   "families": [
+    "failed breakout",
+    "mean reversion"
+   ],
+   "n_signals": 3
+  },
+  {
+   "ticker": "GO",
+   "side": "LONG",
+   "entry": 10.86,
+   "stop": 9.78,
+   "shares": 9.208103130755065,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2
+  },
+  {
+   "ticker": "VVX",
+   "side": "LONG",
+   "entry": 76.0,
+   "stop": 69.81,
+   "shares": 1.3157894736842106,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2
+  },
+  {
+   "ticker": "ATMU",
+   "side": "LONG",
+   "entry": 52.57,
+   "stop": 48.59,
+   "shares": 1.9022256039566292,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2
+  },
+  {
+   "ticker": "CBOE",
+   "side": "LONG",
+   "entry": 367.36,
+   "stop": 345.51,
+   "shares": 0.272212543554007,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2
+  },
+  {
+   "ticker": "CLX",
+   "side": "LONG",
+   "entry": 111.18,
+   "stop": 105.02,
+   "shares": 0.8994423457456376,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 0,
+   "families": [
+    "gap",
+    "mean reversion"
+   ],
+   "n_signals": 3
+  },
+  {
+   "ticker": "PTGX",
+   "side": "LONG",
+   "entry": 140.56,
+   "stop": 127.83,
+   "shares": 0.7114399544678429,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2
+  },
+  {
+   "ticker": "PEP",
+   "side": "SHORT",
+   "entry": 138.81,
+   "stop": 144.79,
+   "shares": 0.7204091924212953,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2
+  },
+  {
+   "ticker": "APP",
+   "side": "LONG",
+   "entry": 431.93,
+   "stop": 380.64,
+   "shares": 0.23151899613363275,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
@@ -12367,41 +12394,11 @@
    "n_signals": 2
   },
   {
-   "ticker": "IRM",
-   "side": "SHORT",
-   "entry": 104.61,
-   "stop": 111.52,
-   "shares": 0.9559315553006404,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-12-15",
-   "days": 0,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1
-  },
-  {
-   "ticker": "LEU",
-   "side": "SHORT",
-   "entry": 71.06,
-   "stop": 85.23,
-   "shares": 1.4072614691809737,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-12-15",
-   "days": 0,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1
-  },
-  {
-   "ticker": "CVNA",
+   "ticker": "TSCO",
    "side": "LONG",
-   "entry": 76.97,
-   "stop": 70.06,
-   "shares": 1.2992074834351046,
+   "entry": 35.24,
+   "stop": 32.58,
+   "shares": 2.837684449489217,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
@@ -12412,11 +12409,11 @@
    "n_signals": 1
   },
   {
-   "ticker": "CPRT",
+   "ticker": "ATEN",
    "side": "LONG",
-   "entry": 32.63,
-   "stop": 30.39,
-   "shares": 3.064664419246092,
+   "entry": 37.3,
+   "stop": 32.94,
+   "shares": 2.680965147453083,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
@@ -12427,26 +12424,11 @@
    "n_signals": 1
   },
   {
-   "ticker": "HWM",
-   "side": "SHORT",
-   "entry": 240.03,
-   "stop": 256.01,
-   "shares": 0.4166145898429363,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-12-15",
-   "days": 0,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1
-  },
-  {
-   "ticker": "HAYW",
+   "ticker": "UPBD",
    "side": "LONG",
-   "entry": 15.75,
-   "stop": 14.65,
-   "shares": 6.349206349206349,
+   "entry": 30.27,
+   "stop": 27.62,
+   "shares": 3.303600925008259,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
@@ -12457,11 +12439,43 @@
    "n_signals": 1
   },
   {
-   "ticker": "DPZ",
+   "ticker": "EW",
    "side": "LONG",
-   "entry": 362.74,
-   "stop": 345.66,
-   "shares": 0.2756795500909742,
+   "entry": 105.5,
+   "stop": 100.59,
+   "shares": 0.9478672985781991,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 0,
+   "families": [
+    "gap",
+    "mean reversion"
+   ],
+   "n_signals": 2
+  },
+  {
+   "ticker": "INSP",
+   "side": "SHORT",
+   "entry": 55.91,
+   "stop": 61.43,
+   "shares": 1.7885888034340907,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 0,
+   "families": [
+    "gap",
+    "mean reversion"
+   ],
+   "n_signals": 2
+  },
+  {
+   "ticker": "WD",
+   "side": "LONG",
+   "entry": 45.36,
+   "stop": 41.9,
+   "shares": 2.2045855379188715,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
@@ -12472,11 +12486,11 @@
    "n_signals": 1
   },
   {
-   "ticker": "PCG",
-   "side": "SHORT",
-   "entry": 14.73,
-   "stop": 15.51,
-   "shares": 6.788866259334691,
+   "ticker": "RAL",
+   "side": "LONG",
+   "entry": 70.66,
+   "stop": 64.11,
+   "shares": 1.4152278516841212,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
@@ -12487,11 +12501,11 @@
    "n_signals": 1
   },
   {
-   "ticker": "CENTA",
-   "side": "SHORT",
-   "entry": 32.13,
-   "stop": 34.68,
-   "shares": 3.112356053532524,
+   "ticker": "META",
+   "side": "LONG",
+   "entry": 659.14,
+   "stop": 606.0,
+   "shares": 0.1517128379403465,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
@@ -12502,11 +12516,41 @@
    "n_signals": 1
   },
   {
-   "ticker": "PLD",
+   "ticker": "ALHC",
    "side": "SHORT",
-   "entry": 128.72,
-   "stop": 133.64,
-   "shares": 0.7768800497203232,
+   "entry": 6.6,
+   "stop": 7.49,
+   "shares": 15.151515151515152,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1
+  },
+  {
+   "ticker": "NHI",
+   "side": "SHORT",
+   "entry": 63.4,
+   "stop": 66.73,
+   "shares": 1.5772870662460567,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1
+  },
+  {
+   "ticker": "RDNT",
+   "side": "LONG",
+   "entry": 67.54,
+   "stop": 60.58,
+   "shares": 1.4806040864672785,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
@@ -12518,11 +12562,57 @@
    "n_signals": 2
   },
   {
-   "ticker": "RHP",
+   "ticker": "DE",
    "side": "LONG",
-   "entry": 134.64,
-   "stop": 128.46,
-   "shares": 0.7427213309566252,
+   "entry": 626.12,
+   "stop": 584.96,
+   "shares": 0.15971379288315338,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1
+  },
+  {
+   "ticker": "BCPC",
+   "side": "SHORT",
+   "entry": 165.87,
+   "stop": 173.83,
+   "shares": 0.6028817748839452,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1
+  },
+  {
+   "ticker": "BSX",
+   "side": "SHORT",
+   "entry": 45.16,
+   "stop": 48.27,
+   "shares": 2.2143489813994686,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-15",
+   "days": 0,
+   "families": [
+    "failed breakout",
+    "mean reversion"
+   ],
+   "n_signals": 2
+  },
+  {
+   "ticker": "BRC",
+   "side": "SHORT",
+   "entry": 78.92,
+   "stop": 85.65,
+   "shares": 1.2671059300557526,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
@@ -140352,6 +140442,602 @@
    "net": -8.129683982323028,
    "pct": -8.029683982323029,
    "reason": "stop hit"
+  },
+  {
+   "ticker": "CCI",
+   "side": "LONG",
+   "entry": 84.16,
+   "stop": 82.1795,
+   "shares": 1.188212927756654,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-17",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 3,
+   "trailed": true,
+   "exit": 85.63999938964844,
+   "exit_date": "2026-12-15",
+   "gross": 1.7585544078522348,
+   "net": 1.6585544078522347,
+   "pct": 1.7585544078522348,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "IQV",
+   "side": "LONG",
+   "entry": 257.6,
+   "stop": 248.0685,
+   "shares": 0.3881987577639751,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-17",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 3,
+   "trailed": true,
+   "exit": 256.5899963378906,
+   "exit_date": "2026-12-15",
+   "gross": -0.39208216696793385,
+   "net": -0.49208216696793383,
+   "pct": -0.39208216696793385,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "ECPG",
+   "side": "LONG",
+   "entry": 104.75,
+   "stop": 95.4288,
+   "shares": 0.954653937947494,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-17",
+   "days": 20,
+   "families": [
+    "gap",
+    "mean reversion"
+   ],
+   "n_signals": 3,
+   "trailed": true,
+   "exit": 99.9000015258789,
+   "exit_date": "2026-12-15",
+   "gross": -4.630070142359039,
+   "net": -4.730070142359039,
+   "pct": -4.630070142359039,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "VTR",
+   "side": "LONG",
+   "entry": 88.04,
+   "stop": 87.0132,
+   "shares": 1.1358473421172193,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-17",
+   "days": 20,
+   "families": [
+    "gap",
+    "mean reversion"
+   ],
+   "n_signals": 3,
+   "trailed": true,
+   "exit": 89.61000061035156,
+   "exit_date": "2026-12-15",
+   "gross": 1.7832810203902272,
+   "net": 1.683281020390227,
+   "pct": 1.7832810203902272,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "LH",
+   "side": "LONG",
+   "entry": 368.24,
+   "stop": 371.1721,
+   "shares": 0.27156202476645663,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-17",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2,
+   "trailed": true,
+   "exit": 375.32000732421875,
+   "exit_date": "2026-12-15",
+   "gross": 1.922661124326184,
+   "net": 1.8226611243261839,
+   "pct": 1.922661124326184,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "CLX",
+   "side": "LONG",
+   "entry": 106.7,
+   "stop": 109.0213,
+   "shares": 0.9372071227741331,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-17",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 111.18000030517578,
+   "exit_date": "2026-12-15",
+   "gross": 4.198688196041029,
+   "net": 4.09868819604103,
+   "pct": 4.198688196041029,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "EW",
+   "side": "LONG",
+   "entry": 105.43,
+   "stop": 102.4744,
+   "shares": 0.9484966328369534,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-17",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 105.5,
+   "exit_date": "2026-12-15",
+   "gross": 0.06639476429858027,
+   "net": -0.03360523570141974,
+   "pct": 0.06639476429858027,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "ALHC",
+   "side": "SHORT",
+   "entry": 7.62,
+   "stop": 7.2524,
+   "shares": 13.123359580052494,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-17",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 6.599999904632568,
+   "exit_date": "2026-12-15",
+   "gross": 13.385828023194643,
+   "net": 13.285828023194643,
+   "pct": 13.385828023194643,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "ADNT",
+   "side": "SHORT",
+   "entry": 15.44,
+   "stop": 14.7228,
+   "shares": 6.476683937823834,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-18",
+   "days": 19,
+   "families": [
+    "gap",
+    "mean reversion"
+   ],
+   "n_signals": 2,
+   "trailed": true,
+   "exit": 15.331080459594727,
+   "exit_date": "2026-12-15",
+   "gross": 0.7054374378579841,
+   "net": 0.6054374378579841,
+   "pct": 0.7054374378579841,
+   "reason": "gapped through the stop"
+  },
+  {
+   "ticker": "BNL",
+   "side": "SHORT",
+   "entry": 18.08,
+   "stop": 18.5404,
+   "shares": 5.5309734513274345,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-18",
+   "days": 19,
+   "families": [
+    "failed breakout",
+    "mean reversion"
+   ],
+   "n_signals": 2,
+   "trailed": true,
+   "exit": 18.5404,
+   "exit_date": "2026-12-15",
+   "gross": -2.54646017699117,
+   "net": -2.64646017699117,
+   "pct": -2.54646017699117,
+   "reason": "trailing stop"
+  },
+  {
+   "ticker": "PLMR",
+   "side": "LONG",
+   "entry": 157.44,
+   "stop": 162.2693,
+   "shares": 0.6351626016260162,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-18",
+   "days": 19,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 160.25639392089843,
+   "exit_date": "2026-12-15",
+   "gross": 1.7888680900015463,
+   "net": 1.6888680900015463,
+   "pct": 1.7888680900015463,
+   "reason": "gapped through the stop"
+  },
+  {
+   "ticker": "OSW",
+   "side": "LONG",
+   "entry": 30.15,
+   "stop": 30.9713,
+   "shares": 3.316749585406302,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-20",
+   "days": 17,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2,
+   "trailed": true,
+   "exit": 30.9713,
+   "exit_date": "2026-12-15",
+   "gross": 2.7240464344941984,
+   "net": 2.6240464344941983,
+   "pct": 2.7240464344941984,
+   "reason": "trailing stop"
+  },
+  {
+   "ticker": "UE",
+   "side": "SHORT",
+   "entry": 20.65,
+   "stop": 20.4869,
+   "shares": 4.842615012106537,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-23",
+   "days": 16,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 20.66231992340088,
+   "exit_date": "2026-12-15",
+   "gross": -0.05966064600910818,
+   "net": -0.15966064600910818,
+   "pct": -0.05966064600910817,
+   "reason": "gapped through the stop"
+  },
+  {
+   "ticker": "BSX",
+   "side": "SHORT",
+   "entry": 45.12,
+   "stop": 45.6339,
+   "shares": 2.2163120567375887,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-25",
+   "days": 14,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 3,
+   "trailed": true,
+   "exit": 45.6339,
+   "exit_date": "2026-12-15",
+   "gross": -1.138962765957446,
+   "net": -1.238962765957446,
+   "pct": -1.138962765957446,
+   "reason": "trailing stop"
+  },
+  {
+   "ticker": "UAA",
+   "side": "SHORT",
+   "entry": 4.84,
+   "stop": 4.4275,
+   "shares": 20.66115702479339,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-25",
+   "days": 14,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 4.588280172348022,
+   "exit_date": "2026-12-15",
+   "gross": 5.200822885371439,
+   "net": 5.100822885371439,
+   "pct": 5.200822885371439,
+   "reason": "gapped through the stop"
+  },
+  {
+   "ticker": "TRN",
+   "side": "SHORT",
+   "entry": 30.62,
+   "stop": 29.2458,
+   "shares": 3.265839320705421,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-27",
+   "days": 12,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2,
+   "trailed": true,
+   "exit": 29.557760536193847,
+   "exit_date": "2026-12-15",
+   "gross": 3.4691034089031816,
+   "net": 3.3691034089031815,
+   "pct": 3.4691034089031816,
+   "reason": "gapped through the stop"
+  },
+  {
+   "ticker": "EXPE",
+   "side": "SHORT",
+   "entry": 246.62,
+   "stop": 256.1985,
+   "shares": 0.40548211823858565,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-27",
+   "days": 12,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2,
+   "trailed": true,
+   "exit": 256.1985,
+   "exit_date": "2026-12-15",
+   "gross": -3.8839104695483004,
+   "net": -3.9839104695483005,
+   "pct": -3.8839104695483,
+   "reason": "trailing stop"
+  },
+  {
+   "ticker": "DCH",
+   "side": "SHORT",
+   "entry": 4.47,
+   "stop": 4.1828,
+   "shares": 22.371364653243848,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-30",
+   "days": 11,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2,
+   "trailed": true,
+   "exit": 4.216799808502198,
+   "exit_date": "2026-12-15",
+   "gross": 5.664433814268505,
+   "net": 5.564433814268505,
+   "pct": 5.664433814268505,
+   "reason": "gapped through the stop"
+  },
+  {
+   "ticker": "RDNT",
+   "side": "LONG",
+   "entry": 67.1,
+   "stop": 66.0007,
+   "shares": 1.4903129657228018,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-02",
+   "days": 10,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2,
+   "trailed": true,
+   "exit": 66.0007,
+   "exit_date": "2026-12-15",
+   "gross": -1.6383010432190752,
+   "net": -1.7383010432190753,
+   "pct": -1.6383010432190752,
+   "reason": "trailing stop"
+  },
+  {
+   "ticker": "MU",
+   "side": "SHORT",
+   "entry": 733.84,
+   "stop": 788.1378,
+   "shares": 0.13626948653657472,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-02",
+   "days": 10,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 788.1378,
+   "exit_date": "2026-12-15",
+   "gross": -7.399133326065619,
+   "net": -7.4991333260656186,
+   "pct": -7.399133326065619,
+   "reason": "trailing stop"
+  },
+  {
+   "ticker": "EYE",
+   "side": "SHORT",
+   "entry": 18.4,
+   "stop": 19.736,
+   "shares": 5.434782608695652,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-03",
+   "days": 9,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2,
+   "trailed": true,
+   "exit": 19.736,
+   "exit_date": "2026-12-15",
+   "gross": -7.260869565217403,
+   "net": -7.360869565217403,
+   "pct": -7.260869565217402,
+   "reason": "trailing stop"
+  },
+  {
+   "ticker": "DXCM",
+   "side": "SHORT",
+   "entry": 72.52,
+   "stop": 79.83,
+   "shares": 1.378929950358522,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-04",
+   "days": 7,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "exit": 79.83,
+   "exit_date": "2026-12-15",
+   "gross": -10.079977937120798,
+   "net": -10.179977937120798,
+   "pct": -10.079977937120798,
+   "reason": "stop hit"
+  },
+  {
+   "ticker": "RHI",
+   "side": "LONG",
+   "entry": 37.27,
+   "stop": 33.65,
+   "shares": 2.6831231553528303,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-04",
+   "days": 7,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "exit": 33.65,
+   "exit_date": "2026-12-15",
+   "gross": -9.712905822377257,
+   "net": -9.812905822377257,
+   "pct": -9.712905822377257,
+   "reason": "stop hit"
+  },
+  {
+   "ticker": "BRC",
+   "side": "SHORT",
+   "entry": 78.56,
+   "stop": 79.8055,
+   "shares": 1.2729124236252545,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-08",
+   "days": 5,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2,
+   "trailed": true,
+   "exit": 79.8055,
+   "exit_date": "2026-12-15",
+   "gross": -1.5854124236252451,
+   "net": -1.6854124236252452,
+   "pct": -1.5854124236252451,
+   "reason": "trailing stop"
+  },
+  {
+   "ticker": "LZB",
+   "side": "SHORT",
+   "entry": 28.29,
+   "stop": 26.0596,
+   "shares": 3.534817956875221,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-08",
+   "days": 5,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 26.324879310607912,
+   "exit_date": "2026-12-15",
+   "gross": 6.946343900290164,
+   "net": 6.846343900290164,
+   "pct": 6.946343900290163,
+   "reason": "gapped through the stop"
+  },
+  {
+   "ticker": "AAP",
+   "side": "SHORT",
+   "entry": 42.3,
+   "stop": 40.1555,
+   "shares": 2.364066193853428,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-09",
+   "days": 4,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 40.340720306396484,
+   "exit_date": "2026-12-15",
+   "gross": 4.631866887951568,
+   "net": 4.531866887951568,
+   "pct": 4.631866887951568,
+   "reason": "gapped through the stop"
+  },
+  {
+   "ticker": "AZO",
+   "side": "SHORT",
+   "entry": 3080.5,
+   "stop": 3192.7678,
+   "shares": 0.03246226261970459,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-09",
+   "days": 4,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 3192.7678,
+   "exit_date": "2026-12-15",
+   "gross": -3.6444668073364737,
+   "net": -3.7444668073364737,
+   "pct": -3.6444668073364737,
+   "reason": "trailing stop"
   }
  ],
  "started": "2026-08-09"

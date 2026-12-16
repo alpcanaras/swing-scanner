@@ -1,21 +1,6 @@
 {
  "open": [
   {
-   "ticker": "AMT",
-   "side": "LONG",
-   "entry": 183.18,
-   "stop": 181.9524,
-   "shares": 1.0918222513374822,
-   "notional": 200.0,
-   "cost": 0.2,
-   "date": "2026-11-17",
-   "days": 19,
-   "viable": false,
-   "atr_pct": 2.73,
-   "setup": "mean reversion",
-   "trailed": true
-  },
-  {
    "ticker": "WRB",
    "side": "LONG",
    "entry": 73.28,
@@ -24,7 +9,7 @@
    "notional": 200.0,
    "cost": 0.2,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "viable": false,
    "atr_pct": 2.16,
    "setup": "mean reversion"
@@ -38,7 +23,7 @@
    "notional": 200.0,
    "cost": 0.2,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "viable": false,
    "atr_pct": 2.17,
    "setup": "mean reversion"
@@ -52,7 +37,7 @@
    "notional": 200.0,
    "cost": 0.2,
    "date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "viable": false,
    "atr_pct": 2.15,
    "setup": "mean reversion"
@@ -61,14 +46,29 @@
    "ticker": "SWK",
    "side": "LONG",
    "entry": 96.2,
-   "stop": 88.35,
+   "stop": 90.0883,
    "shares": 2.079002079002079,
+   "notional": 200.0,
+   "cost": 0.2,
+   "date": "2026-12-15",
+   "days": 1,
+   "viable": false,
+   "atr_pct": 4.08,
+   "setup": "mean reversion",
+   "trailed": true
+  },
+  {
+   "ticker": "ZS",
+   "side": "LONG",
+   "entry": 253.71,
+   "stop": 218.88,
+   "shares": 0.7883016041937645,
    "notional": 200.0,
    "cost": 0.2,
    "date": "2026-12-15",
    "days": 0,
    "viable": false,
-   "atr_pct": 4.08,
+   "atr_pct": 6.86,
    "setup": "mean reversion"
   }
  ],
@@ -885,6 +885,27 @@
    "net": 0.38180336168130297,
    "pct": 0.2909016808406515,
    "reason": "gapped through the stop"
+  },
+  {
+   "ticker": "AMT",
+   "side": "LONG",
+   "entry": 183.18,
+   "stop": 181.9524,
+   "shares": 1.0918222513374822,
+   "notional": 200.0,
+   "cost": 0.2,
+   "date": "2026-11-17",
+   "days": 20,
+   "viable": false,
+   "atr_pct": 2.73,
+   "setup": "mean reversion",
+   "trailed": true,
+   "exit": 189.50999450683594,
+   "exit_date": "2026-12-15",
+   "gross": 6.9112288534075015,
+   "net": 6.711228853407501,
+   "pct": 3.4556144267037507,
+   "reason": "20-day backstop"
   }
  ],
  "started": "2026-08-09"
