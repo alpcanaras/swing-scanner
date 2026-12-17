@@ -1,29 +1,29 @@
-# Crypto risk screen — 16 Dec 2026
+# Crypto risk screen — 17 Dec 2026
 
 ## Watchlist risk read
 
-- BTC (Bitcoin, $881.3B, -10%/7d) — risk LOWER: modest liquidity (3.8%)
-- ETH (Ethereum, $167.2B, -5%/7d) — risk LOWER: no major red flags in market data
-- BNB (BNB, $56.0B, -5%/7d) — risk MEDIUM: thin liquidity (vol/mcap 1.0% — hard to exit)
-- XRP (XRP, $46.9B, -8%/7d) — risk LOWER: modest liquidity (2.6%)
-- SOL (Solana, $32.8B, -9%/7d) — risk LOWER: no major red flags in market data
-- DOGE (Dogecoin, $6.8B, -11%/7d) — risk LOWER: no major red flags in market data
+- BTC (Bitcoin, $899.2B, -10%/7d) — risk LOWER: modest liquidity (3.8%)
+- ETH (Ethereum, $169.9B, -7%/7d) — risk LOWER: no major red flags in market data
+- BNB (BNB, $56.9B, -4%/7d) — risk MEDIUM: thin liquidity (vol/mcap 0.8% — hard to exit)
+- XRP (XRP, $47.1B, -8%/7d) — risk LOWER: modest liquidity (2.3%)
+- SOL (Solana, $32.8B, -10%/7d) — risk LOWER: no major red flags in market data
+- DOGE (Dogecoin, $7.0B, -8%/7d) — risk LOWER: no major red flags in market data
 
 ## Small-cap discovery — RESEARCH ONLY, NOT PICKS
 
 > Most of these will fail. A public feed cannot find gems before insiders. This tool cannot see rug-pulls, honeypots or fake volume. Treat every name as guilty until proven safe with real due diligence.
 
-- POWER (Power Protocol, $39M, +99%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 21% of supply circulating (future dilution)
-- FIGHT (FIGHT, $86M, +49%/7d) — risk MEDIUM: small-cap; only 20% of supply circulating (future dilution); near all-time high (-4% from ATH — chasing risk)
-- JELLYJELLY (Jelly-My-Jelly, $61M, +49%/7d) — risk LOWER: small-cap
-- BARD (Lombard, $35M, +48%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- CAP (Cap, $194M, +47%/7d) — risk MEDIUM: small-cap; only 16% of supply circulating (future dilution)
-- ICNT (Impossible Cloud Network Token, $109M, +47%/7d) — risk MEDIUM: small-cap; only 36% of supply circulating (future dilution)
-- SKYAI (SkyAI, $52M, +34%/7d) — risk LOWER: small-cap
-- ALLO (Allora, $64M, +30%/7d) — risk LOWER: small-cap
-- RIVER (River, $32M, +26%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- TAG (TAGGER, $81M, +26%/7d) — risk MEDIUM: small-cap; modest liquidity (3.3%); only 27% of supply circulating (future dilution)
-- WIN (WINkLink, $58M, +23%/7d) — risk LOWER: small-cap
-- BR (Bedrock, $92M, +19%/7d) — risk MEDIUM: small-cap; only 30% of supply circulating (future dilution)
+- POWER (Power Protocol, $32M, +68%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 21% of supply circulating (future dilution)
+- ICNT (Impossible Cloud Network Token, $110M, +62%/7d) — risk MEDIUM: small-cap; only 36% of supply circulating (future dilution)
+- JELLYJELLY (Jelly-My-Jelly, $67M, +52%/7d) — risk LOWER: small-cap
+- O (o1.exchange, $178M, +41%/7d) — risk MEDIUM: small-cap; only 16% of supply circulating (future dilution)
+- FIGHT (FIGHT, $81M, +40%/7d) — risk MEDIUM: small-cap; only 20% of supply circulating (future dilution); near all-time high (-11% from ATH — chasing risk)
+- RIVER (River, $37M, +38%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- BARD (Lombard, $32M, +37%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- BR (Bedrock, $104M, +32%/7d) — risk MEDIUM: small-cap; only 30% of supply circulating (future dilution)
+- CAP (Cap, $185M, +28%/7d) — risk MEDIUM: small-cap; only 16% of supply circulating (future dilution)
+- WIN (WINkLink, $57M, +18%/7d) — risk LOWER: small-cap
+- KAIA (Kaia, $183M, +18%/7d) — risk LOWER: small-cap
+- SENT (Sentient, $196M, +18%/7d) — risk MEDIUM: small-cap; only 21% of supply circulating (future dilution)
 
 _Objective market-data signals only — no contract audit, no holder analysis. Not financial advice; not a licensed adviser._
