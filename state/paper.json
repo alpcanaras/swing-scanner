@@ -9,23 +9,9 @@
    "notional": 200.0,
    "cost": 0.2,
    "date": "2026-12-11",
-   "days": 3,
+   "days": 4,
    "viable": false,
    "atr_pct": 2.16,
-   "setup": "mean reversion"
-  },
-  {
-   "ticker": "AAPL",
-   "side": "LONG",
-   "entry": 338.65,
-   "stop": 323.96,
-   "shares": 0.5905802450908018,
-   "notional": 200.0,
-   "cost": 0.2,
-   "date": "2026-12-11",
-   "days": 3,
-   "viable": false,
-   "atr_pct": 2.17,
    "setup": "mean reversion"
   },
   {
@@ -37,7 +23,7 @@
    "notional": 200.0,
    "cost": 0.2,
    "date": "2026-12-11",
-   "days": 3,
+   "days": 4,
    "viable": false,
    "atr_pct": 2.15,
    "setup": "mean reversion"
@@ -51,7 +37,7 @@
    "notional": 200.0,
    "cost": 0.2,
    "date": "2026-12-15",
-   "days": 2,
+   "days": 3,
    "viable": false,
    "atr_pct": 4.08,
    "setup": "mean reversion",
@@ -61,16 +47,30 @@
    "ticker": "ZS",
    "side": "LONG",
    "entry": 253.71,
-   "stop": 223.7298,
+   "stop": 228.2619,
    "shares": 0.7883016041937645,
    "notional": 200.0,
    "cost": 0.2,
    "date": "2026-12-15",
-   "days": 1,
+   "days": 2,
    "viable": false,
    "atr_pct": 6.86,
    "setup": "mean reversion",
    "trailed": true
+  },
+  {
+   "ticker": "APLE",
+   "side": "LONG",
+   "entry": 18.31,
+   "stop": 17.34,
+   "shares": 10.922992900054616,
+   "notional": 200.0,
+   "cost": 0.2,
+   "date": "2026-12-17",
+   "days": 0,
+   "viable": false,
+   "atr_pct": 2.66,
+   "setup": "mean reversion"
   }
  ],
  "closed": [
@@ -907,6 +907,26 @@
    "net": 6.711228853407501,
    "pct": 3.4556144267037507,
    "reason": "20-day backstop"
+  },
+  {
+   "ticker": "AAPL",
+   "side": "LONG",
+   "entry": 338.65,
+   "stop": 323.96,
+   "shares": 0.5905802450908018,
+   "notional": 200.0,
+   "cost": 0.2,
+   "date": "2026-12-11",
+   "days": 4,
+   "viable": false,
+   "atr_pct": 2.17,
+   "setup": "mean reversion",
+   "exit": 323.96,
+   "exit_date": "2026-12-17",
+   "gross": -8.675623800383876,
+   "net": -8.875623800383876,
+   "pct": -4.337811900191938,
+   "reason": "stop hit"
   }
  ],
  "started": "2026-08-09"
