@@ -1,27 +1,27 @@
-# Trade sheet — 2026-12-17
+# Trade sheet — 2026-12-18
 
 ## Sell
 
 | ticker | in | out | P&L | why |
 |---|---|---|---|---|
-| AAPL | 338.65 | 323.96 | -4.3% ($-8.88) | stop hit |
+| WMT | 124.17 | 117.82 | -5.1% ($-10.43) | gapped through the stop |
 
 ## Buy
 
 | ticker | setup | signal px | stop $ | stop % | trail | size |
 |---|---|---|---|---|---|---|
-| APLE | mean reversion | 18.31 | 17.34 | -5.3% | 2xATR = $0.97 | $200 = 10.92 sh |
+| CWST | mean reversion | 94.33 | 88.33 | -6.4% | 2xATR = $6.00 | $200 = 2.12 sh |
 
 ## Holding — updated stops
 
 | ticker | entry | now | P&L | stop now | locked in |
 |---|---|---|---|---|---|
-| WRB | 73.28 | 71.65 | -2.2% | 70.12 | not yet |
-| WMT | 124.17 | 119.43 | -3.8% | 118.82 | not yet |
-| SWK | 96.20 | 96.64 | +0.5% | 90.09 | not yet |
-| ZS | 253.71 | 262.15 | +3.3% | 228.26 | not yet |
+| WRB | 73.28 | 71.68 | -2.2% | 70.12 | not yet |
+| SWK | 96.20 | 97.67 | +1.5% | 90.19 | not yet |
+| ZS | 253.71 | 268.91 | +6.0% | 236.21 | not yet |
+| APLE | 18.31 | 18.84 | +2.9% | 17.83 | not yet |
 
 Rule: each evening raise the stop to (close − 2xATR) if that is higher than the current stop. Never lower it. Sell next day if the stop price trades.
 
-_Record: 41 closed, 32% winners, $-16.00 net, balance $984.00._
-_All signals: 5966 closed, 33% profitable, -1.27% avg._
+_Record: 42 closed, 31% winners, $-26.43 net, balance $973.57._
+_All signals: 6039 closed, 33% profitable, -1.27% avg._
