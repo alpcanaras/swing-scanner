@@ -1,29 +1,29 @@
-# Crypto risk screen — 20 Dec 2026
+# Crypto risk screen — 21 Dec 2026
 
 ## Watchlist risk read
 
-- BTC (Bitcoin, $946.2B, -1%/7d) — risk MEDIUM: thin liquidity (vol/mcap 1.8% — hard to exit)
-- ETH (Ethereum, $191.7B, +7%/7d) — risk LOWER: modest liquidity (3.8%)
-- BNB (BNB, $59.6B, +1%/7d) — risk MEDIUM: thin liquidity (vol/mcap 0.5% — hard to exit)
-- XRP (XRP, $50.3B, +2%/7d) — risk LOWER: modest liquidity (2.1%)
-- SOL (Solana, $35.8B, +5%/7d) — risk LOWER: no major red flags in market data
-- DOGE (Dogecoin, $7.8B, +5%/7d) — risk LOWER: modest liquidity (4.5%)
+- BTC (Bitcoin, $924.9B, -3%/7d) — risk MEDIUM: thin liquidity (vol/mcap 2.0% — hard to exit)
+- ETH (Ethereum, $185.5B, +4%/7d) — risk LOWER: modest liquidity (3.6%)
+- BNB (BNB, $58.8B, -0%/7d) — risk MEDIUM: thin liquidity (vol/mcap 0.5% — hard to exit)
+- XRP (XRP, $49.0B, -2%/7d) — risk MEDIUM: thin liquidity (vol/mcap 1.8% — hard to exit)
+- SOL (Solana, $35.1B, +2%/7d) — risk LOWER: no major red flags in market data
+- DOGE (Dogecoin, $7.6B, +1%/7d) — risk LOWER: modest liquidity (4.5%)
 
 ## Small-cap discovery — RESEARCH ONLY, NOT PICKS
 
 > Most of these will fail. A public feed cannot find gems before insiders. This tool cannot see rug-pulls, honeypots or fake volume. Treat every name as guilty until proven safe with real due diligence.
 
-- AI (Artificial Inu, $42M, +107%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- INIT (Initia, $63M, +88%/7d) — risk MEDIUM: small-cap; only 22% of supply circulating (future dilution)
-- ICNT (Impossible Cloud Network Token, $131M, +82%/7d) — risk MEDIUM: small-cap; only 36% of supply circulating (future dilution); near all-time high (-12% from ATH — chasing risk)
-- SKYAI (SkyAI, $71M, +53%/7d) — risk LOWER: small-cap
-- USELESS (Useless Coin, $115M, +47%/7d) — risk LOWER: small-cap
-- MMT (Momentum, $36M, +46%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 20% of supply circulating (future dilution)
-- PURR (Purr, $46M, +35%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); modest liquidity (4.7%)
-- EGLD (MultiversX, $81M, +34%/7d) — risk LOWER: small-cap
-- EIGEN (EigenCloud (prev. EigenLayer), $91M, +32%/7d) — risk LOWER: small-cap
-- SOXLB (Semicon Bull 3X ETF (bStocks Tokenized ETF), $51M, +30%/7d) — risk LOWER: small-cap
-- ARX (Arcium, $43M, +29%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 21% of supply circulating (future dilution)
-- ANTX (Anthropic xStock, $34M, +29%/7d) — risk HIGH: micro-cap (fragile, easily manipulated); modest liquidity (4.0%); only 1% of supply circulating (future dilution); near all-time high (-3% from ATH — chasing risk)
+- SKYAI (SkyAI, $112M, +133%/7d) — risk LOWER: small-cap
+- INIT (Initia, $72M, +100%/7d) — risk MEDIUM: small-cap; only 22% of supply circulating (future dilution)
+- USELESS (Useless Coin, $126M, +64%/7d) — risk LOWER: small-cap
+- EGLD (MultiversX, $83M, +42%/7d) — risk LOWER: small-cap
+- AI (Artificial Inu, $33M, +41%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- ICNT (Impossible Cloud Network Token, $121M, +38%/7d) — risk MEDIUM: small-cap; only 36% of supply circulating (future dilution)
+- ALLO (Allora, $49M, +34%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 33% of supply circulating (future dilution)
+- ARX (Arcium, $43M, +31%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 21% of supply circulating (future dilution)
+- ANTX (Anthropic xStock, $33M, +25%/7d) — risk HIGH: micro-cap (fragile, easily manipulated); modest liquidity (3.8%); only 1% of supply circulating (future dilution); near all-time high (-5% from ATH — chasing risk)
+- DODO (DODO, $42M, +25%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- SOXLB (Semicon Bull 3X ETF (bStocks Tokenized ETF), $49M, +25%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- NBISB (Nebius (bStocks Tokenized Stock), $39M, +22%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); modest liquidity (4.9%)
 
 _Objective market-data signals only — no contract audit, no holder analysis. Not financial advice; not a licensed adviser._
