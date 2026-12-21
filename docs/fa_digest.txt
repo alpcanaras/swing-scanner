@@ -1,31 +1,31 @@
-# Long-term ideas (FA) — week of 15 Dec 2026
+# Long-term ideas (FA) — week of 21 Dec 2026
 
 Ranked 513 large caps on value, quality, growth and momentum, max 3 per sector. Relative ranks, not absolute value. Research these — they are not buy signals, and this is a months-to-years view, separate from the swing sheet.
 
 ## Quality at a reasonable price, and in an uptrend
 
-- VLO (Valero Energy Corporation, $92B) — score 86 [V94/Q58/G95/M99]. strong value & growth & momentum; in an uptrend. P/E 8, ROE 47%, net margin 9%, rev growth 46%, debt/equity 0.4
-- MPC (Marathon Petroleum Corporation, $94B) — score 85 [V97/Q47/G96/M99]. strong value & growth & momentum; in an uptrend. P/E 7, ROE 60%, net margin 8%, rev growth 61%, debt/equity 1.2
-- PSX (Phillips 66, $91B) — score 84 [V94/Q48/G96/M98]. strong value & growth & momentum; in an uptrend. P/E 8, ROE 40%, net margin 7%, rev growth 46%, debt/equity 0.5
-- NUE (Nucor Corporation, $55B) — score 74 [V61/Q55/G88/M93]. strong growth & momentum; in an uptrend. P/E 16, ROE 18%, net margin 9%, rev growth 32%, debt/equity 0.3
-- ANET (Arista Networks, Inc., $239B) — score 74 [V22/Q89/G90/M94]. strong quality & growth & momentum; in an uptrend. P/E 51, ROE 34%, net margin 40%, rev growth 58%
-- NTAP (NetApp, Inc., $32B) — score 73 [V55/Q61/G82/M94]. strong growth & momentum; in an uptrend. P/E 21, ROE 119%, net margin 20%, rev growth 35%, debt/equity 1.5
-- HAS (Hasbro, Inc., $16B) — score 72 [V60/Q59/G75/M92]. strong growth & momentum; in an uptrend. P/E 18, ROE 140%, net margin 18%, rev growth 15%, debt/equity 4.1 ⚠ high debt
-- CBOE (Cboe Global Markets, Inc., $38B) — score 70 [V36/Q79/G74/M91]. strong quality & growth & momentum; in an uptrend. P/E 26, ROE 27%, net margin 28%, rev growth 19%, debt/equity 0.3
-- CPAY (Corpay, Inc., $28B) — score 69 [V55/Q57/G73/M89]. strong growth & momentum; in an uptrend. P/E 24, ROE 32%, net margin 24%, rev growth 18%, debt/equity 3.1 ⚠ high debt
-- REGN (Regeneron Pharmaceuticals, Inc., $107B) — score 67 [V37/Q79/G78/M76]. strong quality & growth & momentum; in an uptrend. P/E 22, ROE 15%, net margin 29%, rev growth 36%, debt/equity 0.1
-- SN (SharkNinja, Inc., $34B) — score 66 [V23/Q62/G81/M98]. strong growth & momentum; in an uptrend. P/E 40, ROE 30%, net margin 12%, rev growth 21%, debt/equity 0.3
-- BBY (Best Buy Co., Inc., $20B) — score 66 [V77/Q35/G62/M90]. strong value & momentum; in an uptrend. P/E 13, ROE 50%, net margin 3%, rev growth 6%, debt/equity 1.3
+- APA (APA Corporation, $14B) — score 88 [V93/Q69/G90/M98]. strong value & quality & growth & momentum; in an uptrend. P/E 7, ROE 33%, net margin 23%, rev growth 32%, debt/equity 0.4
+- EOG (EOG Resources, Inc., $74B) — score 87 [V84/Q80/G88/M94]. strong value & quality & growth & momentum; in an uptrend. P/E 9, ROE 26%, net margin 28%, rev growth 43%, debt/equity 0.2
+- VLO (Valero Energy Corporation, $101B) — score 86 [V93/Q58/G95/M99]. strong value & growth & momentum; in an uptrend. P/E 8, ROE 47%, net margin 9%, rev growth 46%, debt/equity 0.4
+- HPE (Hewlett Packard Enterprise Comp, $64B) — score 75 [V70/Q38/G96/M97]. strong value & growth & momentum; in an uptrend. P/E 16, ROE 17%, net margin 9%, rev growth 50%, debt/equity 0.7
+- NUE (Nucor Corporation, $60B) — score 74 [V59/Q56/G88/M95]. strong growth & momentum; in an uptrend. P/E 17, ROE 18%, net margin 9%, rev growth 32%, debt/equity 0.3
+- HAS (Hasbro, Inc., $15B) — score 73 [V66/Q60/G75/M92]. strong value & growth & momentum; in an uptrend. P/E 16, ROE 140%, net margin 18%, rev growth 15%, debt/equity 4.1 ⚠ high debt
+- CBOE (Cboe Global Markets, Inc., $38B) — score 71 [V37/Q79/G74/M94]. strong quality & growth & momentum; in an uptrend. P/E 26, ROE 27%, net margin 28%, rev growth 19%, debt/equity 0.3
+- NTAP (NetApp, Inc., $39B) — score 71 [V47/Q61/G82/M93]. strong growth & momentum; in an uptrend. P/E 24, ROE 119%, net margin 20%, rev growth 35%, debt/equity 1.5
+- ANET (Arista Networks, Inc., $292B) — score 70 [V19/Q89/G89/M82]. strong quality & growth & momentum; in an uptrend. P/E 62, ROE 34%, net margin 40%, rev growth 58% ⚠ very expensive
+- REGN (Regeneron Pharmaceuticals, Inc., $107B) — score 67 [V37/Q79/G78/M73]. strong quality & growth & momentum; in an uptrend. P/E 23, ROE 15%, net margin 29%, rev growth 36%, debt/equity 0.1
+- BBY (Best Buy Co., Inc., $19B) — score 67 [V78/Q35/G62/M92]. strong value & momentum; in an uptrend. P/E 13, ROE 50%, net margin 3%, rev growth 6%, debt/equity 1.3
+- SN (SharkNinja, Inc., $36B) — score 66 [V23/Q62/G81/M98]. strong growth & momentum; in an uptrend. P/E 42, ROE 30%, net margin 12%, rev growth 21%, debt/equity 0.3
 
 ## Strong businesses currently out of favour (watch, don't chase)
 
-- SNDK (Sandisk Corporation, $98B) — score 95 [V84/Q96/G100/M100]. strong value & quality & growth & momentum; below its 200-day (out of favour). P/E 6, ROE 141%, net margin 67%, rev growth 378%, debt/equity 1.1
-- MU (Micron Technology, Inc., $839B) — score 92 [V72/Q96/G99/M100]. strong value & quality & growth & momentum; below its 200-day (out of favour). P/E 10, ROE 88%, net margin 64%, rev growth 379%, debt/equity 3.7
-- APA (APA Corporation, $13B) — score 88 [V93/Q69/G90/M98]. strong value & quality & growth & momentum; below its 200-day (out of favour). P/E 6, ROE 33%, net margin 23%, rev growth 32%, debt/equity 0.4
-- EOG (EOG Resources, Inc., $72B) — score 86 [V84/Q80/G89/M92]. strong value & quality & growth & momentum; below its 200-day (out of favour). P/E 9, ROE 26%, net margin 28%, rev growth 43%, debt/equity 0.2
-- CF (CF Industries Holdings, Inc., $16B) — score 82 [V88/Q82/G62/M95]. strong value & quality & momentum; below its 200-day (out of favour). P/E 8, ROE 31%, net margin 27%, rev growth 12%, debt/equity 0.4
-- PFG (Principal Financial Group Inc, $20B) — score 75 [V82/Q53/G88/M76]. strong value & growth & momentum; below its 200-day (out of favour). P/E 10, ROE 16%, net margin 12%, rev growth 25%, debt/equity 0.4
-- NTRS (Northern Trust Corporation, $28B) — score 73 [V73/Q73/G68/M77]. strong value & quality & growth & momentum; below its 200-day (out of favour). P/E 12, ROE 18%, net margin 26%, rev growth 12%
-- NEM (Newmont Corporation, $108B) — score 72 [V76/Q87/G70/M56]. strong value & quality & growth; below its 200-day (out of favour). P/E 12, ROE 27%, net margin 35%, rev growth 15%, debt/equity 0.2
+- SNDK (Sandisk Corporation, $104B) — score 95 [V84/Q96/G100/M100]. strong value & quality & growth & momentum; below its 200-day (out of favour). P/E 6, ROE 141%, net margin 67%, rev growth 378%, debt/equity 1.1
+- MU (Micron Technology, Inc., $907B) — score 94 [V78/Q98/G99/M100]. strong value & quality & growth & momentum; below its 200-day (out of favour). P/E 8, ROE 104%, net margin 69%, rev growth 366%, debt/equity 2.6
+- OXY (Occidental Petroleum Corporatio, $51B) — score 82 [V85/Q69/G83/M90]. strong value & quality & growth & momentum; below its 200-day (out of favour). P/E 11, ROE 13%, net margin 33%, rev growth 19%, debt/equity 0.3
+- CF (CF Industries Holdings, Inc., $16B) — score 81 [V88/Q82/G62/M94]. strong value & quality & momentum; below its 200-day (out of favour). P/E 8, ROE 31%, net margin 27%, rev growth 12%, debt/equity 0.4
+- XOM (ExxonMobil Holdings Corporation, $636B) — score 76 [V75/Q50/G87/M91]. strong value & growth & momentum; below its 200-day (out of favour). P/E 16, ROE 16%, net margin 10%, rev growth 33%, debt/equity 0.1
+- PFG (Principal Financial Group Inc, $21B) — score 74 [V82/Q53/G88/M74]. strong value & growth & momentum; below its 200-day (out of favour). P/E 11, ROE 16%, net margin 12%, rev growth 25%, debt/equity 0.4
+- NTRS (Northern Trust Corporation, $28B) — score 71 [V73/Q73/G68/M69]. strong value & quality & growth & momentum; below its 200-day (out of favour). P/E 12, ROE 18%, net margin 26%, rev growth 12%
+- BE (Bloom Energy Corporation, $62B) — score 69 [V24/Q56/G99/M97]. strong growth & momentum; below its 200-day (out of favour). P/E 127, ROE 40%, net margin 14%, rev growth 138%, debt/equity 1.4 ⚠ very expensive
 
 _Scores are relative to the scanned universe. Free fundamental data is imperfect. Not financial advice; not a licensed adviser._
