@@ -1,29 +1,29 @@
-# Crypto risk screen — 21 Dec 2026
+# Crypto risk screen — 22 Dec 2026
 
 ## Watchlist risk read
 
-- BTC (Bitcoin, $924.9B, -3%/7d) — risk MEDIUM: thin liquidity (vol/mcap 2.0% — hard to exit)
-- ETH (Ethereum, $185.5B, +4%/7d) — risk LOWER: modest liquidity (3.6%)
-- BNB (BNB, $58.8B, -0%/7d) — risk MEDIUM: thin liquidity (vol/mcap 0.5% — hard to exit)
-- XRP (XRP, $49.0B, -2%/7d) — risk MEDIUM: thin liquidity (vol/mcap 1.8% — hard to exit)
-- SOL (Solana, $35.1B, +2%/7d) — risk LOWER: no major red flags in market data
-- DOGE (Dogecoin, $7.6B, +1%/7d) — risk LOWER: modest liquidity (4.5%)
+- BTC (Bitcoin, $918.1B, -0%/7d) — risk LOWER: modest liquidity (2.5%)
+- ETH (Ethereum, $184.1B, +8%/7d) — risk LOWER: modest liquidity (4.2%)
+- BNB (BNB, $58.6B, +3%/7d) — risk MEDIUM: thin liquidity (vol/mcap 0.6% — hard to exit)
+- XRP (XRP, $48.2B, +1%/7d) — risk MEDIUM: thin liquidity (vol/mcap 2.0% — hard to exit)
+- SOL (Solana, $34.5B, +4%/7d) — risk LOWER: no major red flags in market data
+- DOGE (Dogecoin, $7.5B, +4%/7d) — risk LOWER: modest liquidity (3.8%)
 
 ## Small-cap discovery — RESEARCH ONLY, NOT PICKS
 
 > Most of these will fail. A public feed cannot find gems before insiders. This tool cannot see rug-pulls, honeypots or fake volume. Treat every name as guilty until proven safe with real due diligence.
 
-- SKYAI (SkyAI, $112M, +133%/7d) — risk LOWER: small-cap
-- INIT (Initia, $72M, +100%/7d) — risk MEDIUM: small-cap; only 22% of supply circulating (future dilution)
-- USELESS (Useless Coin, $126M, +64%/7d) — risk LOWER: small-cap
-- EGLD (MultiversX, $83M, +42%/7d) — risk LOWER: small-cap
-- AI (Artificial Inu, $33M, +41%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- ICNT (Impossible Cloud Network Token, $121M, +38%/7d) — risk MEDIUM: small-cap; only 36% of supply circulating (future dilution)
-- ALLO (Allora, $49M, +34%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 33% of supply circulating (future dilution)
-- ARX (Arcium, $43M, +31%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 21% of supply circulating (future dilution)
-- ANTX (Anthropic xStock, $33M, +25%/7d) — risk HIGH: micro-cap (fragile, easily manipulated); modest liquidity (3.8%); only 1% of supply circulating (future dilution); near all-time high (-5% from ATH — chasing risk)
-- DODO (DODO, $42M, +25%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- SOXLB (Semicon Bull 3X ETF (bStocks Tokenized ETF), $49M, +25%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- NBISB (Nebius (bStocks Tokenized Stock), $39M, +22%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); modest liquidity (4.9%)
+- HOME (HOME, $31M, +111%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- AI (Artificial Inu, $31M, +58%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- EDGE (edgeX, $87M, +53%/7d) — risk MEDIUM: small-cap; modest liquidity (5.0%); only 35% of supply circulating (future dilution)
+- USELESS (Useless Coin, $116M, +52%/7d) — risk LOWER: small-cap
+- ARX (Arcium, $44M, +46%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 21% of supply circulating (future dilution)
+- INIT (Initia, $54M, +44%/7d) — risk MEDIUM: small-cap; only 22% of supply circulating (future dilution)
+- SOXLB (Semicon Bull 3X ETF (bStocks Tokenized ETF), $51M, +39%/7d) — risk LOWER: small-cap
+- EGLD (MultiversX, $75M, +35%/7d) — risk LOWER: small-cap
+- COW (CoW Protocol, $58M, +30%/7d) — risk MEDIUM: small-cap; modest liquidity (3.4%)
+- XTEN (Extended, $52M, +26%/7d) — risk HIGH: small-cap; modest liquidity (3.9%); only 30% of supply circulating (future dilution); near all-time high (-9% from ATH — chasing risk)
+- KNTQ (Kinetiq, $77M, +25%/7d) — risk MEDIUM: small-cap; only 38% of supply circulating (future dilution)
+- AERO (Aerodrome Finance, $67M, +23%/7d) — risk MEDIUM: small-cap; modest liquidity (3.9%); only 6% of supply circulating (future dilution)
 
 _Objective market-data signals only — no contract audit, no holder analysis. Not financial advice; not a licensed adviser._
