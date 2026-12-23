@@ -21,4 +21,4 @@ Nothing to buy — slots full or no setups.
 Rule: each evening raise the stop to (close − 2xATR) if that is higher than the current stop. Never lower it. Sell next day if the stop price trades.
 
 _Record: 42 closed, 31% winners, $-26.43 net, balance $973.57._
-_All signals: 6149 closed, 33% profitable, -1.27% avg._
+_All signals: 6177 closed, 33% profitable, -1.24% avg._

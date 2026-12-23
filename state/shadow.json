@@ -258,458 +258,6 @@
    "trailed": true
   },
   {
-   "ticker": "NTST",
-   "side": "SHORT",
-   "entry": 19.23,
-   "stop": 19.4566,
-   "shares": 5.200208008320333,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 3,
-   "trailed": true
-  },
-  {
-   "ticker": "O",
-   "side": "SHORT",
-   "entry": 59.55,
-   "stop": 59.7524,
-   "shares": 1.6792611251049538,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 3,
-   "trailed": true
-  },
-  {
-   "ticker": "PNR",
-   "side": "SHORT",
-   "entry": 71.27,
-   "stop": 68.7389,
-   "shares": 1.4031149151115476,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 3,
-   "trailed": true
-  },
-  {
-   "ticker": "LCII",
-   "side": "SHORT",
-   "entry": 103.61,
-   "stop": 100.8107,
-   "shares": 0.9651578033008397,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 3,
-   "trailed": true
-  },
-  {
-   "ticker": "EPRT",
-   "side": "SHORT",
-   "entry": 28.96,
-   "stop": 29.145,
-   "shares": 3.453038674033149,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 3,
-   "trailed": true
-  },
-  {
-   "ticker": "VICI",
-   "side": "SHORT",
-   "entry": 24.77,
-   "stop": 24.1972,
-   "shares": 4.037141703673799,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 2,
-   "trailed": true
-  },
-  {
-   "ticker": "STC",
-   "side": "SHORT",
-   "entry": 46.67,
-   "stop": 47.9936,
-   "shares": 2.142704092564817,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 2,
-   "trailed": true
-  },
-  {
-   "ticker": "OTTR",
-   "side": "SHORT",
-   "entry": 78.53,
-   "stop": 74.6776,
-   "shares": 1.2733987011333248,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 2,
-   "trailed": true
-  },
-  {
-   "ticker": "BX",
-   "side": "SHORT",
-   "entry": 119.35,
-   "stop": 116.3998,
-   "shares": 0.8378718056137411,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 2,
-   "trailed": true
-  },
-  {
-   "ticker": "PAYO",
-   "side": "LONG",
-   "entry": 7.17,
-   "stop": 7.1759,
-   "shares": 13.94700139470014,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "gap",
-    "mean reversion"
-   ],
-   "n_signals": 3,
-   "trailed": true
-  },
-  {
-   "ticker": "STEP",
-   "side": "SHORT",
-   "entry": 46.52,
-   "stop": 43.5859,
-   "shares": 2.1496130696474633,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 2,
-   "trailed": true
-  },
-  {
-   "ticker": "PTCT",
-   "side": "SHORT",
-   "entry": 62.86,
-   "stop": 64.5982,
-   "shares": 1.590836780146357,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 2,
-   "trailed": true
-  },
-  {
-   "ticker": "VIR",
-   "side": "SHORT",
-   "entry": 9.57,
-   "stop": 10.291,
-   "shares": 10.44932079414838,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
-   "trailed": true
-  },
-  {
-   "ticker": "BFAM",
-   "side": "SHORT",
-   "entry": 52.41,
-   "stop": 49.1883,
-   "shares": 1.9080328181644726,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "gap",
-    "mean reversion"
-   ],
-   "n_signals": 2,
-   "trailed": true
-  },
-  {
-   "ticker": "BANC",
-   "side": "SHORT",
-   "entry": 16.77,
-   "stop": 14.8528,
-   "shares": 5.963029218843173,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "gap",
-    "mean reversion"
-   ],
-   "n_signals": 2,
-   "trailed": true
-  },
-  {
-   "ticker": "AUB",
-   "side": "SHORT",
-   "entry": 37.46,
-   "stop": 33.1878,
-   "shares": 2.6695141484249865,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
-   "trailed": true
-  },
-  {
-   "ticker": "MAA",
-   "side": "SHORT",
-   "entry": 115.84,
-   "stop": 119.3072,
-   "shares": 0.8632596685082873,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "gap",
-    "mean reversion"
-   ],
-   "n_signals": 2,
-   "trailed": true
-  },
-  {
-   "ticker": "CPT",
-   "side": "SHORT",
-   "entry": 97.84,
-   "stop": 100.2079,
-   "shares": 1.0220768601798855,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
-   "trailed": true
-  },
-  {
-   "ticker": "RF",
-   "side": "SHORT",
-   "entry": 27.51,
-   "stop": 24.6833,
-   "shares": 3.635041802980734,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
-   "trailed": true
-  },
-  {
-   "ticker": "MTB",
-   "side": "SHORT",
-   "entry": 214.33,
-   "stop": 194.0761,
-   "shares": 0.4665702421499556,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
-   "trailed": true
-  },
-  {
-   "ticker": "MELI",
-   "side": "SHORT",
-   "entry": 1450.31,
-   "stop": 1503.6915,
-   "shares": 0.06895077604098435,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
-   "trailed": true
-  },
-  {
-   "ticker": "LAUR",
-   "side": "SHORT",
-   "entry": 32.94,
-   "stop": 35.0009,
-   "shares": 3.0358227079538556,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
-   "trailed": true
-  },
-  {
-   "ticker": "KEY",
-   "side": "SHORT",
-   "entry": 19.97,
-   "stop": 18.3771,
-   "shares": 5.007511266900351,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
-   "trailed": true
-  },
-  {
-   "ticker": "OI",
-   "side": "SHORT",
-   "entry": 4.64,
-   "stop": 4.1883,
-   "shares": 21.551724137931036,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
-   "trailed": true
-  },
-  {
-   "ticker": "STLD",
-   "side": "SHORT",
-   "entry": 215.23,
-   "stop": 221.9951,
-   "shares": 0.4646192445291084,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
-   "trailed": true
-  },
-  {
-   "ticker": "SRPT",
-   "side": "SHORT",
-   "entry": 15.09,
-   "stop": 14.622,
-   "shares": 6.626905235255136,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
-   "trailed": true
-  },
-  {
-   "ticker": "DECK",
-   "side": "SHORT",
-   "entry": 84.29,
-   "stop": 79.3942,
-   "shares": 1.1863803535413453,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
-   "trailed": true
-  },
-  {
-   "ticker": "MGM",
-   "side": "SHORT",
-   "entry": 34.32,
-   "stop": 34.4635,
-   "shares": 2.913752913752914,
-   "notional": 100.0,
-   "cost": 0.1,
-   "date": "2026-11-24",
-   "days": 19,
-   "families": [
-    "mean reversion"
-   ],
-   "n_signals": 1,
-   "trailed": true
-  },
-  {
    "ticker": "BL",
    "side": "SHORT",
    "entry": 28.42,
@@ -718,7 +266,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -734,7 +282,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -750,7 +298,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -766,7 +314,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -782,7 +330,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -798,7 +346,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -814,7 +362,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -830,7 +378,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -846,7 +394,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -862,7 +410,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -878,7 +426,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -894,7 +442,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -910,7 +458,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "failed breakout",
     "gap",
@@ -928,7 +476,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -944,7 +492,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -960,7 +508,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -977,7 +525,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -1009,7 +557,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "gap",
     "mean reversion"
@@ -1026,7 +574,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -1042,7 +590,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -1058,7 +606,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -1074,7 +622,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -1090,7 +638,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "gap",
     "mean reversion"
@@ -1107,7 +655,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -1123,7 +671,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -1139,7 +687,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "gap",
     "mean reversion"
@@ -1156,7 +704,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "gap",
     "mean reversion"
@@ -1173,7 +721,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -1189,7 +737,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "gap",
     "mean reversion"
@@ -1206,7 +754,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -1222,7 +770,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -1238,7 +786,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -1254,7 +802,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -1270,7 +818,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -1286,7 +834,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -1302,7 +850,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -1318,7 +866,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -1334,7 +882,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -1350,7 +898,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -1366,7 +914,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "gap",
     "mean reversion"
@@ -1383,7 +931,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -1399,7 +947,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -1415,7 +963,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "mean reversion"
    ],
@@ -1431,7 +979,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "gap",
     "mean reversion"
@@ -1448,7 +996,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 18,
+   "days": 19,
    "families": [
     "gap",
     "mean reversion"
@@ -1465,7 +1013,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 17,
+   "days": 18,
    "families": [
     "mean reversion"
    ],
@@ -1481,7 +1029,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 17,
+   "days": 18,
    "families": [
     "mean reversion"
    ],
@@ -1497,7 +1045,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-25",
-   "days": 17,
+   "days": 18,
    "families": [
     "mean reversion"
    ],
@@ -1513,7 +1061,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -1529,7 +1077,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -1545,7 +1093,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -1561,7 +1109,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -1577,7 +1125,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 16,
+   "days": 17,
    "families": [
     "gap",
     "mean reversion"
@@ -1594,7 +1142,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -1610,7 +1158,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -1642,7 +1190,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -1658,7 +1206,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -1674,7 +1222,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -1690,7 +1238,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -1706,7 +1254,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 16,
+   "days": 17,
    "families": [
     "gap",
     "mean reversion"
@@ -1723,7 +1271,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -1739,7 +1287,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-27",
-   "days": 16,
+   "days": 17,
    "families": [
     "mean reversion"
    ],
@@ -1755,7 +1303,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1771,7 +1319,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "gap",
     "mean reversion"
@@ -1788,7 +1336,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "gap",
     "mean reversion"
@@ -1805,7 +1353,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -1822,7 +1370,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -1839,7 +1387,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "gap",
     "mean reversion"
@@ -1856,7 +1404,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "gap",
     "mean reversion"
@@ -1873,7 +1421,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1889,7 +1437,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1905,7 +1453,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1921,7 +1469,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1937,7 +1485,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -1953,7 +1501,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "gap",
     "mean reversion"
@@ -1970,7 +1518,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "gap",
     "mean reversion"
@@ -1987,7 +1535,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -2002,7 +1550,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -2018,7 +1566,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -2034,7 +1582,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -2050,7 +1598,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -2066,7 +1614,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -2082,7 +1630,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -2098,7 +1646,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -2114,7 +1662,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -2130,7 +1678,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-11-30",
-   "days": 15,
+   "days": 16,
    "families": [
     "mean reversion"
    ],
@@ -2146,7 +1694,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -2162,7 +1710,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -2178,7 +1726,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 14,
+   "days": 15,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -2195,7 +1743,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -2211,7 +1759,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -2227,7 +1775,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -2243,7 +1791,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 14,
+   "days": 15,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -2260,7 +1808,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -2276,7 +1824,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 14,
+   "days": 15,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -2293,7 +1841,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -2309,7 +1857,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 14,
+   "days": 15,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -2326,7 +1874,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -2342,7 +1890,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -2358,7 +1906,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 14,
+   "days": 15,
    "families": [
     "gap",
     "mean reversion"
@@ -2375,7 +1923,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 14,
+   "days": 15,
    "families": [
     "gap",
     "mean reversion"
@@ -2392,7 +1940,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -2408,7 +1956,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -2424,7 +1972,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-02",
-   "days": 14,
+   "days": 15,
    "families": [
     "mean reversion"
    ],
@@ -2440,7 +1988,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2456,7 +2004,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2472,7 +2020,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion",
     "momentum"
@@ -2489,7 +2037,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2505,7 +2053,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -2522,7 +2070,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2538,7 +2086,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2554,7 +2102,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2570,7 +2118,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -2587,7 +2135,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2603,7 +2151,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion",
     "momentum"
@@ -2620,7 +2168,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2636,7 +2184,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2652,7 +2200,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2668,7 +2216,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2684,7 +2232,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2700,7 +2248,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "gap",
     "mean reversion"
@@ -2717,7 +2265,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2733,7 +2281,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "gap",
     "mean reversion"
@@ -2750,7 +2298,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2766,7 +2314,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2782,7 +2330,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "gap",
     "mean reversion"
@@ -2799,7 +2347,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2815,7 +2363,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2831,7 +2379,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2847,7 +2395,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "gap",
     "mean reversion"
@@ -2864,7 +2412,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2880,7 +2428,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2896,7 +2444,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2912,7 +2460,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2928,7 +2476,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -2945,7 +2493,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2961,7 +2509,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2977,7 +2525,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -2993,7 +2541,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -3009,7 +2557,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "mean reversion"
    ],
@@ -3025,7 +2573,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 13,
+   "days": 14,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -3042,7 +2590,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 12,
+   "days": 13,
    "families": [
     "gap",
     "mean reversion"
@@ -3059,7 +2607,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-03",
-   "days": 12,
+   "days": 13,
    "families": [
     "mean reversion"
    ],
@@ -3075,7 +2623,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3091,7 +2639,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3107,7 +2655,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3123,7 +2671,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3139,7 +2687,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3155,7 +2703,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 11,
+   "days": 12,
    "families": [
     "gap",
     "mean reversion"
@@ -3172,7 +2720,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3188,7 +2736,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 11,
+   "days": 12,
    "families": [
     "gap",
     "mean reversion"
@@ -3205,7 +2753,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 11,
+   "days": 12,
    "families": [
     "gap",
     "mean reversion"
@@ -3222,7 +2770,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3238,7 +2786,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3254,7 +2802,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 11,
+   "days": 12,
    "families": [
     "gap",
     "mean reversion"
@@ -3271,7 +2819,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3287,7 +2835,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3303,7 +2851,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 11,
+   "days": 12,
    "families": [
     "mean reversion"
    ],
@@ -3319,7 +2867,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-04",
-   "days": 11,
+   "days": 12,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -3336,7 +2884,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3352,7 +2900,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 10,
+   "days": 11,
    "families": [
     "gap",
     "mean reversion"
@@ -3369,7 +2917,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3385,7 +2933,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 10,
+   "days": 11,
    "families": [
     "gap",
     "mean reversion"
@@ -3402,7 +2950,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3418,7 +2966,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3434,7 +2982,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3450,7 +2998,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 10,
+   "days": 11,
    "families": [
     "gap",
     "mean reversion"
@@ -3467,7 +3015,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3483,7 +3031,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 10,
+   "days": 11,
    "families": [
     "gap",
     "mean reversion"
@@ -3499,7 +3047,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3515,7 +3063,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 10,
+   "days": 11,
    "families": [
     "gap",
     "mean reversion"
@@ -3532,7 +3080,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3548,7 +3096,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 10,
+   "days": 11,
    "families": [
     "gap",
     "mean reversion"
@@ -3565,7 +3113,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3581,7 +3129,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3597,7 +3145,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3613,7 +3161,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3629,7 +3177,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion",
     "momentum"
@@ -3646,7 +3194,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-07",
-   "days": 10,
+   "days": 11,
    "families": [
     "mean reversion"
    ],
@@ -3662,7 +3210,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 9,
+   "days": 10,
    "families": [
     "gap",
     "mean reversion"
@@ -3679,7 +3227,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 9,
+   "days": 10,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -3696,7 +3244,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -3712,7 +3260,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -3728,7 +3276,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -3744,7 +3292,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -3760,7 +3308,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 9,
+   "days": 10,
    "families": [
     "gap",
     "mean reversion"
@@ -3777,7 +3325,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -3793,7 +3341,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -3809,7 +3357,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -3825,7 +3373,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 9,
+   "days": 10,
    "families": [
     "gap",
     "mean reversion"
@@ -3842,7 +3390,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -3858,7 +3406,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -3874,7 +3422,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 9,
+   "days": 10,
    "families": [
     "mean reversion"
    ],
@@ -3890,7 +3438,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-08",
-   "days": 9,
+   "days": 10,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -3907,7 +3455,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -3922,7 +3470,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -3954,7 +3502,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 8,
+   "days": 9,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -3971,7 +3519,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 8,
+   "days": 9,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -3988,7 +3536,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -4004,7 +3552,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 8,
+   "days": 9,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -4021,7 +3569,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -4036,7 +3584,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 8,
+   "days": 9,
    "families": [
     "gap",
     "mean reversion"
@@ -4053,7 +3601,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -4069,7 +3617,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -4085,7 +3633,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -4101,7 +3649,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -4117,7 +3665,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -4133,7 +3681,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -4166,7 +3714,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -4182,7 +3730,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 8,
+   "days": 9,
    "families": [
     "gap",
     "mean reversion"
@@ -4199,7 +3747,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 8,
+   "days": 9,
    "families": [
     "gap",
     "mean reversion"
@@ -4216,7 +3764,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 8,
+   "days": 9,
    "families": [
     "gap",
     "mean reversion"
@@ -4233,7 +3781,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -4248,7 +3796,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -4264,7 +3812,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 8,
+   "days": 9,
    "families": [
     "mean reversion"
    ],
@@ -4280,7 +3828,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-09",
-   "days": 8,
+   "days": 9,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -4297,7 +3845,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4313,7 +3861,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4329,7 +3877,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4344,7 +3892,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4359,7 +3907,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4375,7 +3923,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4391,7 +3939,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4407,7 +3955,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4423,7 +3971,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4439,7 +3987,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4455,7 +4003,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4471,7 +4019,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4487,7 +4035,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4503,7 +4051,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4519,7 +4067,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4535,7 +4083,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4551,7 +4099,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4567,7 +4115,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4583,7 +4131,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4599,7 +4147,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4615,7 +4163,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4631,7 +4179,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4647,7 +4195,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4663,7 +4211,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4679,7 +4227,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4695,7 +4243,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4711,7 +4259,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4727,7 +4275,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4743,7 +4291,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4759,7 +4307,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4775,7 +4323,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4791,7 +4339,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4807,7 +4355,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4823,7 +4371,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4839,7 +4387,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4855,7 +4403,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4871,7 +4419,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4887,7 +4435,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4903,7 +4451,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4919,7 +4467,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4934,7 +4482,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4950,7 +4498,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4966,7 +4514,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -4983,7 +4531,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -4999,7 +4547,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -5015,7 +4563,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -5031,7 +4579,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -5047,7 +4595,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -5063,7 +4611,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -5079,7 +4627,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -5094,7 +4642,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -5110,7 +4658,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -5126,7 +4674,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -5143,7 +4691,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -5159,7 +4707,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -5175,7 +4723,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -5191,7 +4739,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -5207,7 +4755,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -5223,7 +4771,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -5239,7 +4787,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -5255,7 +4803,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "gap",
     "mean reversion"
@@ -5272,7 +4820,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion",
     "momentum"
@@ -5289,7 +4837,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "gap",
     "mean reversion"
@@ -5306,7 +4854,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -5322,7 +4870,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "gap",
     "mean reversion"
@@ -5339,7 +4887,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -5355,7 +4903,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -5371,7 +4919,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -5403,7 +4951,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "gap",
     "mean reversion"
@@ -5420,7 +4968,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "gap",
     "mean reversion"
@@ -5437,7 +4985,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -5453,7 +5001,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -5469,7 +5017,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -5486,7 +5034,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-10",
-   "days": 7,
+   "days": 8,
    "families": [
     "mean reversion"
    ],
@@ -5502,7 +5050,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5517,7 +5065,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5533,7 +5081,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5549,7 +5097,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5565,7 +5113,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5580,7 +5128,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5596,7 +5144,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5612,7 +5160,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5628,7 +5176,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5643,7 +5191,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "gap",
     "mean reversion"
@@ -5660,7 +5208,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5675,7 +5223,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5691,7 +5239,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5707,7 +5255,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5723,7 +5271,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5739,7 +5287,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5755,7 +5303,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5771,7 +5319,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5787,7 +5335,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5803,7 +5351,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5819,7 +5367,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "gap",
     "mean reversion"
@@ -5835,7 +5383,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5851,7 +5399,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5867,7 +5415,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5883,7 +5431,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -5900,7 +5448,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5916,7 +5464,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5932,7 +5480,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5948,7 +5496,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5964,7 +5512,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5980,7 +5528,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -5996,7 +5544,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -6013,7 +5561,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "gap",
     "mean reversion"
@@ -6030,7 +5578,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "gap",
     "mean reversion"
@@ -6047,7 +5595,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -6063,7 +5611,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "gap",
     "mean reversion"
@@ -6080,7 +5628,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -6097,7 +5645,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "gap",
     "mean reversion"
@@ -6114,7 +5662,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -6131,7 +5679,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "mean reversion"
    ],
@@ -6147,7 +5695,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -6164,7 +5712,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6180,7 +5728,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6196,7 +5744,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6212,7 +5760,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6228,7 +5776,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6244,7 +5792,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6260,7 +5808,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6276,7 +5824,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6292,7 +5840,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6308,7 +5856,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6324,7 +5872,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6340,7 +5888,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6356,7 +5904,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion",
     "momentum"
@@ -6373,7 +5921,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6389,7 +5937,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6405,7 +5953,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6421,7 +5969,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6437,7 +5985,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6453,7 +6001,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6469,7 +6017,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6485,7 +6033,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6501,7 +6049,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6517,7 +6065,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6533,7 +6081,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6549,7 +6097,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6565,7 +6113,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6581,7 +6129,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6597,7 +6145,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6613,7 +6161,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6629,7 +6177,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -6646,7 +6194,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6662,7 +6210,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6678,7 +6226,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "gap",
     "mean reversion"
@@ -6695,7 +6243,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6711,7 +6259,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6727,7 +6275,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -6743,7 +6291,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6759,7 +6307,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6775,7 +6323,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6791,7 +6339,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6807,7 +6355,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6823,7 +6371,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6838,7 +6386,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6854,7 +6402,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6870,7 +6418,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6886,7 +6434,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6902,7 +6450,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6918,7 +6466,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6934,7 +6482,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion",
     "momentum"
@@ -6951,7 +6499,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6967,7 +6515,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -6983,7 +6531,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "gap",
     "mean reversion"
@@ -7000,7 +6548,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7016,7 +6564,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7032,7 +6580,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7047,7 +6595,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7063,7 +6611,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7079,7 +6627,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7095,7 +6643,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "gap",
     "mean reversion"
@@ -7111,7 +6659,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7127,7 +6675,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7143,7 +6691,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7159,7 +6707,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7175,7 +6723,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7191,7 +6739,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7207,7 +6755,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "mean reversion"
    ],
@@ -7223,7 +6771,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 5,
+   "days": 6,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -7240,7 +6788,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7256,7 +6804,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7272,7 +6820,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7288,7 +6836,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7304,7 +6852,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -7321,7 +6869,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7337,7 +6885,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7353,7 +6901,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7368,7 +6916,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7384,7 +6932,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7400,7 +6948,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7416,7 +6964,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "gap",
     "mean reversion"
@@ -7433,7 +6981,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7449,7 +6997,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7465,7 +7013,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "gap",
     "mean reversion"
@@ -7482,7 +7030,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "gap",
     "mean reversion"
@@ -7499,7 +7047,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7515,7 +7063,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7531,7 +7079,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7547,7 +7095,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7563,7 +7111,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7579,7 +7127,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -7595,7 +7143,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7611,7 +7159,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7627,7 +7175,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -7643,7 +7191,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "families": [
     "mean reversion"
    ],
@@ -7659,7 +7207,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7675,7 +7223,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7691,7 +7239,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7707,7 +7255,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7722,7 +7270,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7738,7 +7286,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7754,7 +7302,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7770,7 +7318,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "gap",
     "mean reversion"
@@ -7787,7 +7335,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7803,7 +7351,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7818,7 +7366,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7834,7 +7382,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7849,7 +7397,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7864,7 +7412,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7880,7 +7428,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7896,7 +7444,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7912,7 +7460,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7928,7 +7476,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7944,7 +7492,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7960,7 +7508,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7976,7 +7524,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -7992,7 +7540,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8008,7 +7556,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8024,7 +7572,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -8041,7 +7589,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8057,7 +7605,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8073,7 +7621,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8089,7 +7637,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8104,7 +7652,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8119,7 +7667,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8135,7 +7683,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8151,7 +7699,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8167,7 +7715,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8183,7 +7731,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "mean reversion"
    ],
@@ -8199,7 +7747,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "gap",
     "mean reversion"
@@ -8216,7 +7764,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -8233,7 +7781,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8249,7 +7797,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8264,7 +7812,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8279,7 +7827,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "gap",
     "mean reversion"
@@ -8296,7 +7844,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion",
     "momentum"
@@ -8313,7 +7861,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8329,7 +7877,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8345,7 +7893,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8361,7 +7909,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -8377,7 +7925,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -8393,7 +7941,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8409,7 +7957,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8424,7 +7972,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8440,7 +7988,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8456,7 +8004,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8471,7 +8019,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8487,7 +8035,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8502,7 +8050,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8517,7 +8065,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8533,7 +8081,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8549,7 +8097,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8565,7 +8113,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8581,7 +8129,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8597,7 +8145,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8613,7 +8161,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8629,7 +8177,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8645,7 +8193,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -8662,7 +8210,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8678,7 +8226,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8694,7 +8242,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8709,7 +8257,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8724,7 +8272,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8740,7 +8288,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8755,7 +8303,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -8772,7 +8320,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8787,7 +8335,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8803,7 +8351,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8819,7 +8367,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8834,7 +8382,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8849,7 +8397,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8865,7 +8413,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8880,7 +8428,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8895,7 +8443,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "gap",
     "mean reversion"
@@ -8911,7 +8459,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "gap",
     "mean reversion"
@@ -8927,7 +8475,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8942,7 +8490,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8957,7 +8505,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8973,7 +8521,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -8988,7 +8536,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9003,7 +8551,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9018,7 +8566,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "gap",
     "mean reversion"
@@ -9034,7 +8582,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "gap",
     "mean reversion"
@@ -9050,7 +8598,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9065,7 +8613,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9080,7 +8628,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9095,7 +8643,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9111,7 +8659,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -9128,7 +8676,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9144,7 +8692,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -9161,7 +8709,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -9178,7 +8726,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -9195,7 +8743,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9211,7 +8759,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "mean reversion"
    ],
@@ -9227,7 +8775,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -9243,7 +8791,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -9260,7 +8808,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-17",
-   "days": 2,
+   "days": 3,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -9277,7 +8825,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9292,7 +8840,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9307,7 +8855,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9322,7 +8870,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9338,7 +8886,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9353,7 +8901,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9368,7 +8916,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9384,7 +8932,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9400,7 +8948,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9416,7 +8964,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9432,7 +8980,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9448,7 +8996,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9463,7 +9011,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9479,7 +9027,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "failed breakout",
     "gap",
@@ -9497,7 +9045,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9513,7 +9061,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion",
     "momentum"
@@ -9529,7 +9077,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9545,7 +9093,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9561,7 +9109,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9577,7 +9125,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9593,7 +9141,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9609,7 +9157,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9625,7 +9173,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9641,7 +9189,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -9658,7 +9206,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -9674,7 +9222,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9690,7 +9238,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9706,7 +9254,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9722,7 +9270,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9737,7 +9285,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9752,7 +9300,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9768,7 +9316,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9783,7 +9331,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9799,7 +9347,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9814,7 +9362,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9830,7 +9378,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9845,7 +9393,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9861,7 +9409,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9877,7 +9425,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9893,7 +9441,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9908,7 +9456,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9924,7 +9472,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9940,7 +9488,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9955,7 +9503,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9971,7 +9519,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -9986,7 +9534,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10002,7 +9550,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10017,7 +9565,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10033,7 +9581,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10048,7 +9596,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10063,7 +9611,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10080,7 +9628,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10095,7 +9643,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10111,7 +9659,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10128,7 +9676,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10144,7 +9692,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10159,7 +9707,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10175,7 +9723,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10190,7 +9738,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10206,7 +9754,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10222,7 +9770,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10237,7 +9785,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10252,7 +9800,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10267,7 +9815,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10283,7 +9831,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10299,7 +9847,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10314,7 +9862,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10330,7 +9878,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10346,7 +9894,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10361,7 +9909,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10376,7 +9924,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10391,7 +9939,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10407,7 +9955,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10422,7 +9970,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10437,7 +9985,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10453,7 +10001,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10470,7 +10018,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10486,7 +10034,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10502,7 +10050,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10518,7 +10066,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10533,7 +10081,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10550,7 +10098,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10567,7 +10115,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10583,7 +10131,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10599,7 +10147,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10615,7 +10163,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10631,7 +10179,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10646,7 +10194,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10661,7 +10209,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10678,7 +10226,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10693,7 +10241,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10708,7 +10256,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10724,7 +10272,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10739,7 +10287,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10756,7 +10304,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10771,7 +10319,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10786,7 +10334,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10803,7 +10351,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10820,7 +10368,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10836,7 +10384,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10853,7 +10401,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10868,7 +10416,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10884,7 +10432,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10900,7 +10448,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "gap",
     "mean reversion"
@@ -10916,7 +10464,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10931,7 +10479,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10946,7 +10494,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10962,7 +10510,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-18",
-   "days": 1,
+   "days": 2,
    "families": [
     "mean reversion"
    ],
@@ -10978,7 +10526,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -10993,7 +10541,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "gap",
     "mean reversion"
@@ -11004,16 +10552,17 @@
    "ticker": "CAT",
    "side": "SHORT",
    "entry": 581.44,
-   "stop": 625.92,
+   "stop": 625.9192,
    "shares": 0.17198679141441936,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "CLX",
@@ -11024,7 +10573,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11034,16 +10583,17 @@
    "ticker": "RDDT",
    "side": "SHORT",
    "entry": 113.44,
-   "stop": 124.79,
+   "stop": 124.7869,
    "shares": 0.8815232722143865,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "HAS",
@@ -11054,7 +10604,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11064,17 +10614,18 @@
    "ticker": "GNL",
    "side": "SHORT",
    "entry": 6.18,
-   "stop": 6.55,
+   "stop": 6.5464,
    "shares": 16.181229773462785,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "gap",
     "mean reversion"
    ],
-   "n_signals": 4
+   "n_signals": 4,
+   "trailed": true
   },
   {
    "ticker": "DVN",
@@ -11085,7 +10636,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11100,7 +10651,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11110,61 +10661,65 @@
    "ticker": "CALX",
    "side": "SHORT",
    "entry": 36.05,
-   "stop": 39.13,
+   "stop": 39.1276,
    "shares": 2.7739251040221915,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "BTU",
    "side": "SHORT",
    "entry": 16.36,
-   "stop": 17.96,
+   "stop": 17.9555,
    "shares": 6.112469437652812,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "F",
    "side": "SHORT",
    "entry": 12.5,
-   "stop": 13.31,
+   "stop": 13.3062,
    "shares": 8.0,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "CWT",
    "side": "LONG",
    "entry": 47.41,
-   "stop": 45.33,
+   "stop": 45.3332,
    "shares": 2.1092596498628984,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "NMIH",
@@ -11175,7 +10730,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11185,46 +10740,49 @@
    "ticker": "AIG",
    "side": "SHORT",
    "entry": 75.28,
-   "stop": 78.29,
+   "stop": 78.2896,
    "shares": 1.3283740701381508,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "NFLX",
    "side": "SHORT",
    "entry": 63.07,
-   "stop": 67.05,
+   "stop": 67.0492,
    "shares": 1.5855398763278896,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "KALU",
    "side": "SHORT",
    "entry": 107.6,
-   "stop": 116.57,
+   "stop": 116.5694,
    "shares": 0.929368029739777,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "BA",
@@ -11235,7 +10793,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11245,16 +10803,17 @@
    "ticker": "LHX",
    "side": "SHORT",
    "entry": 272.31,
-   "stop": 284.91,
+   "stop": 284.907,
    "shares": 0.36722852631192393,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "KGS",
@@ -11265,7 +10824,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11280,7 +10839,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -11296,7 +10855,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11311,7 +10870,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11321,17 +10880,18 @@
    "ticker": "GOOG",
    "side": "SHORT",
    "entry": 285.87,
-   "stop": 305.96,
+   "stop": 305.956,
    "shares": 0.3498093539021233,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "failed breakout",
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "GNW",
@@ -11342,7 +10902,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11352,32 +10912,34 @@
    "ticker": "ENVA",
    "side": "SHORT",
    "entry": 169.45,
-   "stop": 180.95,
+   "stop": 180.9483,
    "shares": 0.5901445854234287,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "failed breakout",
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "PRIM",
    "side": "SHORT",
    "entry": 74.47,
-   "stop": 83.13,
+   "stop": 83.127,
    "shares": 1.3428226131328052,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "VRT",
@@ -11388,7 +10950,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11403,7 +10965,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11418,7 +10980,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -11429,62 +10991,66 @@
    "ticker": "AXON",
    "side": "SHORT",
    "entry": 445.76,
-   "stop": 489.96,
+   "stop": 489.955,
    "shares": 0.2243359655419957,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "BAC",
    "side": "SHORT",
    "entry": 46.9,
-   "stop": 49.08,
+   "stop": 49.0791,
    "shares": 2.1321961620469083,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "failed breakout",
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "APO",
    "side": "SHORT",
    "entry": 116.02,
-   "stop": 124.62,
+   "stop": 124.6179,
    "shares": 0.8619203585588692,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "AESI",
    "side": "SHORT",
    "entry": 6.09,
-   "stop": 7.22,
+   "stop": 7.2162,
    "shares": 16.420361247947454,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "APTV",
@@ -11495,7 +11061,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -11511,7 +11077,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11526,7 +11092,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11536,61 +11102,65 @@
    "ticker": "TDS",
    "side": "SHORT",
    "entry": 35.19,
-   "stop": 37.93,
+   "stop": 37.9294,
    "shares": 2.841716396703609,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "ALB",
    "side": "SHORT",
    "entry": 84.24,
-   "stop": 90.91,
+   "stop": 90.9099,
    "shares": 1.1870845204178537,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "KKR",
    "side": "SHORT",
    "entry": 93.78,
-   "stop": 100.05,
+   "stop": 100.0481,
    "shares": 1.0663254425250586,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "LEU",
    "side": "SHORT",
    "entry": 79.84,
-   "stop": 93.53,
+   "stop": 93.5274,
    "shares": 1.25250501002004,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "HCC",
@@ -11601,7 +11171,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11611,16 +11181,17 @@
    "ticker": "IBKR",
    "side": "SHORT",
    "entry": 83.03,
-   "stop": 89.22,
+   "stop": 89.2173,
    "shares": 1.2043839576056847,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "NE",
@@ -11631,7 +11202,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11641,16 +11212,17 @@
    "ticker": "MTRN",
    "side": "SHORT",
    "entry": 214.74,
-   "stop": 238.83,
+   "stop": 238.8288,
    "shares": 0.4656794262829468,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "HOOD",
@@ -11661,7 +11233,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -11672,46 +11244,49 @@
    "ticker": "HP",
    "side": "SHORT",
    "entry": 35.33,
-   "stop": 38.34,
+   "stop": 38.338,
    "shares": 2.8304557033682425,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "HUBB",
    "side": "SHORT",
    "entry": 440.11,
-   "stop": 467.11,
+   "stop": 467.1066,
    "shares": 0.2272159232919043,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "HAL",
    "side": "SHORT",
    "entry": 30.06,
-   "stop": 32.16,
+   "stop": 32.1584,
    "shares": 3.32667997338656,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "GOOGL",
@@ -11722,7 +11297,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -11738,7 +11313,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11753,7 +11328,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11768,7 +11343,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11783,7 +11358,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11798,7 +11373,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -11814,7 +11389,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11824,16 +11399,17 @@
    "ticker": "SLB",
    "side": "SHORT",
    "entry": 45.76,
-   "stop": 48.79,
+   "stop": 48.786,
    "shares": 2.1853146853146854,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "SCHW",
@@ -11844,7 +11420,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11859,7 +11435,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11869,31 +11445,33 @@
    "ticker": "CRGY",
    "side": "SHORT",
    "entry": 10.07,
-   "stop": 10.98,
+   "stop": 10.9767,
    "shares": 9.930486593843098,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "CI",
    "side": "SHORT",
    "entry": 260.63,
-   "stop": 274.45,
+   "stop": 274.445,
    "shares": 0.38368568468710434,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "ETN",
@@ -11904,7 +11482,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -11920,7 +11498,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -11930,62 +11508,66 @@
    "ticker": "KRMN",
    "side": "SHORT",
    "entry": 41.5,
-   "stop": 47.18,
+   "stop": 47.1781,
    "shares": 2.4096385542168677,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "MOS",
    "side": "SHORT",
    "entry": 21.98,
-   "stop": 23.82,
+   "stop": 23.8166,
    "shares": 4.549590536851683,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "PNW",
    "side": "SHORT",
    "entry": 98.85,
-   "stop": 103.25,
+   "stop": 103.2478,
    "shares": 1.0116337885685383,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "gap",
     "mean reversion"
    ],
-   "n_signals": 3
+   "n_signals": 3,
+   "trailed": true
   },
   {
    "ticker": "NGVT",
    "side": "SHORT",
    "entry": 55.33,
-   "stop": 60.03,
+   "stop": 60.0284,
    "shares": 1.807337791433219,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "CRC",
@@ -11996,7 +11578,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -12006,16 +11588,17 @@
    "ticker": "RITM",
    "side": "SHORT",
    "entry": 8.52,
-   "stop": 9.08,
+   "stop": 9.075,
    "shares": 11.737089201877934,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "LUMN",
@@ -12026,7 +11609,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -12037,16 +11620,17 @@
    "ticker": "DCH",
    "side": "SHORT",
    "entry": 4.01,
-   "stop": 4.52,
+   "stop": 4.517,
    "shares": 24.93765586034913,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 1
+   "n_signals": 1,
+   "trailed": true
   },
   {
    "ticker": "EFOR",
@@ -12057,7 +11641,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -12072,7 +11656,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -12087,7 +11671,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "gap",
     "mean reversion"
@@ -12103,7 +11687,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -12118,7 +11702,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "gap",
     "mean reversion"
@@ -12134,7 +11718,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -12149,7 +11733,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -12159,16 +11743,17 @@
    "ticker": "HCI",
    "side": "LONG",
    "entry": 179.93,
-   "stop": 171.17,
+   "stop": 171.1714,
    "shares": 0.5557716889901628,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 1
+   "n_signals": 1,
+   "trailed": true
   },
   {
    "ticker": "NCLH",
@@ -12179,7 +11764,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -12194,7 +11779,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -12204,46 +11789,49 @@
    "ticker": "MSFT",
    "side": "LONG",
    "entry": 458.76,
-   "stop": 428.1,
+   "stop": 428.1042,
    "shares": 0.2179788996425146,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 1
+   "n_signals": 1,
+   "trailed": true
   },
   {
    "ticker": "LYB",
    "side": "SHORT",
    "entry": 47.3,
-   "stop": 51.03,
+   "stop": 51.0265,
    "shares": 2.1141649048625792,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 1
+   "n_signals": 1,
+   "trailed": true
   },
   {
    "ticker": "LNT",
    "side": "SHORT",
    "entry": 69.59,
-   "stop": 72.01,
+   "stop": 72.0054,
    "shares": 1.4369880729989941,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 1
+   "n_signals": 1,
+   "trailed": true
   },
   {
    "ticker": "WAY",
@@ -12254,7 +11842,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "gap",
     "mean reversion"
@@ -12265,31 +11853,33 @@
    "ticker": "TSLA",
    "side": "LONG",
    "entry": 391.54,
-   "stop": 355.09,
+   "stop": 355.0934,
    "shares": 0.2554017469479491,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 1
+   "n_signals": 1,
+   "trailed": true
   },
   {
    "ticker": "BBY",
    "side": "LONG",
    "entry": 91.88,
-   "stop": 84.61,
+   "stop": 84.6103,
    "shares": 1.08837614279495,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 1
+   "n_signals": 1,
+   "trailed": true
   },
   {
    "ticker": "AMN",
@@ -12300,7 +11890,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -12310,48 +11900,51 @@
    "ticker": "ATO",
    "side": "SHORT",
    "entry": 163.48,
-   "stop": 169.05,
+   "stop": 169.0484,
    "shares": 0.611695620259359,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "gap",
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "AMP",
    "side": "SHORT",
    "entry": 472.32,
-   "stop": 495.78,
+   "stop": 495.7767,
    "shares": 0.2117208672086721,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
-   "n_signals": 1
+   "n_signals": 1,
+   "trailed": true
   },
   {
    "ticker": "ARE",
    "side": "SHORT",
    "entry": 39.38,
-   "stop": 42.87,
+   "stop": 42.8683,
    "shares": 2.5393600812595225,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "failed breakout",
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "UBER",
@@ -12362,7 +11955,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -12377,7 +11970,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -12392,7 +11985,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -12402,17 +11995,18 @@
    "ticker": "PFG",
    "side": "SHORT",
    "entry": 96.58,
-   "stop": 103.73,
+   "stop": 103.7266,
    "shares": 1.0354110581901015,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "gap",
     "mean reversion"
    ],
-   "n_signals": 2
+   "n_signals": 2,
+   "trailed": true
   },
   {
    "ticker": "MDU",
@@ -12423,7 +12017,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -12438,7 +12032,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -12453,7 +12047,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -12468,7 +12062,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -12483,7 +12077,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "failed breakout",
     "mean reversion"
@@ -12499,7 +12093,7 @@
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
-   "days": 0,
+   "days": 1,
    "families": [
     "mean reversion"
    ],
@@ -12509,8 +12103,234 @@
    "ticker": "ZTS",
    "side": "SHORT",
    "entry": 81.68,
-   "stop": 86.84,
+   "stop": 86.8363,
    "shares": 1.2242899118511263,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-21",
+   "days": 1,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true
+  },
+  {
+   "ticker": "STC",
+   "side": "SHORT",
+   "entry": 46.74,
+   "stop": 50.23,
+   "shares": 2.1394950791613176,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-21",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 3
+  },
+  {
+   "ticker": "STEP",
+   "side": "SHORT",
+   "entry": 42.83,
+   "stop": 47.51,
+   "shares": 2.334812047630166,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-21",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 3
+  },
+  {
+   "ticker": "BX",
+   "side": "SHORT",
+   "entry": 115.61,
+   "stop": 123.27,
+   "shares": 0.8649770781074302,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-21",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2
+  },
+  {
+   "ticker": "LAUR",
+   "side": "SHORT",
+   "entry": 34.17,
+   "stop": 36.24,
+   "shares": 2.9265437518290898,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-21",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2
+  },
+  {
+   "ticker": "MELI",
+   "side": "SHORT",
+   "entry": 1488.75,
+   "stop": 1594.02,
+   "shares": 0.06717044500419815,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-21",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2
+  },
+  {
+   "ticker": "BFAM",
+   "side": "SHORT",
+   "entry": 48.08,
+   "stop": 51.92,
+   "shares": 2.0798668885191347,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-21",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2
+  },
+  {
+   "ticker": "STLD",
+   "side": "SHORT",
+   "entry": 215.5,
+   "stop": 232.39,
+   "shares": 0.46403712296983757,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-21",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2
+  },
+  {
+   "ticker": "AVPT",
+   "side": "LONG",
+   "entry": 19.11,
+   "stop": 17.7,
+   "shares": 5.2328623757195185,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-21",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1
+  },
+  {
+   "ticker": "HURN",
+   "side": "LONG",
+   "entry": 179.22,
+   "stop": 167.38,
+   "shares": 0.5579734404642339,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-21",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1
+  },
+  {
+   "ticker": "MGRC",
+   "side": "LONG",
+   "entry": 123.12,
+   "stop": 115.73,
+   "shares": 0.8122157244964262,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-21",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1
+  },
+  {
+   "ticker": "O",
+   "side": "SHORT",
+   "entry": 58.23,
+   "stop": 60.02,
+   "shares": 1.7173278378842523,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-21",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1
+  },
+  {
+   "ticker": "KEY",
+   "side": "SHORT",
+   "entry": 17.98,
+   "stop": 18.91,
+   "shares": 5.561735261401557,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-21",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1
+  },
+  {
+   "ticker": "MAA",
+   "side": "SHORT",
+   "entry": 118.34,
+   "stop": 122.61,
+   "shares": 0.8450228156160217,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-21",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1
+  },
+  {
+   "ticker": "CPT",
+   "side": "SHORT",
+   "entry": 97.73,
+   "stop": 101.35,
+   "shares": 1.0232272587741738,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-12-21",
+   "days": 0,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1
+  },
+  {
+   "ticker": "BANC",
+   "side": "SHORT",
+   "entry": 14.58,
+   "stop": 15.51,
+   "shares": 6.858710562414266,
    "notional": 100.0,
    "cost": 0.1,
    "date": "2026-12-21",
@@ -148130,6 +147950,626 @@
    "net": -6.177453987730074,
    "pct": -6.077453987730074,
    "reason": "stop hit"
+  },
+  {
+   "ticker": "NTST",
+   "side": "SHORT",
+   "entry": 19.23,
+   "stop": 19.4566,
+   "shares": 5.200208008320333,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 3,
+   "trailed": true,
+   "exit": 18.90999984741211,
+   "exit_date": "2026-12-21",
+   "gross": 1.6640673561512795,
+   "net": 1.5640673561512795,
+   "pct": 1.6640673561512795,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "O",
+   "side": "SHORT",
+   "entry": 59.55,
+   "stop": 59.7524,
+   "shares": 1.6792611251049538,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 3,
+   "trailed": true,
+   "exit": 58.22999954223633,
+   "exit_date": "2026-12-21",
+   "gross": 2.216625453843273,
+   "net": 2.1166254538432727,
+   "pct": 2.216625453843273,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "PNR",
+   "side": "SHORT",
+   "entry": 71.27,
+   "stop": 68.7389,
+   "shares": 1.4031149151115476,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 3,
+   "trailed": true,
+   "exit": 65.62999725341797,
+   "exit_date": "2026-12-21",
+   "gross": 7.9135719749993365,
+   "net": 7.813571974999337,
+   "pct": 7.913571974999337,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "LCII",
+   "side": "SHORT",
+   "entry": 103.61,
+   "stop": 100.8107,
+   "shares": 0.9651578033008397,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 3,
+   "trailed": true,
+   "exit": 95.69000244140625,
+   "exit_date": "2026-12-21",
+   "gross": 7.644047445800356,
+   "net": 7.544047445800357,
+   "pct": 7.644047445800356,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "EPRT",
+   "side": "SHORT",
+   "entry": 28.96,
+   "stop": 29.145,
+   "shares": 3.453038674033149,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 3,
+   "trailed": true,
+   "exit": 28.15999984741211,
+   "exit_date": "2026-12-21",
+   "gross": 2.76243146611841,
+   "net": 2.66243146611841,
+   "pct": 2.76243146611841,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "VICI",
+   "side": "SHORT",
+   "entry": 24.77,
+   "stop": 24.1972,
+   "shares": 4.037141703673799,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2,
+   "trailed": true,
+   "exit": 23.520000457763672,
+   "exit_date": "2026-12-21",
+   "gross": 5.046425281535437,
+   "net": 4.946425281535437,
+   "pct": 5.046425281535437,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "STC",
+   "side": "SHORT",
+   "entry": 46.67,
+   "stop": 47.9936,
+   "shares": 2.142704092564817,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2,
+   "trailed": true,
+   "exit": 46.7400016784668,
+   "exit_date": "2026-12-21",
+   "gross": -0.14999288293720842,
+   "net": -0.24999288293720842,
+   "pct": -0.14999288293720842,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "OTTR",
+   "side": "SHORT",
+   "entry": 78.53,
+   "stop": 74.6776,
+   "shares": 1.2733987011333248,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2,
+   "trailed": true,
+   "exit": 71.80000305175781,
+   "exit_date": "2026-12-21",
+   "gross": 8.569969372522843,
+   "net": 8.469969372522844,
+   "pct": 8.569969372522843,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "BX",
+   "side": "SHORT",
+   "entry": 119.35,
+   "stop": 116.3998,
+   "shares": 0.8378718056137411,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2,
+   "trailed": true,
+   "exit": 115.61000061035156,
+   "exit_date": "2026-12-21",
+   "gross": 3.1336400415990213,
+   "net": 3.0336400415990212,
+   "pct": 3.1336400415990213,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "PAYO",
+   "side": "LONG",
+   "entry": 7.17,
+   "stop": 7.1759,
+   "shares": 13.94700139470014,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "gap",
+    "mean reversion"
+   ],
+   "n_signals": 3,
+   "trailed": true,
+   "exit": 7.210000038146973,
+   "exit_date": "2026-12-21",
+   "gross": 0.5578805878238874,
+   "net": 0.4578805878238874,
+   "pct": 0.5578805878238874,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "STEP",
+   "side": "SHORT",
+   "entry": 46.52,
+   "stop": 43.5859,
+   "shares": 2.1496130696474633,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2,
+   "trailed": true,
+   "exit": 42.83000183105469,
+   "exit_date": "2026-12-21",
+   "gross": 7.932068290940059,
+   "net": 7.832068290940059,
+   "pct": 7.932068290940059,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "PTCT",
+   "side": "SHORT",
+   "entry": 62.86,
+   "stop": 64.5982,
+   "shares": 1.590836780146357,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 2,
+   "trailed": true,
+   "exit": 61.61000061035156,
+   "exit_date": "2026-12-21",
+   "gross": 1.9885450042132309,
+   "net": 1.8885450042132308,
+   "pct": 1.9885450042132309,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "VIR",
+   "side": "SHORT",
+   "entry": 9.57,
+   "stop": 10.291,
+   "shares": 10.44932079414838,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 9.239999771118164,
+   "exit_date": "2026-12-21",
+   "gross": 3.4482782537286956,
+   "net": 3.3482782537286955,
+   "pct": 3.4482782537286956,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "BFAM",
+   "side": "SHORT",
+   "entry": 52.41,
+   "stop": 49.1883,
+   "shares": 1.9080328181644726,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "gap",
+    "mean reversion"
+   ],
+   "n_signals": 2,
+   "trailed": true,
+   "exit": 48.08000183105469,
+   "exit_date": "2026-12-21",
+   "gross": 8.261778608939725,
+   "net": 8.161778608939725,
+   "pct": 8.261778608939725,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "BANC",
+   "side": "SHORT",
+   "entry": 16.77,
+   "stop": 14.8528,
+   "shares": 5.963029218843173,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "gap",
+    "mean reversion"
+   ],
+   "n_signals": 2,
+   "trailed": true,
+   "exit": 14.579999923706055,
+   "exit_date": "2026-12-21",
+   "gross": 13.059034444209571,
+   "net": 12.959034444209571,
+   "pct": 13.059034444209571,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "AUB",
+   "side": "SHORT",
+   "entry": 37.46,
+   "stop": 33.1878,
+   "shares": 2.6695141484249865,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 32.150001525878906,
+   "exit_date": "2026-12-21",
+   "gross": 14.175116054781352,
+   "net": 14.075116054781352,
+   "pct": 14.175116054781352,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "MAA",
+   "side": "SHORT",
+   "entry": 115.84,
+   "stop": 119.3072,
+   "shares": 0.8632596685082873,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "gap",
+    "mean reversion"
+   ],
+   "n_signals": 2,
+   "trailed": true,
+   "exit": 118.33999633789062,
+   "exit_date": "2026-12-21",
+   "gross": -2.15814600991939,
+   "net": -2.25814600991939,
+   "pct": -2.15814600991939,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "CPT",
+   "side": "SHORT",
+   "entry": 97.84,
+   "stop": 100.2079,
+   "shares": 1.0220768601798855,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 97.7300033569336,
+   "exit_date": "2026-12-21",
+   "gross": 0.11242502357564356,
+   "net": 0.012425023575643554,
+   "pct": 0.11242502357564357,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "RF",
+   "side": "SHORT",
+   "entry": 27.51,
+   "stop": 24.6833,
+   "shares": 3.635041802980734,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 24.09000015258789,
+   "exit_date": "2026-12-21",
+   "gross": 12.431842411530756,
+   "net": 12.331842411530756,
+   "pct": 12.431842411530756,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "MTB",
+   "side": "SHORT",
+   "entry": 214.33,
+   "stop": 194.0761,
+   "shares": 0.4665702421499556,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 188.0500030517578,
+   "exit_date": "2026-12-21",
+   "gross": 12.261464539841459,
+   "net": 12.16146453984146,
+   "pct": 12.261464539841459,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "MELI",
+   "side": "SHORT",
+   "entry": 1450.31,
+   "stop": 1503.6915,
+   "shares": 0.06895077604098435,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 1488.75,
+   "exit_date": "2026-12-21",
+   "gross": -2.650467831015442,
+   "net": -2.7504678310154422,
+   "pct": -2.650467831015442,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "LAUR",
+   "side": "SHORT",
+   "entry": 32.94,
+   "stop": 35.0009,
+   "shares": 3.0358227079538556,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 34.16999816894531,
+   "exit_date": "2026-12-21",
+   "gross": -3.7340563720258495,
+   "net": -3.8340563720258496,
+   "pct": -3.7340563720258495,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "KEY",
+   "side": "SHORT",
+   "entry": 19.97,
+   "stop": 18.3771,
+   "shares": 5.007511266900351,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 17.979999542236328,
+   "exit_date": "2026-12-21",
+   "gross": 9.964949713388437,
+   "net": 9.864949713388437,
+   "pct": 9.964949713388437,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "OI",
+   "side": "SHORT",
+   "entry": 4.64,
+   "stop": 4.1883,
+   "shares": 21.551724137931036,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 3.9600000381469727,
+   "exit_date": "2026-12-21",
+   "gross": 14.655171591660066,
+   "net": 14.555171591660066,
+   "pct": 14.655171591660066,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "STLD",
+   "side": "SHORT",
+   "entry": 215.23,
+   "stop": 221.9951,
+   "shares": 0.4646192445291084,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 215.5,
+   "exit_date": "2026-12-21",
+   "gross": -0.12544719602286403,
+   "net": -0.22544719602286403,
+   "pct": -0.12544719602286403,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "SRPT",
+   "side": "SHORT",
+   "entry": 15.09,
+   "stop": 14.622,
+   "shares": 6.626905235255136,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 13.600000381469727,
+   "exit_date": "2026-12-21",
+   "gross": 9.874086272566423,
+   "net": 9.774086272566423,
+   "pct": 9.874086272566423,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "DECK",
+   "side": "SHORT",
+   "entry": 84.29,
+   "stop": 79.3942,
+   "shares": 1.1863803535413453,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 75.68000030517578,
+   "exit_date": "2026-12-21",
+   "gross": 10.21473448193644,
+   "net": 10.11473448193644,
+   "pct": 10.21473448193644,
+   "reason": "20-day backstop"
+  },
+  {
+   "ticker": "MGM",
+   "side": "SHORT",
+   "entry": 34.32,
+   "stop": 34.4635,
+   "shares": 2.913752913752914,
+   "notional": 100.0,
+   "cost": 0.1,
+   "date": "2026-11-24",
+   "days": 20,
+   "families": [
+    "mean reversion"
+   ],
+   "n_signals": 1,
+   "trailed": true,
+   "exit": 33.130001068115234,
+   "exit_date": "2026-12-21",
+   "gross": 3.467362855142092,
+   "net": 3.3673628551420918,
+   "pct": 3.4673628551420914,
+   "reason": "20-day backstop"
   }
  ],
  "started": "2026-08-09"
