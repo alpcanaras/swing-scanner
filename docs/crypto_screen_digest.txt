@@ -1,29 +1,29 @@
-# Crypto risk screen — 23 Dec 2026
+# Crypto risk screen — 24 Dec 2026
 
 ## Watchlist risk read
 
-- BTC (Bitcoin, $950.5B, +6%/7d) — risk LOWER: modest liquidity (3.7%)
-- ETH (Ethereum, $186.3B, +10%/7d) — risk LOWER: no major red flags in market data
-- BNB (BNB, $59.3B, +5%/7d) — risk MEDIUM: thin liquidity (vol/mcap 0.9% — hard to exit)
-- XRP (XRP, $48.8B, +3%/7d) — risk LOWER: modest liquidity (3.1%)
-- SOL (Solana, $35.1B, +7%/7d) — risk LOWER: no major red flags in market data
-- DOGE (Dogecoin, $7.8B, +12%/7d) — risk LOWER: no major red flags in market data
+- BTC (Bitcoin, $948.4B, +6%/7d) — risk LOWER: modest liquidity (2.3%)
+- ETH (Ethereum, $187.5B, +12%/7d) — risk LOWER: modest liquidity (4.4%)
+- BNB (BNB, $59.6B, +5%/7d) — risk MEDIUM: thin liquidity (vol/mcap 0.6% — hard to exit)
+- XRP (XRP, $49.4B, +5%/7d) — risk LOWER: modest liquidity (2.4%)
+- SOL (Solana, $35.2B, +9%/7d) — risk LOWER: no major red flags in market data
+- DOGE (Dogecoin, $7.8B, +13%/7d) — risk LOWER: modest liquidity (4.6%)
 
 ## Small-cap discovery — RESEARCH ONLY, NOT PICKS
 
 > Most of these will fail. A public feed cannot find gems before insiders. This tool cannot see rug-pulls, honeypots or fake volume. Treat every name as guilty until proven safe with real due diligence.
 
-- SKYAI (SkyAI, $137M, +156%/7d) — risk LOWER: small-cap
-- AI (Artificial Inu, $32M, +68%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- INIT (Initia, $55M, +56%/7d) — risk MEDIUM: small-cap; only 22% of supply circulating (future dilution)
-- EGLD (MultiversX, $78M, +38%/7d) — risk LOWER: small-cap
-- ARX (Arcium, $42M, +38%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 21% of supply circulating (future dilution)
-- USELESS (Useless Coin, $110M, +34%/7d) — risk LOWER: small-cap
-- RIVER (River, $45M, +32%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- LISTA (Lista DAO, $44M, +32%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- EDGE (edgeX, $80M, +31%/7d) — risk MEDIUM: small-cap; only 35% of supply circulating (future dilution)
-- COW (CoW Protocol, $59M, +28%/7d) — risk MEDIUM: small-cap; modest liquidity (3.3%)
-- ALLO (Allora, $46M, +22%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 33% of supply circulating (future dilution)
-- SOXLB (Semicon Bull 3X ETF (bStocks Tokenized ETF), $42M, +22%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- HOME (HOME, $35M, +170%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- SKYAI (SkyAI, $91M, +86%/7d) — risk LOWER: small-cap
+- ARX (Arcium, $42M, +44%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 21% of supply circulating (future dilution)
+- RIVER (River, $49M, +37%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- USELESS (Useless Coin, $117M, +34%/7d) — risk LOWER: small-cap
+- EGLD (MultiversX, $74M, +34%/7d) — risk LOWER: small-cap
+- SN53 (engy, $34M, +32%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- VR (Victoria VR, $40M, +30%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); modest liquidity (4.1%)
+- ALLO (Allora, $49M, +30%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 33% of supply circulating (future dilution)
+- INIT (Initia, $55M, +27%/7d) — risk MEDIUM: small-cap; only 22% of supply circulating (future dilution)
+- LISTA (Lista DAO, $43M, +24%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- VIRTUAL (Virtuals Protocol, $205M, +22%/7d) — risk LOWER: small-cap
 
 _Objective market-data signals only — no contract audit, no holder analysis. Not financial advice; not a licensed adviser._

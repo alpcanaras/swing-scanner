@@ -1,34 +1,35 @@
-$APT-USD: possibly delisted; no timezone found
-$UNI-USD: possibly delisted; no timezone found
-$IMX-USD: possibly delisted; no timezone found
 $SUI-USD: possibly delisted; no timezone found
+$IMX-USD: possibly delisted; no timezone found
 $PEPE-USD: possibly delisted; no timezone found
 $GRT-USD: possibly delisted; no timezone found
+$UNI-USD: possibly delisted; no timezone found
+$APT-USD: possibly delisted; no timezone found
 
-6 Failed downloads:
-['APT-USD', 'UNI-USD', 'IMX-USD', 'SUI-USD', 'PEPE-USD', 'GRT-USD']: possibly delisted; no timezone found
+7 Failed downloads:
+['XLM-USD']: OperationalError('database is locked')
+['SUI-USD', 'IMX-USD', 'PEPE-USD', 'GRT-USD', 'UNI-USD', 'APT-USD']: possibly delisted; no timezone found
 Downloading 40 tickers (8y daily)...
-  usable: 34 tickers
-# Crypto brief — 2026-12-23
+  usable: 33 tickers
+# Crypto brief — 2026-12-24
 
 ## Regime: RISK-OFF 
 
 BTC is below its 200-day. Every major crypto bear market lived here. A trend filter would have you de-risked / in stablecoins now — you give up some bounces to avoid the deep drawdowns.
 
-- BTC $47,350 — below its 200-day (68,648); -45% from the 1-year high; -20% in 30d.
-- Breadth: 1/34 majors above their 200-day (3%).
+- BTC $47,109 — below its 200-day (68,582); -46% from the 1-year high; -21% in 30d.
+- Breadth: 1/33 majors above their 200-day (3%).
 
 
-CRYPTO SWING (experimental, underperformed holding) — 2026-12-23 (universe: 34 coins)
+CRYPTO SWING (experimental, underperformed holding) — 2026-12-24 (universe: 33 coins)
 No candidates today.
 Written docs/crypto.html
 Crypto paper: 46 closed, -416.59 net
 Written docs/crypto_portfolio.html
-# Crypto risk screen — 23 Dec 2026
+# Crypto risk screen — 24 Dec 2026
 
 ## Watchlist risk read
 
-- BTC (Bitcoin, $950.5B, +6%/7d) — risk LOWER: modest liquidity (3.7%)
-- ETH (Ethereum, $186.3B, +10%/7d) — risk LOWER: no major red flags in market data
+- BTC (Bitcoin, $948.4B, +6%/7d) — risk LOWER: modest liquidity (2.3%)
+- ETH (Ethereum, $187.5B, +12%/7d) — risk LOWER: modest liquidity (4.4%)
 
 Written docs/crypto_screen.html and docs/crypto_screen_digest.txt
