@@ -1,4 +1,4 @@
-# Trade sheet — 2026-12-23
+# Trade sheet — 2026-12-24
 
 ## Sell
 
@@ -12,13 +12,13 @@ Nothing to buy — slots full or no setups.
 
 | ticker | entry | now | P&L | stop now | locked in |
 |---|---|---|---|---|---|
-| WRB | 73.28 | 73.98 | +1.0% | 71.09 | not yet |
-| SWK | 96.20 | 100.36 | +4.3% | 93.58 | not yet |
-| ZS | 253.71 | 282.74 | +11.4% | 253.17 | not yet |
-| APLE | 18.31 | 18.72 | +2.2% | 17.83 | not yet |
-| CWST | 94.33 | 96.28 | +2.1% | 90.53 | not yet |
+| WRB | 73.28 | 74.86 | +2.2% | 72.05 | not yet |
+| SWK | 96.20 | 102.17 | +6.2% | 95.88 | not yet |
+| ZS | 253.71 | 289.42 | +14.1% | 260.20 | +2.6% |
+| APLE | 18.31 | 18.64 | +1.8% | 17.83 | not yet |
+| CWST | 94.33 | 97.04 | +2.9% | 91.48 | not yet |
 
 Rule: each evening raise the stop to (close − 2xATR) if that is higher than the current stop. Never lower it. Sell next day if the stop price trades.
 
 _Record: 42 closed, 31% winners, $-26.43 net, balance $973.57._
-_All signals: 6239 closed, 34% profitable, -1.17% avg._
+_All signals: 6258 closed, 34% profitable, -1.17% avg._
