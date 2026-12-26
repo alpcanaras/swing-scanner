@@ -1,29 +1,29 @@
-# Crypto risk screen — 25 Dec 2026
+# Crypto risk screen — 26 Dec 2026
 
 ## Watchlist risk read
 
-- BTC (Bitcoin, $993.8B, +10%/7d) — risk LOWER: modest liquidity (3.7%)
-- ETH (Ethereum, $191.3B, +8%/7d) — risk LOWER: no major red flags in market data
-- BNB (BNB, $61.0B, +6%/7d) — risk MEDIUM: thin liquidity (vol/mcap 0.9% — hard to exit)
-- XRP (XRP, $51.9B, +6%/7d) — risk LOWER: no major red flags in market data
-- SOL (Solana, $36.7B, +9%/7d) — risk LOWER: no major red flags in market data
-- DOGE (Dogecoin, $7.9B, +9%/7d) — risk LOWER: no major red flags in market data
+- BTC (Bitcoin, $1005.2B, +8%/7d) — risk LOWER: modest liquidity (2.7%)
+- ETH (Ethereum, $194.1B, +3%/7d) — risk LOWER: modest liquidity (4.4%)
+- BNB (BNB, $61.3B, +4%/7d) — risk MEDIUM: thin liquidity (vol/mcap 0.6% — hard to exit)
+- XRP (XRP, $52.0B, +5%/7d) — risk MEDIUM: thin liquidity (vol/mcap 2.0% — hard to exit)
+- SOL (Solana, $36.5B, +4%/7d) — risk LOWER: no major red flags in market data
+- DOGE (Dogecoin, $7.9B, +3%/7d) — risk LOWER: modest liquidity (4.7%)
 
 ## Small-cap discovery — RESEARCH ONLY, NOT PICKS
 
 > Most of these will fail. A public feed cannot find gems before insiders. This tool cannot see rug-pulls, honeypots or fake volume. Treat every name as guilty until proven safe with real due diligence.
 
-- HOME (HOME, $35M, +159%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- VR (Victoria VR, $51M, +73%/7d) — risk MEDIUM: small-cap; modest liquidity (3.6%)
-- SKYAI (SkyAI, $95M, +64%/7d) — risk LOWER: small-cap
-- META (MetaDAO, $69M, +53%/7d) — risk LOWER: small-cap
-- COW (CoW Protocol, $64M, +30%/7d) — risk MEDIUM: small-cap; modest liquidity (4.1%)
-- SN53 (engy, $34M, +26%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- USELESS (Useless Coin, $118M, +25%/7d) — risk LOWER: small-cap
-- RIVER (River, $52M, +22%/7d) — risk LOWER: small-cap
-- VIRTUAL (Virtuals Protocol, $217M, +20%/7d) — risk LOWER: small-cap
-- XTEN (Extended, $55M, +20%/7d) — risk HIGH: small-cap; modest liquidity (3.5%); only 30% of supply circulating (future dilution); near all-time high (-4% from ATH — chasing risk)
-- MARSCOIN (MarsCoin, $43M, +19%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- CTC (CTC, $49M, +18%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- HOME (HOME, $38M, +168%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- VR (Victoria VR, $65M, +122%/7d) — risk LOWER: small-cap
+- SKYAI (SkyAI, $86M, +64%/7d) — risk LOWER: small-cap
+- GWEI (ETHGas, $36M, +64%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 21% of supply circulating (future dilution)
+- CATI (Catizen, $37M, +55%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- META (MetaDAO, $61M, +48%/7d) — risk LOWER: small-cap
+- USELESS (Useless Coin, $132M, +39%/7d) — risk LOWER: small-cap
+- SN51 (lium, $112M, +33%/7d) — risk LOWER: small-cap
+- CAP (Cap, $133M, +17%/7d) — risk MEDIUM: small-cap; only 13% of supply circulating (future dilution)
+- CTC (CTC, $47M, +12%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- JTO (Jito, $96M, +11%/7d) — risk LOWER: small-cap
+- AERO (Aerodrome Finance, $73M, +11%/7d) — risk MEDIUM: small-cap; only 7% of supply circulating (future dilution)
 
 _Objective market-data signals only — no contract audit, no holder analysis. Not financial advice; not a licensed adviser._
