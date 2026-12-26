@@ -15,10 +15,10 @@ Nothing to buy — slots full or no setups.
 | WRB | 73.28 | 74.86 | +2.2% | 72.05 | not yet |
 | SWK | 96.20 | 102.17 | +6.2% | 95.88 | not yet |
 | ZS | 253.71 | 289.42 | +14.1% | 260.20 | +2.6% |
-| APLE | 18.31 | 18.64 | +1.8% | 17.83 | not yet |
-| CWST | 94.33 | 97.04 | +2.9% | 91.48 | not yet |
+| APLE | 18.31 | 18.57 | +1.4% | 17.83 | not yet |
+| CWST | 94.33 | 97.67 | +3.5% | 92.33 | not yet |
 
 Rule: each evening raise the stop to (close − 2xATR) if that is higher than the current stop. Never lower it. Sell next day if the stop price trades.
 
 _Record: 42 closed, 31% winners, $-26.43 net, balance $973.57._
-_All signals: 6258 closed, 34% profitable, -1.17% avg._
+_All signals: 6281 closed, 34% profitable, -1.16% avg._
