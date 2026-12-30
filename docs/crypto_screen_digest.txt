@@ -1,29 +1,29 @@
-# Crypto risk screen — 29 Dec 2026
+# Crypto risk screen — 30 Dec 2026
 
 ## Watchlist risk read
 
-- BTC (Bitcoin, $989.6B, +8%/7d) — risk LOWER: modest liquidity (2.3%)
-- ETH (Ethereum, $193.4B, +5%/7d) — risk LOWER: modest liquidity (3.7%)
-- BNB (BNB, $61.0B, +4%/7d) — risk MEDIUM: thin liquidity (vol/mcap 0.5% — hard to exit)
-- XRP (XRP, $49.2B, +2%/7d) — risk LOWER: modest liquidity (2.1%)
-- SOL (Solana, $35.9B, +4%/7d) — risk LOWER: modest liquidity (4.2%)
-- DOGE (Dogecoin, $7.5B, -0%/7d) — risk LOWER: modest liquidity (4.0%)
+- BTC (Bitcoin, $970.7B, +2%/7d) — risk LOWER: modest liquidity (2.1%)
+- ETH (Ethereum, $189.2B, +1%/7d) — risk LOWER: modest liquidity (3.4%)
+- BNB (BNB, $60.0B, +1%/7d) — risk MEDIUM: thin liquidity (vol/mcap 0.5% — hard to exit)
+- XRP (XRP, $47.9B, -2%/7d) — risk MEDIUM: thin liquidity (vol/mcap 1.9% — hard to exit)
+- SOL (Solana, $35.5B, +1%/7d) — risk LOWER: modest liquidity (3.6%)
+- DOGE (Dogecoin, $7.3B, -7%/7d) — risk LOWER: modest liquidity (4.6%)
 
 ## Small-cap discovery — RESEARCH ONLY, NOT PICKS
 
 > Most of these will fail. A public feed cannot find gems before insiders. This tool cannot see rug-pulls, honeypots or fake volume. Treat every name as guilty until proven safe with real due diligence.
 
-- MAGMA (Magma Finance, $189M, +418%/7d) — risk MEDIUM: small-cap; only 19% of supply circulating (future dilution)
-- HOME (HOME, $60M, +112%/7d) — risk LOWER: small-cap
-- BAN (Comedian, $69M, +58%/7d) — risk LOWER: small-cap
-- CTC (CTC, $57M, +53%/7d) — risk LOWER: small-cap
-- GWEI (ETHGas, $35M, +45%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 21% of supply circulating (future dilution)
-- RIVER (River, $57M, +35%/7d) — risk LOWER: small-cap
-- META (MetaDAO, $60M, +31%/7d) — risk LOWER: small-cap
-- SN51 (lium, $115M, +29%/7d) — risk LOWER: small-cap
-- JTO (Jito, $98M, +29%/7d) — risk LOWER: small-cap
-- ARC (AI Rig Complex, $32M, +27%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- BARD (Lombard, $43M, +26%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- MON (Monad, $249M, +24%/7d) — risk MEDIUM: small-cap; only 27% of supply circulating (future dilution)
+- HOME (HOME, $71M, +123%/7d) — risk LOWER: small-cap
+- CLO (Clovis Network, $36M, +105%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 40% of supply circulating (future dilution)
+- BAN (Comedian, $79M, +78%/7d) — risk LOWER: small-cap
+- RIVER (River, $66M, +46%/7d) — risk LOWER: small-cap
+- GWEI (ETHGas, $34M, +32%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 21% of supply circulating (future dilution)
+- META (MetaDAO, $55M, +31%/7d) — risk LOWER: small-cap
+- SN44 (Score, $32M, +28%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); modest liquidity (3.8%)
+- ARC (AI Rig Complex, $32M, +28%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- BARD (Lombard, $45M, +28%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- SN53 (engy, $37M, +25%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- CTC (CTC, $47M, +19%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- JTO (Jito, $95M, +18%/7d) — risk LOWER: small-cap
 
 _Objective market-data signals only — no contract audit, no holder analysis. Not financial advice; not a licensed adviser._
