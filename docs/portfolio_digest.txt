@@ -1,24 +1,27 @@
-# Trade sheet — 2026-12-30
+# Trade sheet — 2026-12-31
 
 ## Sell
 
-Nothing to sell.
+| ticker | in | out | P&L | why |
+|---|---|---|---|---|
+| SWK | 96.20 | 96.44 | +0.2% ($+0.30) | trailing stop |
 
 ## Buy
 
-Nothing to buy — slots full or no setups.
+| ticker | setup | signal px | stop $ | stop % | trail | size |
+|---|---|---|---|---|---|---|
+| WELL | mean reversion | 257.01 | 247.85 | -3.6% | 2xATR = $9.15 | $200 = 0.7782 sh |
 
 ## Holding — updated stops
 
 | ticker | entry | now | P&L | stop now | locked in |
 |---|---|---|---|---|---|
-| WRB | 73.28 | 74.79 | +2.1% | 72.58 | not yet |
-| SWK | 96.20 | 99.36 | +3.3% | 96.44 | +0.2% |
-| ZS | 253.71 | 304.39 | +20.0% | 276.15 | +8.8% |
-| APLE | 18.31 | 18.84 | +2.9% | 18.09 | not yet |
-| CWST | 94.33 | 96.88 | +2.7% | 93.15 | not yet |
+| WRB | 73.28 | 74.60 | +1.8% | 72.58 | not yet |
+| ZS | 253.71 | 301.12 | +18.7% | 276.15 | +8.8% |
+| APLE | 18.31 | 18.47 | +0.9% | 18.09 | not yet |
+| CWST | 94.33 | 96.39 | +2.2% | 93.15 | not yet |
 
 Rule: each evening raise the stop to (close − 2xATR) if that is higher than the current stop. Never lower it. Sell next day if the stop price trades.
 
-_Record: 42 closed, 31% winners, $-26.43 net, balance $973.57._
-_All signals: 6377 closed, 34% profitable, -1.08% avg._
+_Record: 43 closed, 33% winners, $-26.14 net, balance $973.86._
+_All signals: 6423 closed, 34% profitable, -1.09% avg._
