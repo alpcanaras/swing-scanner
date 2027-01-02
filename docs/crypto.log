@@ -1,34 +1,35 @@
+$UNI-USD: possibly delisted; no timezone found
 $GRT-USD: possibly delisted; no timezone found
 $APT-USD: possibly delisted; no timezone found
-$SUI-USD: possibly delisted; no timezone found
-$UNI-USD: possibly delisted; no timezone found
 $PEPE-USD: possibly delisted; no timezone found
+$IMX-USD: possibly delisted; no timezone found
+$SUI-USD: possibly delisted; no timezone found
 
-6 Failed downloads:
-['IMX-USD']: OperationalError('database is locked')
-['GRT-USD', 'APT-USD', 'SUI-USD', 'UNI-USD', 'PEPE-USD']: possibly delisted; no timezone found
+7 Failed downloads:
+['LINK-USD']: OperationalError('database is locked')
+['UNI-USD', 'GRT-USD', 'APT-USD', 'PEPE-USD', 'IMX-USD', 'SUI-USD']: possibly delisted; no timezone found
 Downloading 40 tickers (8y daily)...
-  usable: 34 tickers
-# Crypto brief — 2027-01-01
+  usable: 33 tickers
+# Crypto brief — 2027-01-02
 
 ## Regime: RISK-OFF 
 
 BTC is below its 200-day. Every major crypto bear market lived here. A trend filter would have you de-risked / in stablecoins now — you give up some bounces to avoid the deep drawdowns.
 
-- BTC $49,259 — below its 200-day (68,017); -43% from the 1-year high; -2% in 30d.
-- Breadth: 1/34 majors above their 200-day (3%).
+- BTC $47,146 — below its 200-day (67,922); -46% from the 1-year high; +1% in 30d.
+- Breadth: 1/33 majors above their 200-day (3%).
 
 
-CRYPTO SWING (experimental, underperformed holding) — 2027-01-01 (universe: 34 coins)
+CRYPTO SWING (experimental, underperformed holding) — 2027-01-02 (universe: 33 coins)
 No candidates today.
 Written docs/crypto.html
 Crypto paper: 46 closed, -416.59 net
 Written docs/crypto_portfolio.html
-# Crypto risk screen — 01 Jan 2027
+# Crypto risk screen — 02 Jan 2027
 
 ## Watchlist risk read
 
-- BTC (Bitcoin, $991.8B, -1%/7d) — risk LOWER: modest liquidity (2.7%)
-- ETH (Ethereum, $195.0B, +2%/7d) — risk LOWER: modest liquidity (4.3%)
+- BTC (Bitcoin, $951.0B, -5%/7d) — risk LOWER: modest liquidity (2.1%)
+- ETH (Ethereum, $189.0B, -3%/7d) — risk LOWER: modest liquidity (3.7%)
 
 Written docs/crypto_screen.html and docs/crypto_screen_digest.txt

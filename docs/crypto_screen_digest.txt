@@ -1,29 +1,29 @@
-# Crypto risk screen — 01 Jan 2027
+# Crypto risk screen — 02 Jan 2027
 
 ## Watchlist risk read
 
-- BTC (Bitcoin, $991.8B, -1%/7d) — risk LOWER: modest liquidity (2.7%)
-- ETH (Ethereum, $195.0B, +2%/7d) — risk LOWER: modest liquidity (4.3%)
-- BNB (BNB, $61.2B, -0%/7d) — risk MEDIUM: thin liquidity (vol/mcap 0.9% — hard to exit)
-- XRP (XRP, $47.3B, -9%/7d) — risk LOWER: modest liquidity (2.4%)
-- SOL (Solana, $35.8B, -2%/7d) — risk LOWER: no major red flags in market data
-- DOGE (Dogecoin, $7.3B, -8%/7d) — risk LOWER: modest liquidity (4.1%)
+- BTC (Bitcoin, $951.0B, -5%/7d) — risk LOWER: modest liquidity (2.1%)
+- ETH (Ethereum, $189.0B, -3%/7d) — risk LOWER: modest liquidity (3.7%)
+- BNB (BNB, $59.0B, -4%/7d) — risk MEDIUM: thin liquidity (vol/mcap 0.8% — hard to exit)
+- XRP (XRP, $46.0B, -12%/7d) — risk MEDIUM: thin liquidity (vol/mcap 1.9% — hard to exit)
+- SOL (Solana, $34.6B, -6%/7d) — risk LOWER: no major red flags in market data
+- DOGE (Dogecoin, $6.9B, -13%/7d) — risk LOWER: no major red flags in market data
 
 ## Small-cap discovery — RESEARCH ONLY, NOT PICKS
 
 > Most of these will fail. A public feed cannot find gems before insiders. This tool cannot see rug-pulls, honeypots or fake volume. Treat every name as guilty until proven safe with real due diligence.
 
-- BAN (Comedian, $99M, +120%/7d) — risk LOWER: small-cap
-- JELLYJELLY (Jelly-My-Jelly, $33M, +39%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); modest liquidity (3.2%)
-- ACU (Acurast, $56M, +29%/7d) — risk LOWER: small-cap
-- HOME (HOME, $46M, +26%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- ZAMA (Zama, $97M, +25%/7d) — risk MEDIUM: small-cap; only 22% of supply circulating (future dilution)
-- BARD (Lombard, $44M, +24%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- KMNO (Kamino, $131M, +24%/7d) — risk LOWER: small-cap
-- GOMINING (GoMining Token, $149M, +22%/7d) — risk LOWER: small-cap
-- RED (RedStone, $61M, +22%/7d) — risk LOWER: small-cap
-- WIN (WINkLink, $77M, +21%/7d) — risk LOWER: small-cap
-- ENJ (Enjin Coin, $38M, +20%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
-- CHIP (USD.AI, $44M, +18%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); only 20% of supply circulating (future dilution)
+- BAN (Comedian, $121M, +171%/7d) — risk LOWER: small-cap
+- JELLYJELLY (Jelly-My-Jelly, $37M, +50%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated); modest liquidity (3.2%)
+- ACU (Acurast, $52M, +27%/7d) — risk LOWER: small-cap
+- ZAMA (Zama, $92M, +20%/7d) — risk MEDIUM: small-cap; only 22% of supply circulating (future dilution)
+- UB (Unibase, $142M, +20%/7d) — risk MEDIUM: small-cap; only 16% of supply circulating (future dilution)
+- GOMINING (GoMining Token, $148M, +19%/7d) — risk LOWER: small-cap
+- TURBO (Turbo, $38M, +16%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- RED (RedStone, $61M, +16%/7d) — risk LOWER: small-cap
+- COW (CoW Protocol, $76M, +16%/7d) — risk LOWER: small-cap
+- BANANAS31 (Banana For Scale, $57M, +14%/7d) — risk LOWER: small-cap
+- ENJ (Enjin Coin, $36M, +13%/7d) — risk MEDIUM: micro-cap (fragile, easily manipulated)
+- FLUID (Fluid, $109M, +13%/7d) — risk LOWER: small-cap
 
 _Objective market-data signals only — no contract audit, no holder analysis. Not financial advice; not a licensed adviser._
