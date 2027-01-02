@@ -74,35 +74,35 @@ Checking earnings dates for candidates...
 STOCK CANDIDATES — 2026-12-31  (universe: 1097 names)
 ========================================================================
 ticker  side  score   close                                                                       signals  RS_3m_%  ATR%    stop  min_KO_dist  expected_pct earnings
-  WELL  LONG   1.00  257.01 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)     14.3  1.78  247.85        13.75         0.207   in 39d
-   WMB  LONG   1.00   72.65 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)      6.4  2.42   69.14         5.26         0.207   in 39d
-   LTC  LONG   1.00   43.31 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)      3.5  2.16   41.44         2.80         0.207   in 53d
-   EXR  LONG   1.00  154.52 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)     18.0  1.56  149.68         7.25         0.207   in 48d
-  FAST  LONG   1.00   50.83 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)      2.3  2.05   48.75         3.12         0.207   in 18d
-   PSA  LONG   1.00  316.56 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)     13.1  1.63  306.22        15.50         0.207   in 41d
-   SLG  LONG   1.00   48.77 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)      1.9  3.23   45.62         4.73         0.207   in 26d
-   SPG  LONG   1.00  218.40 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)     10.5  1.58  211.51        10.33         0.207   in 31d
-   GWW  LONG   1.00 1394.47 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)      9.6  2.02 1338.12        84.53         0.207   in 32d
-   VTR  LONG   1.00   89.39 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)      8.0  1.94   85.93         5.20         0.207   in 33d
-   NOW SHORT   1.00   81.63 RSI(2) mean-reversion (S), IBS mean-reversion (S), 7-day extreme pullback (S)    -40.1  3.92   88.03         9.61         0.207   in 26d
-   FCX SHORT   0.68   56.30                         RSI(2) mean-reversion (S), 7-day extreme pullback (S)    -17.9  3.98   60.78         6.72         0.210   in 20d
-    BG SHORT   0.53   91.16                            IBS mean-reversion (S), 7-day extreme pullback (S)    -13.2  2.52   95.76         6.89         0.175   in 33d
-    AX SHORT   0.32   78.83                                                        IBS mean-reversion (S)     -9.4  2.56   82.87         6.06         0.200   in 27d
-   AUB SHORT   0.32   32.00                                        IBS mean-reversion (S), FVG retest (S)    -15.3  2.16   33.38         2.07         0.130   in 20d
-  APTV SHORT   0.32   36.54                                                        IBS mean-reversion (S)    -16.3  3.19   38.87         3.50         0.200   in 31d
-  ADSK SHORT   0.32  218.45                                                        IBS mean-reversion (S)      4.0  3.41  233.33        22.33         0.200   in 55d
-   AGX SHORT   0.32  355.37                                                        IBS mean-reversion (S)     -5.6  4.96  390.63        52.90         0.200   in 83d
-  ALGN SHORT   0.32  142.63                                                        IBS mean-reversion (S)     -1.2  2.77  150.54        11.86         0.200   in 33d
-   AAP SHORT   0.32   35.85                                        IBS mean-reversion (S), FVG retest (S)     -6.3  4.21   38.87         4.53         0.130   in 48d
+     V  LONG   1.00  434.24 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)     21.5  1.63  420.05        21.28         0.207   in 24d
+   WMB  LONG   1.00   72.65 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)      6.4  2.42   69.14         5.26         0.207   in 38d
+  WELL  LONG   1.00  257.01 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)     14.3  1.78  247.85        13.75         0.207   in 38d
+   VTR  LONG   1.00   89.39 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)      8.0  1.94   85.93         5.20         0.207   in 32d
+   LTC  LONG   1.00   43.31 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)      3.5  2.16   41.44         2.80         0.207   in 52d
+   PSA  LONG   1.00  316.56 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)     13.1  1.63  306.22        15.50         0.207   in 40d
+   SPG  LONG   1.00  218.40 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)     10.5  1.58  211.51        10.33         0.207   in 30d
+   SLG  LONG   1.00   48.77 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)      1.9  3.23   45.62         4.73         0.207   in 25d
+   GWW  LONG   1.00 1394.47 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)      9.6  2.02 1338.12        84.53         0.207   in 31d
+   HON  LONG   1.00  227.27 RSI(2) mean-reversion (L), IBS mean-reversion (L), 7-day extreme pullback (L)      7.3  2.28  216.90        15.55         0.207   in 26d
+   NOW SHORT   1.00   81.63 RSI(2) mean-reversion (S), IBS mean-reversion (S), 7-day extreme pullback (S)    -40.1  3.92   88.03         9.61         0.207   in 25d
+   FCX SHORT   0.68   56.30                         RSI(2) mean-reversion (S), 7-day extreme pullback (S)    -17.9  3.98   60.78         6.72         0.210   in 19d
+    BG SHORT   0.53   91.16                            IBS mean-reversion (S), 7-day extreme pullback (S)    -13.2  2.52   95.76         6.89         0.175   in 32d
+  ADSK SHORT   0.32  218.45                                                        IBS mean-reversion (S)      4.0  3.41  233.33        22.33         0.200   in 54d
+   AGX SHORT   0.32  355.37                                                        IBS mean-reversion (S)     -5.6  4.96  390.63        52.90         0.200   in 82d
+  WSBC SHORT   0.32   30.52                             IBS mean-reversion (S), Donchian 20d breakout (S)    -17.3  2.22   31.87         2.03         0.165   in 24d
+  ACAD SHORT   0.32   18.42                                                        IBS mean-reversion (S)     -6.8  3.78   19.81         2.09         0.200   in 53d
+  TRIP SHORT   0.32    7.07                             IBS mean-reversion (S), Donchian 20d breakout (S)    -15.0  5.05    7.78         1.07         0.165   in 40d
+  ABCB SHORT   0.32   67.72                             IBS mean-reversion (S), Donchian 20d breakout (S)    -14.7  1.89   70.28         3.83         0.165   in 26d
+  UBER SHORT   0.32   58.37                                                        IBS mean-reversion (S)    -13.4  2.87   61.72         5.03         0.200   in 32d
 
 Pooled signal history across universe (direction-adjusted fwd returns, %):
                 signal      N  win%_3d  avg_3d  edge_3d  win%_5d  avg_5d  edge_5d  win%_10d  avg_10d  edge_10d
  RSI(2) mean-reversion 222129     52.0    0.19    -0.01     51.9    0.27    -0.07      51.2     0.13     -0.52
     IBS mean-reversion 369951     51.5    0.14    -0.06     51.5    0.20    -0.13      50.9     0.17     -0.48
-7-day extreme pullback 405254     51.0    0.09    -0.11     50.9    0.15    -0.18      50.4     0.03     -0.62
- Donchian 20d breakout 329965     49.3   -0.09    -0.29     49.3   -0.13    -0.46      49.4    -0.15     -0.80
- Sweep & reclaim (10d) 143275     50.1   -0.00    -0.20     50.1    0.02    -0.31      50.1    -0.02     -0.67
-            FVG retest 571525     50.0   -0.04    -0.25     50.0   -0.06    -0.40      49.8    -0.09     -0.74
+7-day extreme pullback 405259     51.0    0.09    -0.11     50.9    0.15    -0.18      50.4     0.03     -0.62
+ Donchian 20d breakout 329971     49.3   -0.09    -0.29     49.3   -0.13    -0.46      49.4    -0.15     -0.80
+ Sweep & reclaim (10d) 143290     50.1   -0.00    -0.20     50.1    0.02    -0.31      50.1    -0.02     -0.67
+            FVG retest 571520     50.0   -0.04    -0.25     50.0   -0.06    -0.39      49.8    -0.09     -0.74
 
 Reminder: check index bias (scanner.py) — avoid stock longs when the index bias is SHORT, and vice versa. Flagged earnings = consider skipping.
 HTML report written to docs/stocks.html

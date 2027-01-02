@@ -24,4 +24,4 @@
 Rule: each evening raise the stop to (close − 2xATR) if that is higher than the current stop. Never lower it. Sell next day if the stop price trades.
 
 _Record: 43 closed, 33% winners, $-26.14 net, balance $973.86._
-_All signals: 6423 closed, 34% profitable, -1.09% avg._
+_All signals: 6434 closed, 34% profitable, -1.08% avg._
